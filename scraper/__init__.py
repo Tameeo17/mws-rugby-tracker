@@ -1,0 +1,1 @@
+"""Collecteur MWS rugby."""
