@@ -1,0 +1,1840 @@
+{
+ "alex-dombrandt": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": true,
+  "captain_matches": 1,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Alex Dombrandt",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/alex-dombrandt/"
+  },
+  "team": "Harlequins",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:34:48+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "alex-newsome": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2022,
+  "clubs": [
+   {
+    "apps": 0,
+    "club": "Perth Spirit",
+    "end": 2018,
+    "source": "wikipedia-en",
+    "start": 2017
+   },
+   {
+    "apps": 78,
+    "club": "Clermont Auvergne",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2022
+   }
+  ],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Alex Newsome",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/alex-newsome/",
+   "wikidata": "https://www.wikidata.org/wiki/Q32925855",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Alex_Newsome"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": false,
+  "updated_at": "2026-12-05T11:35:17+00:00",
+  "years_at_club": 5.0,
+  "years_by_source": {
+   "wikipedia_en": {
+    "since": 2022,
+    "years": 5.0
+   }
+  }
+ },
+ "alivereti-loaloa": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": true,
+  "captain_matches": 0,
+  "captain_text": true,
+  "club_since": null,
+  "clubs": [
+   {
+    "apps": null,
+    "club": "Fiji Warriors",
+    "end": null,
+    "source": "wikidata",
+    "start": null
+   },
+   {
+    "apps": null,
+    "club": "Fiji national under-20 rugby union team",
+    "end": null,
+    "source": "wikidata",
+    "start": null
+   },
+   {
+    "apps": null,
+    "club": "USON Nevers",
+    "end": null,
+    "source": "wikidata",
+    "start": null
+   }
+  ],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Alivereti Loaloa",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/alivereti-loaloa/",
+   "wikidata": "https://www.wikidata.org/wiki/Q133881003",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Alivereti_Loaloa"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": false,
+  "updated_at": "2026-12-05T11:30:19+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "anthime-hemery": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Anthime Hemery",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/anthime-hemery/"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:30:33+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "baptiste-germain": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Baptiste Germain",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/baptiste-germain/"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:31:45+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "baptiste-jauneau": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": true,
+  "captain_matches": 2,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Baptiste Jauneau",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/baptiste-jauneau/"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:30:38+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "barnabe-massa": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [
+   {
+    "apps": 34,
+    "club": "",
+    "end": 2024,
+    "source": "wikipedia-en",
+    "start": 2023
+   },
+   {
+    "apps": 48,
+    "club": "",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2024
+   }
+  ],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Barnabé Massa",
+  "national_team": null,
+  "overridden": [],
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/barnabe-massa/",
+   "wikidata": "https://www.wikidata.org/wiki/Q116889929",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Barnabé_Massa"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": false,
+  "updated_at": "2026-12-05T11:30:26+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "bautista-delguy": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2022,
+  "clubs": [
+   {
+    "apps": 3,
+    "club": "Jaguares XV",
+    "end": 2019,
+    "source": "wikipedia-en",
+    "start": 2019
+   },
+   {
+    "apps": 2,
+    "club": "Bordeaux",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2020
+   },
+   {
+    "apps": 14,
+    "club": "USA Perpignan",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2021
+   },
+   {
+    "apps": 64,
+    "club": "ASM Clermont Auvergne",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2022
+   }
+  ],
+  "found": true,
+  "honours": 1,
+  "honours_by_source": {
+   "wikipedia_fr": 1
+  },
+  "name": "Bautista Delguy",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/bautista-delguy/",
+   "wikidata": "https://www.wikidata.org/wiki/Q47034777",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Bautista_Delguy",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bautista_Delguy"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": true,
+  "updated_at": "2026-12-05T11:32:07+00:00",
+  "years_at_club": 5.0,
+  "years_by_source": {
+   "wikipedia_en": {
+    "since": 2022,
+    "years": 5.0
+   }
+  }
+ },
+ "bryn-bradley": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Bryn Bradley",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/bryn-bradley/"
+  },
+  "team": "Harlequins",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:32:57+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "cadan-murley": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": true,
+  "captain_matches": 1,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Cadan Murley",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/cadan-murley/"
+  },
+  "team": "Harlequins",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:32:35+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "chandler-cunningham-south": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Chandler Cunningham-South",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/chandler-cunningham-south/"
+  },
+  "team": "Harlequins",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:34:20+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "cristian-ojovan": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Cristian Ojovan",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/cristian-ojovan/"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:33:32+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "dan-edwards": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Dan Edwards",
+  "national_team": null,
+  "overridden": [],
+  "sources": {},
+  "team": "Ospreys",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:33:20+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "darcy-swain": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Darcy Swain",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/darcy-swain/"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:33:26+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "deian-gwynne": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Deian Gwynne",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/deian-gwynne/"
+  },
+  "team": "Gloucester Rugby",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:35:29+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "efan-daniel": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Efan Daniel",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/efan-daniel/"
+  },
+  "team": "Ospreys",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:33:50+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "etienne-fourcade": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": 5,
+  "honours_by_source": {
+   "wikipedia_fr": 5
+  },
+  "name": "Etienne Fourcade",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/etienne-fourcade/",
+   "wikidata": "https://www.wikidata.org/wiki/Q85434348",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Étienne_Fourcade"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": false,
+  "updated_at": "2026-12-05T11:31:10+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "evardi-boshoff": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [
+   {
+    "apps": 26,
+    "club": "",
+    "end": 2019,
+    "source": "wikipedia-en",
+    "start": 2018
+   },
+   {
+    "apps": null,
+    "club": "",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2021
+   },
+   {
+    "apps": null,
+    "club": "",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2021
+   }
+  ],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Evardi Boshoff",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/evardi-boshoff/",
+   "wikidata": "https://www.wikidata.org/wiki/Q107351807",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Evardi_Boshoff"
+  },
+  "team": "Ospreys",
+  "trained_at_club": false,
+  "updated_at": "2026-12-05T11:33:03+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "giorgi-akhaladze": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [
+   {
+    "apps": null,
+    "club": "RC Aia",
+    "end": null,
+    "source": "wikidata",
+    "start": null
+   },
+   {
+    "apps": null,
+    "club": "RC Massy",
+    "end": null,
+    "source": "wikidata",
+    "start": null
+   },
+   {
+    "apps": null,
+    "club": "Georgia national under-20 rugby union team",
+    "end": null,
+    "source": "wikidata",
+    "start": null
+   },
+   {
+    "apps": null,
+    "club": "AS Béziers Hérault",
+    "end": null,
+    "source": "wikidata",
+    "start": null
+   },
+   {
+    "apps": null,
+    "club": "ASM Clermont Auvergne",
+    "end": null,
+    "source": "wikidata",
+    "start": null
+   }
+  ],
+  "found": true,
+  "honours": 3,
+  "honours_by_source": {
+   "wikipedia_fr": 3
+  },
+  "name": "Giorgi Akhaladze",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/giorgi-akhaladze/",
+   "wikidata": "https://www.wikidata.org/wiki/Q127377809",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Giorgi_Akhaladze"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": false,
+  "updated_at": "2026-12-05T11:31:04+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "giorgi-dzmanashvili": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Giorgi Dzmanashvili",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/giorgi-dzmanashvili/"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:31:22+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "harry-plummer": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": true,
+  "captain_matches": 0,
+  "captain_text": true,
+  "club_since": 2025,
+  "clubs": [
+   {
+    "apps": 56,
+    "club": "Auckland",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2017
+   },
+   {
+    "apps": 75,
+    "club": "Blues",
+    "end": 2025,
+    "source": "wikipedia-en",
+    "start": 2019
+   },
+   {
+    "apps": 28,
+    "club": "Clermont",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2025
+   }
+  ],
+  "found": true,
+  "honours": 6,
+  "honours_by_source": {
+   "wikipedia_fr": 6
+  },
+  "name": "Harry Plummer",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/harry-plummer/",
+   "wikidata": "https://www.wikidata.org/wiki/Q60734741",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Harry_Plummer_(rugby_union)",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Harry_Plummer"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": false,
+  "updated_at": "2026-12-05T11:30:10+00:00",
+  "years_at_club": 2.0,
+  "years_by_source": {
+   "wikipedia_en": {
+    "since": 2025,
+    "years": 2.0
+   }
+  }
+ },
+ "huw-sutton": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Huw Sutton",
+  "national_team": null,
+  "overridden": [],
+  "sources": {},
+  "team": "Ospreys",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:33:43+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "irae-simone": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Irae Simone",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/irae-simone/"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:32:18+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "jac-morgan": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": true,
+  "captain_matches": 0,
+  "captain_text": true,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Jac Morgan",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/jac-morgan/"
+  },
+  "team": "Ospreys",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:34:53+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "jack-kenningham": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Jack Kenningham",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/jack-kenningham/"
+  },
+  "team": "Harlequins",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:32:52+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "jack-walsh": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Jack Walsh",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/jack-walsh/"
+  },
+  "team": "Ospreys",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:32:29+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "james-ratti": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "James Ratti",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/james-ratti/"
+  },
+  "team": "Ospreys",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:34:42+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "kieran-hardy": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2024,
+  "clubs": [
+   {
+    "apps": 55,
+    "club": "Carmarthen Quins",
+    "end": 2016,
+    "source": "wikipedia-en",
+    "start": 2013
+   },
+   {
+    "apps": 6,
+    "club": "Scarlets",
+    "end": 2016,
+    "source": "wikipedia-en",
+    "start": 2014
+   },
+   {
+    "apps": 55,
+    "club": "Jersey Reds",
+    "end": 2018,
+    "source": "wikipedia-en",
+    "start": 2016
+   },
+   {
+    "apps": 98,
+    "club": "Scarlets",
+    "end": 2024,
+    "source": "wikipedia-en",
+    "start": 2018
+   },
+   {
+    "apps": 23,
+    "club": "Ospreys",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2024
+   }
+  ],
+  "found": true,
+  "honours": 2,
+  "honours_by_source": {
+   "wikipedia_fr": 2
+  },
+  "name": "Kieran Hardy",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/kieran-hardy/",
+   "wikidata": "https://www.wikidata.org/wiki/Q55584143",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Kieran_Hardy",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Kieran_Hardy"
+  },
+  "team": "Ospreys",
+  "trained_at_club": false,
+  "updated_at": "2026-12-05T11:33:14+00:00",
+  "years_at_club": 3.0,
+  "years_by_source": {
+   "wikipedia_en": {
+    "since": 2024,
+    "years": 3.0
+   }
+  }
+ },
+ "kieran-treadwell": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Kieran Treadwell",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/kieran-treadwell/"
+  },
+  "team": "Harlequins",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:34:25+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "killian-tixeront": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Killian Tixeront",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/killian-tixeront/"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:30:48+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "kylan-hamdaoui": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Kylan Hamdaoui",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/kylan-hamdaoui/"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:30:43+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "leo-michaux": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [
+   {
+    "apps": null,
+    "club": "Q297901",
+    "end": null,
+    "source": "wikidata",
+    "start": null
+   },
+   {
+    "apps": null,
+    "club": "Q5478453",
+    "end": null,
+    "source": "wikidata",
+    "start": null
+   },
+   {
+    "apps": null,
+    "club": "Q5478456",
+    "end": null,
+    "source": "wikidata",
+    "start": null
+   }
+  ],
+  "found": true,
+  "honours": 4,
+  "honours_by_source": {
+   "wikipedia_fr": 4
+  },
+  "name": "Léo Michaux",
+  "national_team": null,
+  "overridden": [],
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/leo-michaux/",
+   "wikidata": "https://www.wikidata.org/wiki/Q137909434",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Léo_Michaux"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": true,
+  "updated_at": "2026-12-05T11:31:16+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "leon-darricarrere": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Léon Darricarrère",
+  "national_team": null,
+  "overridden": [],
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/leon-darricarrere/"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:30:54+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "lucas-dessaigne": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Lucas Dessaigne",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/lucas-dessaigne/"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:33:37+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "lucas-zamora": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Lucas Zamora",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/lucas-zamora/"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:32:24+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "luke-morgan": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2011,
+  "clubs": [
+   {
+    "apps": 1,
+    "club": "Ospreys",
+    "end": 2012,
+    "source": "wikipedia-en",
+    "start": 2011
+   },
+   {
+    "apps": 110,
+    "club": "Ospreys",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2018
+   }
+  ],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Luke Morgan",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/luke-morgan/",
+   "wikidata": "https://www.wikidata.org/wiki/Q60734062",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Luke_Morgan_(rugby_union)"
+  },
+  "team": "Ospreys",
+  "trained_at_club": false,
+  "updated_at": "2026-12-05T11:35:11+00:00",
+  "years_at_club": 10.0,
+  "years_by_source": {
+   "wikipedia_en": {
+    "since": 2011,
+    "years": 10.0
+   }
+  }
+ },
+ "luke-northmore": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2019,
+  "clubs": [
+   {
+    "apps": 100,
+    "club": "Harlequins",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2019
+   }
+  ],
+  "found": true,
+  "honours": 2,
+  "honours_by_source": {
+   "wikipedia_en": 2,
+   "wikipedia_fr": 1
+  },
+  "name": "Luke Northmore",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/luke-northmore/",
+   "wikidata": "https://www.wikidata.org/wiki/Q104766301",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Luke_Northmore",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Luke_Northmore"
+  },
+  "team": "Harlequins",
+  "trained_at_club": false,
+  "updated_at": "2026-12-05T11:34:01+00:00",
+  "years_at_club": 8.0,
+  "years_by_source": {
+   "wikipedia_en": {
+    "since": 2019,
+    "years": 8.0
+   }
+  }
+ },
+ "marcos-kremer": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Marcos Kremer",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/marcos-kremer/"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:34:31+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "marcus-smith": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": true,
+  "captain_matches": 0,
+  "captain_text": true,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Marcus Smith",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/marcus-smith/"
+  },
+  "team": "Harlequins",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:33:55+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "mathys-belaubre": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Mathys Belaubre",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/mathys-belaubre/"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:31:34+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "max-llewelyn": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Max Llewelyn",
+  "national_team": null,
+  "overridden": [],
+  "sources": {},
+  "team": "Gloucester Rugby",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:33:42+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "morgan-morris": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2017,
+  "clubs": [
+   {
+    "apps": 111,
+    "club": "Ospreys",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2017
+   }
+  ],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Morgan Morris",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/morgan-morris/",
+   "wikidata": "https://www.wikidata.org/wiki/Q51573468",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Morgan_Morris"
+  },
+  "team": "Ospreys",
+  "trained_at_club": false,
+  "updated_at": "2026-12-05T11:33:08+00:00",
+  "years_at_club": 10.0,
+  "years_by_source": {
+   "wikipedia_en": {
+    "since": 2017,
+    "years": 10.0
+   }
+  }
+ },
+ "nick-david": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2021,
+  "clubs": [
+   {
+    "apps": 43,
+    "club": "Worcester Warriors",
+    "end": 2021,
+    "source": "wikipedia-en",
+    "start": 2018
+   },
+   {
+    "apps": 4,
+    "club": "→ Hartpury University",
+    "end": 2020,
+    "source": "wikipedia-en",
+    "start": 2019
+   },
+   {
+    "apps": 66,
+    "club": "Harlequins",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2021
+   }
+  ],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Nick David",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/nick-david/",
+   "wikidata": "https://www.wikidata.org/wiki/Q101814789",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Nick_David"
+  },
+  "team": "Harlequins",
+  "trained_at_club": false,
+  "updated_at": "2026-12-05T11:34:07+00:00",
+  "years_at_club": 6.0,
+  "years_by_source": {
+   "wikipedia_en": {
+    "since": 2021,
+    "years": 6.0
+   }
+  }
+ },
+ "ofa-tuungafasi": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [
+   {
+    "apps": 50,
+    "club": "Auckland",
+    "end": 2026,
+    "source": "wikipedia-en",
+    "start": 2012
+   },
+   {
+    "apps": 166,
+    "club": "Blues",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2013
+   },
+   {
+    "apps": 4,
+    "club": "Northland",
+    "end": 2025,
+    "source": "wikipedia-en",
+    "start": 2022
+   }
+  ],
+  "found": true,
+  "honours": 8,
+  "honours_by_source": {
+   "wikipedia_en": 4,
+   "wikipedia_fr": 8
+  },
+  "name": "Ofa Tu'ungafasi",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/ofa-tuungafasi/",
+   "wikidata": "https://www.wikidata.org/wiki/Q7078840",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Ofa_Tuʻungafasi",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Ofa_Tu'ungafasi"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": true,
+  "updated_at": "2026-12-05T11:32:00+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "ollie-thorley": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Ollie Thorley",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/ollie-thorley/"
+  },
+  "team": "Gloucester Rugby",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:35:23+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "owen-watkin": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Owen Watkin",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/owen-watkin/"
+  },
+  "team": "Ospreys",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:33:44+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "pedro-delgado": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Pedro Delgado",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/pedro-delgado/",
+   "wikidata": "https://www.wikidata.org/wiki/Q16879261",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Pedro_Delgado_(disambiguation)"
+  },
+  "team": "Harlequins",
+  "trained_at_club": false,
+  "updated_at": "2026-12-05T11:34:14+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "pio-muarua": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Pio Muarua",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/pio-muarua/"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:31:55+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "pita-gus-sowakula": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Pita-Gus Sowakula",
+  "national_team": null,
+  "overridden": [],
+  "sources": {},
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:31:33+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "regis-montagne": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Régis Montagne",
+  "national_team": null,
+  "overridden": [],
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/regis-montagne/"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:32:46+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "reuben-morgan-williams": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Reuben Morgan-Williams",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/reuben-morgan-williams/"
+  },
+  "team": "Ospreys",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:34:37+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "rhys-davies": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2020,
+  "clubs": [
+   {
+    "apps": 8,
+    "club": "Bath",
+    "end": 2020,
+    "source": "wikipedia-en",
+    "start": 2019
+   },
+   {
+    "apps": 66,
+    "club": "Ospreys",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2020
+   }
+  ],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Rhys Davies",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/rhys-davies/",
+   "wikidata": "https://www.wikidata.org/wiki/Q96401739",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Rhys_Davies_(rugby_union,_born_November_1998)",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Rhys_Davies"
+  },
+  "team": "Ospreys",
+  "trained_at_club": false,
+  "updated_at": "2026-12-05T11:35:05+00:00",
+  "years_at_club": 7.0,
+  "years_by_source": {
+   "wikidata": {
+    "since": 2020,
+    "years": 7.0
+   },
+   "wikipedia_en": {
+    "since": 2020,
+    "years": 7.0
+   }
+  }
+ },
+ "ryan-smith": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Ryan Smith",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": false,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/ryan-smith/"
+  },
+  "team": "Ospreys",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:33:21+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "sacha-lotrian": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Sacha Lotrian",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/sacha-lotrian/"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:32:13+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "sam-parry": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Sam Parry",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/sam-parry/"
+  },
+  "team": "Ospreys",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:34:59+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "selevasio-tolofua": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Selevasio Tolofua",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/selevasio-tolofua/"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:32:41+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "thibaud-lanen": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Thibaud Lanen",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/thibaud-lanen/"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:30:59+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "thomas-ceyte": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Thomas Ceyte",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/thomas-ceyte/"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:31:27+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "timeo-frier": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Timéo Frier",
+  "national_team": null,
+  "overridden": [],
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/timeo-frier/"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:31:50+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "yerim-fall": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Yérim Fall",
+  "national_team": null,
+  "overridden": [],
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/yerim-fall/"
+  },
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": null,
+  "updated_at": "2026-12-05T11:31:39+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ }
+}
