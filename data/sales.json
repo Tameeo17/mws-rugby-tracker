@@ -1,8 +1,10 @@
 {
  "aaron-grandidier-nkanang-_dy-PMl-E0qoSsZlDiOHwg": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:11:00+01:00",
   "event": "28-12-2025-section-paloise-montpellier-herault-rugby",
   "id": "aaron-grandidier-nkanang-_dy-PMl-E0qoSsZlDiOHwg",
+  "jersey_number": 11,
   "match": {
    "captain": false,
    "jersey_espn": "11",
@@ -18,15 +20,18 @@
   "player_id": "aaron-grandidier-nkanang",
   "prepared": false,
   "price": 335.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "Section Paloise",
   "url": "https://mws.com/fr/product/aaron-grandidier-nkanang-_dy-PMl-E0qoSsZlDiOHwg"
  },
  "adam-beard-vLYTnkubKEqhkZ1Sm6IJEA": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:06:00+01:00",
   "event": "28-12-2025-section-paloise-montpellier-herault-rugby-16",
   "id": "adam-beard-vLYTnkubKEqhkZ1Sm6IJEA",
+  "jersey_number": 4,
   "match": {
    "captain": false,
    "jersey_espn": "4",
@@ -42,15 +47,18 @@
   "player_id": "adam-beard",
   "prepared": false,
   "price": 182.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Montpellier Hérault Rugby",
   "url": "https://mws.com/fr/product/adam-beard-vLYTnkubKEqhkZ1Sm6IJEA"
  },
  "adam-coleman-ayeNi38DlEKq4O7McUMwIA": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:12:00+01:00",
   "event": "27-12-2025-asm-clermont-auvergne-union-bordeaux-begles-33",
   "id": "adam-coleman-ayeNi38DlEKq4O7McUMwIA",
+  "jersey_number": 5,
   "match": {
    "captain": false,
    "jersey_espn": "5",
@@ -66,6 +74,7 @@
   "player_id": "adam-coleman",
   "prepared": false,
   "price": 360.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Union Bordeaux Bègles",
@@ -89,20 +98,24 @@
   "url": "https://mws.com/fr/product/adam-radwan-QeOQSIN2ckKV5U7iV5fLIw"
  },
  "adi-vani-buleki-dLKaDl0IZkqRYJp1uPycAA": {
+  "details_checked": true,
   "ended_at": "2026-07-14T11:05:00+01:00",
   "event": "27-06-2026-western-force-women-nsw-waratahs-women",
   "id": "adi-vani-buleki-dLKaDl0IZkqRYJp1uPycAA",
+  "jersey_number": 14,
   "match_date": "2026-06-27",
   "player": "Adi Vani Buleki",
   "player_id": "adi-vani-buleki",
   "prepared": false,
   "price": 92.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "Western Force Women",
   "url": "https://mws.com/fr/product/adi-vani-buleki-dLKaDl0IZkqRYJp1uPycAA"
  },
  "adrien-seguret-plA086htLUqaY2NJJOSV-g": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:11:00+01:00",
   "event": "28-12-2025-stade-toulousain-stade-rochelais-31",
   "id": "adrien-seguret-plA086htLUqaY2NJJOSV-g",
@@ -121,15 +134,18 @@
   "player_id": "adrien-seguret",
   "prepared": false,
   "price": 240.0,
+  "size": "8",
   "snapshots": [],
   "status": "ended",
   "team": "Stade Rochelais",
   "url": "https://mws.com/fr/product/adrien-seguret-plA086htLUqaY2NJJOSV-g"
  },
  "adrien-warion-xVPHjTVHT0W9w03rcI3gSg": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:20:00+01:00",
   "event": "28-12-2025-rc-toulonnais-usa-perpignan-31",
   "id": "adrien-warion-xVPHjTVHT0W9w03rcI3gSg",
+  "jersey_number": 5,
   "match": {
    "captain": false,
    "jersey_espn": "5",
@@ -145,15 +161,18 @@
   "player_id": "adrien-warion",
   "prepared": false,
   "price": 221.0,
+  "size": "12",
   "snapshots": [],
   "status": "ended",
   "team": "USA Perpignan",
   "url": "https://mws.com/fr/product/adrien-warion-xVPHjTVHT0W9w03rcI3gSg"
  },
  "afo-fasogbon-LBv8qDgkyUeEqYnf7oiS0w": {
+  "details_checked": true,
   "ended_at": "2026-03-31T11:07:00+01:00",
   "event": "21-03-2026-harlequins-gloucester-rugby",
   "id": "afo-fasogbon-LBv8qDgkyUeEqYnf7oiS0w",
+  "jersey_number": 3,
   "match": {
    "captain": false,
    "jersey_espn": "3",
@@ -169,15 +188,18 @@
   "player_id": "afo-fasogbon",
   "prepared": false,
   "price": 160.0,
+  "size": "4XL",
   "snapshots": [],
   "status": "ended",
   "team": "Gloucester Rugby",
   "url": "https://mws.com/fr/product/afo-fasogbon-LBv8qDgkyUeEqYnf7oiS0w"
  },
  "afo-fasogbon-Vml5wG61S0eqUezHMH34yw": {
+  "details_checked": true,
   "ended_at": "2026-04-08T21:10:00+01:00",
   "event": "28-03-2026-gloucester-rugby-leicester-tigers",
   "id": "afo-fasogbon-Vml5wG61S0eqUezHMH34yw",
+  "jersey_number": 3,
   "match": {
    "captain": false,
    "jersey_espn": "3",
@@ -193,15 +215,18 @@
   "player_id": "afo-fasogbon",
   "prepared": false,
   "price": 125.0,
+  "size": "4XL",
   "snapshots": [],
   "status": "ended",
   "team": "Gloucester Rugby",
   "url": "https://mws.com/fr/product/afo-fasogbon-Vml5wG61S0eqUezHMH34yw"
  },
  "afo-fasogbon-hv2GqQWq4EC9oWGuhlzJHA": {
+  "details_checked": true,
   "ended_at": "2026-06-06T18:05:00+01:00",
   "event": "30-05-2026-northampton-saints-gloucester-rugby",
   "id": "afo-fasogbon-hv2GqQWq4EC9oWGuhlzJHA",
+  "jersey_number": 3,
   "match": {
    "captain": false,
    "jersey_espn": "3",
@@ -217,6 +242,7 @@
   "player_id": "afo-fasogbon",
   "prepared": false,
   "price": 69.0,
+  "size": "4XL",
   "snapshots": [],
   "status": "ended",
   "team": "Gloucester Rugby",
@@ -250,9 +276,11 @@
   "url": "https://mws.com/fr/product/afo-fasogbon-ldNcdoaIMEKhxTEpS6oH3A"
  },
  "agustin-mayano-sOhtPLJtrUSw1u-8CsmXSA": {
+  "details_checked": true,
   "ended_at": "2026-05-29T11:02:00+01:00",
   "event": "16-05-2026-western-force-queensland-reds",
   "id": "agustin-mayano-sOhtPLJtrUSw1u-8CsmXSA",
+  "jersey_number": 21,
   "match": {
    "captain": false,
    "jersey_espn": "21",
@@ -268,15 +296,18 @@
   "player_id": "agustin-moyano",
   "prepared": false,
   "price": 186.0,
+  "size": "S",
   "snapshots": [],
   "status": "ended",
   "team": "Western Force",
   "url": "https://mws.com/fr/product/agustin-mayano-sOhtPLJtrUSw1u-8CsmXSA"
  },
  "agustin-moyano-le3qRdOoLEmI_gr7OuY4iA": {
+  "details_checked": true,
   "ended_at": "2026-06-15T11:44:00+01:00",
   "event": "30-05-2026-western-force-new-south-wales-waratahs",
   "id": "agustin-moyano-le3qRdOoLEmI_gr7OuY4iA",
+  "jersey_number": 21,
   "match": {
    "captain": false,
    "jersey_espn": "21",
@@ -292,15 +323,18 @@
   "player_id": "agustin-moyano",
   "prepared": false,
   "price": 111.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "Western Force",
   "url": "https://mws.com/fr/product/agustin-moyano-le3qRdOoLEmI_gr7OuY4iA"
  },
  "aidan-ross-W71t23oNi0KljC1TSl6Ogg": {
+  "details_checked": true,
   "ended_at": "2026-06-10T09:08:00+01:00",
   "event": "29-05-2026-queensland-reds-fijian-drua",
   "id": "aidan-ross-W71t23oNi0KljC1TSl6Ogg",
+  "jersey_number": 1,
   "match": {
    "captain": false,
    "jersey_espn": "1",
@@ -316,15 +350,18 @@
   "player_id": "aidan-ross",
   "prepared": false,
   "price": 125.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Queensland Reds",
   "url": "https://mws.com/fr/product/aidan-ross-W71t23oNi0KljC1TSl6Ogg"
  },
  "aidan-ross-X5BGdHbN70yvSubl3TurTQ": {
+  "details_checked": true,
   "ended_at": "2026-05-06T09:07:00+01:00",
   "event": "25-04-2026-blues-queensland-reds",
   "id": "aidan-ross-X5BGdHbN70yvSubl3TurTQ",
+  "jersey_number": 1,
   "match": {
    "captain": false,
    "jersey_espn": "1",
@@ -340,15 +377,18 @@
   "player_id": "aidan-ross",
   "prepared": false,
   "price": 165.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Queensland Reds",
   "url": "https://mws.com/fr/product/aidan-ross-X5BGdHbN70yvSubl3TurTQ"
  },
  "aidan-ross-gkVwcMNzCkOTR7xXJUUIOQ": {
+  "details_checked": true,
   "ended_at": "2026-04-21T09:17:00+01:00",
   "event": "11-04-2026-queensland-reds-crusaders",
   "id": "aidan-ross-gkVwcMNzCkOTR7xXJUUIOQ",
+  "jersey_number": 1,
   "match": {
    "captain": false,
    "jersey_espn": "1",
@@ -364,15 +404,18 @@
   "player_id": "aidan-ross",
   "prepared": false,
   "price": 136.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "Queensland Reds",
   "url": "https://mws.com/fr/product/aidan-ross-gkVwcMNzCkOTR7xXJUUIOQ"
  },
  "aj-lam-R75itLiMDUy3mIFMPEjA8A": {
+  "details_checked": true,
   "ended_at": "2026-10-21T20:05:00+01:00",
   "event": "10-10-2026-asm-clermont-auvergne-union-bordeaux-begles-58",
   "id": "aj-lam-R75itLiMDUy3mIFMPEjA8A",
+  "jersey_number": 22,
   "match": {
    "captain": false,
    "jersey_espn": "22",
@@ -388,15 +431,18 @@
   "player_id": "aj-lam",
   "prepared": false,
   "price": 152.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/aj-lam-R75itLiMDUy3mIFMPEjA8A"
  },
  "aj-lam-UvYU8vIzNUy_BFjIpWu4iw": {
+  "details_checked": true,
   "ended_at": "2026-09-23T18:10:00+01:00",
   "event": "14-09-2026-asm-clermont-auvergne-stade-francais",
   "id": "aj-lam-UvYU8vIzNUy_BFjIpWu4iw",
+  "jersey_number": 21,
   "match": {
    "captain": false,
    "jersey_espn": "21",
@@ -412,6 +458,7 @@
   "player_id": "aj-lam",
   "prepared": false,
   "price": 151.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -445,28 +492,34 @@
   "url": "https://mws.com/fr/product/aj-lam-XJPEinbDDUeezpUpE0q6Qw"
  },
  "aj-macginty-tmAQi5r4-U-qQsWL7wF5zg": {
+  "details_checked": true,
   "ended_at": "2026-01-03T15:06:00+01:00",
   "event": "11-10-2025-bristol-bears-special",
   "id": "aj-macginty-tmAQi5r4-U-qQsWL7wF5zg",
+  "jersey_number": 10,
   "match_date": "2025-10-11",
   "player": "AJ Macginty",
   "player_id": "aj-macginty",
   "prepared": false,
   "price": 221.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "Bristol Bears",
   "url": "https://mws.com/fr/product/aj-macginty-tmAQi5r4-U-qQsWL7wF5zg"
  },
  "alapeta-nguamo-JaFYaoHU-Uq7O0806d0SRg": {
+  "details_checked": true,
   "ended_at": "2026-07-14T11:05:00+01:00",
   "event": "27-06-2026-western-force-women-nsw-waratahs-women",
   "id": "alapeta-nguamo-JaFYaoHU-Uq7O0806d0SRg",
+  "jersey_number": 3,
   "match_date": "2026-06-27",
   "player": "Alapeta Nguamo | Western Force Women",
   "player_id": "alapeta-nguamo-western-force-women",
   "prepared": false,
   "price": 141.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Western Force Women",
@@ -490,9 +543,11 @@
   "url": "https://mws.com/fr/product/ale-loman-sJw30DntU0iK2Pz1TfMc4g"
  },
  "aleksandre-kuntelia-0XbApVzSjk2mnVX_60XhKw": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:11:00+01:00",
   "event": "28-12-2025-stade-toulousain-stade-rochelais-31",
   "id": "aleksandre-kuntelia-0XbApVzSjk2mnVX_60XhKw",
+  "jersey_number": 23,
   "match": {
    "captain": false,
    "jersey_espn": "23",
@@ -508,15 +563,18 @@
   "player_id": "aleksandre-kuntelia",
   "prepared": false,
   "price": 280.0,
+  "size": "14",
   "snapshots": [],
   "status": "ended",
   "team": "Stade Rochelais",
   "url": "https://mws.com/fr/product/aleksandre-kuntelia-0XbApVzSjk2mnVX_60XhKw"
  },
  "alessandro-heaney-xabtUNlhGESm_OMiEKFiXQ": {
+  "details_checked": true,
   "ended_at": "2026-03-07T18:02:00+01:00",
   "event": "21-02-2026-leicester-tigers-harlequins",
   "id": "alessandro-heaney-xabtUNlhGESm_OMiEKFiXQ",
+  "jersey_number": 1,
   "match_date": "2026-02-21",
   "player": "Alessandro Heaney",
   "player_id": "alessandro-heaney",
@@ -528,6 +586,7 @@
   "url": "https://mws.com/fr/product/alessandro-heaney-xabtUNlhGESm_OMiEKFiXQ"
  },
  "alex-dombrandt-6hgRLdApp0mNClzMFDY8lQ": {
+  "details_checked": true,
   "ended_at": "2026-03-07T18:02:00+01:00",
   "event": "21-02-2026-leicester-tigers-harlequins",
   "id": "alex-dombrandt-6hgRLdApp0mNClzMFDY8lQ",
@@ -542,6 +601,7 @@
   "url": "https://mws.com/fr/product/alex-dombrandt-6hgRLdApp0mNClzMFDY8lQ"
  },
  "alex-dombrandt-SuPiZ0h8TU-j2HdV_8E9ag": {
+  "details_checked": true,
   "ended_at": "2026-04-18T15:12:00+01:00",
   "event": "04-04-2026-harlequins-sale-sharks",
   "id": "alex-dombrandt-SuPiZ0h8TU-j2HdV_8E9ag",
@@ -560,12 +620,14 @@
   "player_id": "alex-dombrandt",
   "prepared": false,
   "price": 163.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Harlequins",
   "url": "https://mws.com/fr/product/alex-dombrandt-SuPiZ0h8TU-j2HdV_8E9ag"
  },
  "alex-dombrandt-VzFoFysPHUenmQJhpFp0Hg": {
+  "details_checked": true,
   "ended_at": "2026-01-27T19:02:00+01:00",
   "event": "18-01-2026-harlequins-la-rochelle",
   "id": "alex-dombrandt-VzFoFysPHUenmQJhpFp0Hg",
@@ -584,15 +646,18 @@
   "player_id": "alex-dombrandt",
   "prepared": false,
   "price": 242.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Harlequins",
   "url": "https://mws.com/fr/product/alex-dombrandt-VzFoFysPHUenmQJhpFp0Hg"
  },
  "alex-dombrandt-gMlz2GEadU27UEgP1q4nHw": {
+  "details_checked": true,
   "ended_at": "2026-04-26T15:07:00+01:00",
   "event": "18-04-2026-harlequins-bath",
   "id": "alex-dombrandt-gMlz2GEadU27UEgP1q4nHw",
+  "jersey_number": 8,
   "match": {
    "captain": true,
    "jersey_espn": "8",
@@ -608,12 +673,14 @@
   "player_id": "alex-dombrandt",
   "prepared": false,
   "price": 143.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Harlequins",
   "url": "https://mws.com/fr/product/alex-dombrandt-gMlz2GEadU27UEgP1q4nHw"
  },
  "alex-dombrandt-h-yQelCHr0ynP4R17gMCpA": {
+  "details_checked": true,
   "ended_at": "2026-05-24T14:05:00+01:00",
   "event": "16-05-2026-harlequins-exeter-chiefs",
   "id": "alex-dombrandt-h-yQelCHr0ynP4R17gMCpA",
@@ -638,9 +705,11 @@
   "url": "https://mws.com/fr/product/alex-dombrandt-h-yQelCHr0ynP4R17gMCpA"
  },
  "alex-newsome-GEeEQyXpq0aAo-VN8Uqbjg": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:08:00+01:00",
   "event": "27-12-2025-asm-clermont-auvergne-union-bordeaux-begles",
   "id": "alex-newsome-GEeEQyXpq0aAo-VN8Uqbjg",
+  "jersey_number": 15,
   "match": {
    "captain": false,
    "jersey_espn": "15",
@@ -656,15 +725,18 @@
   "player_id": "alex-newsome",
   "prepared": false,
   "price": 334.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/alex-newsome-GEeEQyXpq0aAo-VN8Uqbjg"
  },
  "alex-newsome-L9XE_W_I7U-Xf5qYmIUkZw": {
+  "details_checked": true,
   "ended_at": "2025-12-11T20:09:00+01:00",
   "event": "28-11-2025-asm-clermont-auvergne-stade-francais",
   "id": "alex-newsome-L9XE_W_I7U-Xf5qYmIUkZw",
+  "jersey_number": 22,
   "match": {
    "captain": false,
    "jersey_espn": "22",
@@ -680,15 +752,18 @@
   "player_id": "alex-newsome",
   "prepared": false,
   "price": 180.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/alex-newsome-L9XE_W_I7U-Xf5qYmIUkZw"
  },
  "alex-newsome-VnKF7vPcpEKOqXiofAp6LA": {
+  "details_checked": true,
   "ended_at": "2026-02-04T20:18:00+01:00",
   "event": "23-01-2026-asm-clermont-auvergne-stade-rochelais",
   "id": "alex-newsome-VnKF7vPcpEKOqXiofAp6LA",
+  "jersey_number": 15,
   "match": {
    "captain": false,
    "jersey_espn": "15",
@@ -704,15 +779,18 @@
   "player_id": "alex-newsome",
   "prepared": false,
   "price": 122.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/alex-newsome-VnKF7vPcpEKOqXiofAp6LA"
  },
  "alex-newsome-lxMXLyVK1EurZgVTZjGFGg": {
+  "details_checked": true,
   "ended_at": "2025-12-17T20:05:00+01:00",
   "event": "06-12-2025-saracens-asm-clermont-auvergne",
   "id": "alex-newsome-lxMXLyVK1EurZgVTZjGFGg",
+  "jersey_number": 13,
   "match": {
    "captain": false,
    "jersey_espn": "13",
@@ -728,15 +806,18 @@
   "player_id": "alex-newsome",
   "prepared": false,
   "price": 221.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/alex-newsome-lxMXLyVK1EurZgVTZjGFGg"
  },
  "alexander-masibaka-ZrLJlTvS3UGjGP24DPFq_A": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:06:00+01:00",
   "event": "28-12-2025-section-paloise-montpellier-herault-rugby-16",
   "id": "alexander-masibaka-ZrLJlTvS3UGjGP24DPFq_A",
+  "jersey_number": 8,
   "match": {
    "captain": false,
    "jersey_espn": "8",
@@ -752,15 +833,18 @@
   "player_id": "alex-masibaka",
   "prepared": false,
   "price": 172.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Montpellier Hérault Rugby",
   "url": "https://mws.com/fr/product/alexander-masibaka-ZrLJlTvS3UGjGP24DPFq_A"
  },
  "alexandre-becognee-sC54R89ZNkisoGjRnF-5xA": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:06:00+01:00",
   "event": "28-12-2025-section-paloise-montpellier-herault-rugby-16",
   "id": "alexandre-becognee-sC54R89ZNkisoGjRnF-5xA",
+  "jersey_number": 20,
   "match": {
    "captain": false,
    "jersey_espn": "20",
@@ -776,15 +860,18 @@
   "player_id": "alexandre-becognee",
   "prepared": false,
   "price": 130.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "Montpellier Hérault Rugby",
   "url": "https://mws.com/fr/product/alexandre-becognee-sC54R89ZNkisoGjRnF-5xA"
  },
  "alexandre-fischer-0O3UjYR_nkaNIexKDLv6PA": {
+  "details_checked": true,
   "ended_at": "2026-09-14T20:09:00+01:00",
   "event": "05-09-2026-aviron-bayonnais-rc-toulonnais",
   "id": "alexandre-fischer-0O3UjYR_nkaNIexKDLv6PA",
+  "jersey_number": 6,
   "match": {
    "captain": false,
    "jersey_espn": "6",
@@ -800,15 +887,18 @@
   "player_id": "alexandre-fischer",
   "prepared": false,
   "price": 415.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Aviron Bayonnais",
   "url": "https://mws.com/fr/product/alexandre-fischer-0O3UjYR_nkaNIexKDLv6PA"
  },
  "alexandre-fischer-w5D91Ee_MkqEKB83U5OwcA": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:09:00+01:00",
   "event": "27-12-2025-aviron-bayonnais-stade-francais",
   "id": "alexandre-fischer-w5D91Ee_MkqEKB83U5OwcA",
+  "jersey_number": 6,
   "match": {
    "captain": false,
    "jersey_espn": "6",
@@ -824,15 +914,18 @@
   "player_id": "alexandre-fischer",
   "prepared": false,
   "price": 360.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Aviron Bayonnais",
   "url": "https://mws.com/fr/product/alexandre-fischer-w5D91Ee_MkqEKB83U5OwcA"
  },
  "alexandre-roumat-KnJMNjmcyEGaXrdvIj3tVw": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:11:00+01:00",
   "event": "28-12-2025-stade-toulousain-stade-rochelais",
   "id": "alexandre-roumat-KnJMNjmcyEGaXrdvIj3tVw",
+  "jersey_number": 8,
   "match": {
    "captain": false,
    "jersey_espn": "8",
@@ -848,15 +941,18 @@
   "player_id": "alexandre-roumat",
   "prepared": false,
   "price": 860.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "Stade Toulousain",
   "url": "https://mws.com/fr/product/alexandre-roumat-KnJMNjmcyEGaXrdvIj3tVw"
  },
  "alistaire-price-phVJxkERyUqWTBl4hSO0UA": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:06:00+01:00",
   "event": "28-12-2025-section-paloise-montpellier-herault-rugby-16",
   "id": "alistaire-price-phVJxkERyUqWTBl4hSO0UA",
+  "jersey_number": 9,
   "match": {
    "captain": false,
    "jersey_espn": "9",
@@ -872,6 +968,7 @@
   "player_id": "ali-price",
   "prepared": false,
   "price": 244.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "Montpellier Hérault Rugby",
@@ -879,7 +976,7 @@
  },
  "alivereti-loaloa-2WIMyFKyV0uL53yQMMtx8w": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:18:00+00:00",
+  "end_estimate": "2026-12-09T17:05:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "alivereti-loaloa-2WIMyFKyV0uL53yQMMtx8w",
   "jersey_number": 13,
@@ -909,23 +1006,28 @@
   "url": "https://mws.com/fr/product/alivereti-loaloa-2WIMyFKyV0uL53yQMMtx8w"
  },
  "alivereti-loaloa-AL6yYfbFRUu6gpaENmKN_g": {
+  "details_checked": true,
   "ended_at": "2026-09-16T18:07:00+01:00",
   "event": "08-09-2026-lyon-olympique-universitaire-asm-clermont-auvergne",
   "id": "alivereti-loaloa-AL6yYfbFRUu6gpaENmKN_g",
+  "jersey_number": 13,
   "match_date": "2026-09-08",
   "player": "Alivereti Loaloa",
   "player_id": "alivereti-loaloa",
   "prepared": false,
   "price": 142.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/alivereti-loaloa-AL6yYfbFRUu6gpaENmKN_g"
  },
  "alivereti-loaloa-Eg_YoLGhTkO8-Bv_Aq-WrA": {
+  "details_checked": true,
   "ended_at": "2026-01-17T12:08:00+01:00",
   "event": "10-01-2026-asm-clermont-auvergne-glasgow-warriors",
   "id": "alivereti-loaloa-Eg_YoLGhTkO8-Bv_Aq-WrA",
+  "jersey_number": 13,
   "match": {
    "captain": false,
    "jersey_espn": "13",
@@ -941,6 +1043,7 @@
   "player_id": "alivereti-loaloa",
   "prepared": false,
   "price": 140.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -974,23 +1077,28 @@
   "url": "https://mws.com/fr/product/alivereti-loaloa-HrRr5RIB20qqPvqurKkBpA"
  },
  "alivereti-loaloa-IFB5GN3d0kSUeujoqM6o9w": {
+  "details_checked": true,
   "ended_at": "2026-06-30T19:06:00+01:00",
   "event": "04-06-2026-union-bordeaux-begles-asm-clermont-auvergne",
   "id": "alivereti-loaloa-IFB5GN3d0kSUeujoqM6o9w",
+  "jersey_number": 13,
   "match_date": "2026-06-04",
   "player": "Alivereti Loaloa",
   "player_id": "alivereti-loaloa",
   "prepared": false,
   "price": 141.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/alivereti-loaloa-IFB5GN3d0kSUeujoqM6o9w"
  },
  "alivereti-loaloa-PDIppIJwFk6Lru6Gw0yyCQ": {
+  "details_checked": true,
   "ended_at": "2026-03-31T19:05:00+01:00",
   "event": "20-03-2026-asm-clermont-auvergne-montpellier-herault-rugby",
   "id": "alivereti-loaloa-PDIppIJwFk6Lru6Gw0yyCQ",
+  "jersey_number": 13,
   "match": {
    "captain": false,
    "jersey_espn": "13",
@@ -1006,15 +1114,18 @@
   "player_id": "alivereti-loaloa",
   "prepared": false,
   "price": 132.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/alivereti-loaloa-PDIppIJwFk6Lru6Gw0yyCQ"
  },
  "alivereti-loaloa-PH0klK7HBEKUxEn9vSu9tQ": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:08:00+01:00",
   "event": "27-12-2025-asm-clermont-auvergne-union-bordeaux-begles",
   "id": "alivereti-loaloa-PH0klK7HBEKUxEn9vSu9tQ",
+  "jersey_number": 13,
   "match": {
    "captain": false,
    "jersey_espn": "13",
@@ -1030,15 +1141,18 @@
   "player_id": "alivereti-loaloa",
   "prepared": false,
   "price": 390.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/alivereti-loaloa-PH0klK7HBEKUxEn9vSu9tQ"
  },
  "alivereti-loaloa-WjB7lpaNbUiWmoMPi5OmHg": {
+  "details_checked": true,
   "ended_at": "2026-02-04T20:18:00+01:00",
   "event": "23-01-2026-asm-clermont-auvergne-stade-rochelais",
   "id": "alivereti-loaloa-WjB7lpaNbUiWmoMPi5OmHg",
+  "jersey_number": 13,
   "match": {
    "captain": false,
    "jersey_espn": "13",
@@ -1054,15 +1168,18 @@
   "player_id": "alivereti-loaloa",
   "prepared": false,
   "price": 131.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/alivereti-loaloa-WjB7lpaNbUiWmoMPi5OmHg"
  },
  "alivereti-loaloa-jUumXvZk6Uij4ZisLBh5JA": {
+  "details_checked": true,
   "ended_at": "2026-02-25T19:08:00+01:00",
   "event": "13-02-2026-rc-toulonnais-asm-clermont-auvergne",
   "id": "alivereti-loaloa-jUumXvZk6Uij4ZisLBh5JA",
+  "jersey_number": 13,
   "match": {
    "captain": false,
    "jersey_espn": "13",
@@ -1078,15 +1195,18 @@
   "player_id": "alivereti-loaloa",
   "prepared": false,
   "price": 180.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/alivereti-loaloa-jUumXvZk6Uij4ZisLBh5JA"
  },
  "alivereti-loaloa-n3sfL7Zezke8moNkbB9qdQ": {
+  "details_checked": true,
   "ended_at": "2026-10-21T20:05:00+01:00",
   "event": "10-10-2026-asm-clermont-auvergne-union-bordeaux-begles-58",
   "id": "alivereti-loaloa-n3sfL7Zezke8moNkbB9qdQ",
+  "jersey_number": 13,
   "match": {
    "captain": false,
    "jersey_espn": "13",
@@ -1102,15 +1222,18 @@
   "player_id": "alivereti-loaloa",
   "prepared": false,
   "price": 152.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/alivereti-loaloa-n3sfL7Zezke8moNkbB9qdQ"
  },
  "alivereti-loaloa-nVUHrgVrmk-rB8KUU7Tjkw": {
+  "details_checked": true,
   "ended_at": "2026-05-05T20:09:00+01:00",
   "event": "16-04-2026-asm-clermont-auvergne-lyon-ou",
   "id": "alivereti-loaloa-nVUHrgVrmk-rB8KUU7Tjkw",
+  "jersey_number": 13,
   "match": {
    "captain": false,
    "jersey_espn": "13",
@@ -1126,15 +1249,18 @@
   "player_id": "alivereti-loaloa",
   "prepared": false,
   "price": 191.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/alivereti-loaloa-nVUHrgVrmk-rB8KUU7Tjkw"
  },
  "alivereti-loaloa-woHDd-s7vUqrNHT8olNNFw": {
+  "details_checked": true,
   "ended_at": "2026-05-28T19:06:00+01:00",
   "event": "14-05-2026-section-paloise-asm-clermont-auvergne",
   "id": "alivereti-loaloa-woHDd-s7vUqrNHT8olNNFw",
+  "jersey_number": 13,
   "match": {
    "captain": false,
    "jersey_espn": "13",
@@ -1150,15 +1276,18 @@
   "player_id": "alivereti-loaloa",
   "prepared": false,
   "price": 151.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/alivereti-loaloa-woHDd-s7vUqrNHT8olNNFw"
  },
  "alivereti-loaloa-z7uJR3YXfUqWmz5ESIQ7CQ": {
+  "details_checked": true,
   "ended_at": "2026-09-23T18:10:00+01:00",
   "event": "14-09-2026-asm-clermont-auvergne-stade-francais",
   "id": "alivereti-loaloa-z7uJR3YXfUqWmz5ESIQ7CQ",
+  "jersey_number": 13,
   "match": {
    "captain": false,
    "jersey_espn": "13",
@@ -1174,15 +1303,18 @@
   "player_id": "alivereti-loaloa",
   "prepared": false,
   "price": 172.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/alivereti-loaloa-z7uJR3YXfUqWmz5ESIQ7CQ"
  },
  "alivereti-raka-1wdVKs8pSUK3tQDlOgn3yQ": {
+  "details_checked": true,
   "ended_at": "2026-05-28T19:06:00+01:00",
   "event": "14-05-2026-section-paloise-asm-clermont-auvergne",
   "id": "alivereti-raka-1wdVKs8pSUK3tQDlOgn3yQ",
+  "jersey_number": 11,
   "match": {
    "captain": false,
    "jersey_espn": "11",
@@ -1198,15 +1330,18 @@
   "player_id": "alivereti-raka",
   "prepared": false,
   "price": 140.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/alivereti-raka-1wdVKs8pSUK3tQDlOgn3yQ"
  },
  "alivereti-raka-3lxFOUKljk-lSz5ksiy51A": {
+  "details_checked": true,
   "ended_at": "2026-05-05T20:09:00+01:00",
   "event": "16-04-2026-asm-clermont-auvergne-lyon-ou",
   "id": "alivereti-raka-3lxFOUKljk-lSz5ksiy51A",
+  "jersey_number": 11,
   "match": {
    "captain": false,
    "jersey_espn": "11",
@@ -1222,6 +1357,7 @@
   "player_id": "alivereti-raka",
   "prepared": false,
   "price": 262.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -1254,23 +1390,28 @@
   "url": "https://mws.com/fr/product/alivereti-raka-Nq4JXHoMQE2mOKIE1KoHNQ"
  },
  "alivereti-raka-kEE9JDZdVEyCftKyZS-9HQ": {
+  "details_checked": true,
   "ended_at": "2026-06-30T19:06:00+01:00",
   "event": "04-06-2026-union-bordeaux-begles-asm-clermont-auvergne",
   "id": "alivereti-raka-kEE9JDZdVEyCftKyZS-9HQ",
+  "jersey_number": 11,
   "match_date": "2026-06-04",
   "player": "Alivereti Raka",
   "player_id": "alivereti-raka",
   "prepared": false,
   "price": 189.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/alivereti-raka-kEE9JDZdVEyCftKyZS-9HQ"
  },
  "alivereti-uqueqe-duguivalu-nvXyFYBij0OXhkQYtljfAw": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:20:00+01:00",
   "event": "28-12-2025-rc-toulonnais-usa-perpignan-31",
   "id": "alivereti-uqueqe-duguivalu-nvXyFYBij0OXhkQYtljfAw",
+  "jersey_number": 13,
   "match": {
    "captain": false,
    "jersey_espn": "13",
@@ -1286,26 +1427,31 @@
   "player_id": "alivereti-duguivalu",
   "prepared": false,
   "price": 269.0,
+  "size": "11",
   "snapshots": [],
   "status": "ended",
   "team": "USA Perpignan",
   "url": "https://mws.com/fr/product/alivereti-uqueqe-duguivalu-nvXyFYBij0OXhkQYtljfAw"
  },
  "allana-sikimeti-ABN1OD9zfU6om0M0OAYgkA": {
+  "details_checked": true,
   "ended_at": "2026-07-14T11:05:00+01:00",
   "event": "27-06-2026-western-force-women-nsw-waratahs-women",
   "id": "allana-sikimeti-ABN1OD9zfU6om0M0OAYgkA",
+  "jersey_number": 1,
   "match_date": "2026-06-27",
   "player": "Allana Sikimeti",
   "player_id": "allana-sikimeti",
   "prepared": false,
   "price": 103.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Western Force Women",
   "url": "https://mws.com/fr/product/allana-sikimeti-ABN1OD9zfU6om0M0OAYgkA"
  },
  "andy-bordelai-4BRRDNc92EGoUF6vZ88qzg": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:09:00+01:00",
   "event": "27-12-2025-aviron-bayonnais-stade-francais",
   "id": "andy-bordelai-4BRRDNc92EGoUF6vZ88qzg",
@@ -1324,15 +1470,18 @@
   "player_id": "andy-bordelai",
   "prepared": false,
   "price": 220.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Aviron Bayonnais",
   "url": "https://mws.com/fr/product/andy-bordelai-4BRRDNc92EGoUF6vZ88qzg"
  },
  "andy-bordelai-6bIwRjh4gEyzujOJiKRpCw": {
+  "details_checked": true,
   "ended_at": "2026-09-14T20:09:00+01:00",
   "event": "05-09-2026-aviron-bayonnais-rc-toulonnais",
   "id": "andy-bordelai-6bIwRjh4gEyzujOJiKRpCw",
+  "jersey_number": 1,
   "match": {
    "captain": false,
    "jersey_espn": "1",
@@ -1348,12 +1497,14 @@
   "player_id": "andy-bordelai",
   "prepared": false,
   "price": 261.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Aviron Bayonnais",
   "url": "https://mws.com/fr/product/andy-bordelai-6bIwRjh4gEyzujOJiKRpCw"
  },
  "ange-capuozzo-GgEFhhEGVk2n795bU3jjhA": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:11:00+01:00",
   "event": "28-12-2025-stade-toulousain-stade-rochelais",
   "id": "ange-capuozzo-GgEFhhEGVk2n795bU3jjhA",
@@ -1372,15 +1523,18 @@
   "player_id": "ange-capuozzo-stade-toulousain",
   "prepared": false,
   "price": 1310.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "Stade Toulousain",
   "url": "https://mws.com/fr/product/ange-capuozzo-GgEFhhEGVk2n795bU3jjhA"
  },
  "anthime-hemery-3w1OXs1Zu0ioE2w992aN-A": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:08:00+01:00",
   "event": "27-12-2025-asm-clermont-auvergne-union-bordeaux-begles",
   "id": "anthime-hemery-3w1OXs1Zu0ioE2w992aN-A",
+  "jersey_number": 19,
   "match": {
    "captain": false,
    "jersey_espn": "19",
@@ -1396,20 +1550,24 @@
   "player_id": "anthime-hemery",
   "prepared": false,
   "price": 240.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/anthime-hemery-3w1OXs1Zu0ioE2w992aN-A"
  },
  "anthime-hemery-6RAYe1mjrUycHMoEtksbpw": {
+  "details_checked": true,
   "ended_at": "2026-06-30T19:06:00+01:00",
   "event": "04-06-2026-union-bordeaux-begles-asm-clermont-auvergne",
   "id": "anthime-hemery-6RAYe1mjrUycHMoEtksbpw",
+  "jersey_number": 21,
   "match_date": "2026-06-04",
   "player": "Anthime Hemery",
   "player_id": "anthime-hemery",
   "prepared": false,
   "price": 120.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -1443,9 +1601,11 @@
   "url": "https://mws.com/fr/product/anthime-hemery-6wwXiCiZdkWCikPEkkwXXA"
  },
  "anthime-hemery-HZos4VZwg0eQzAUTQUnKjg": {
+  "details_checked": true,
   "ended_at": "2026-10-21T20:05:00+01:00",
   "event": "10-10-2026-asm-clermont-auvergne-union-bordeaux-begles-58",
   "id": "anthime-hemery-HZos4VZwg0eQzAUTQUnKjg",
+  "jersey_number": 7,
   "match": {
    "captain": false,
    "jersey_espn": "7",
@@ -1461,6 +1621,7 @@
   "player_id": "anthime-hemery",
   "prepared": false,
   "price": 131.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -1468,7 +1629,7 @@
  },
  "anthime-hemery-VsWOxkg300GmpJWYAA6IGQ": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:18:00+00:00",
+  "end_estimate": "2026-12-09T17:05:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "anthime-hemery-VsWOxkg300GmpJWYAA6IGQ",
   "jersey_number": 7,
@@ -1525,9 +1686,11 @@
   "url": "https://mws.com/fr/product/anthime-hemery-Xv74feqE9USpQCj0v-w80w"
  },
  "anthime-hemery-cp3k_0zT-k6isVQ_cCzGsA": {
+  "details_checked": true,
   "ended_at": "2026-02-04T20:18:00+01:00",
   "event": "23-01-2026-asm-clermont-auvergne-stade-rochelais",
   "id": "anthime-hemery-cp3k_0zT-k6isVQ_cCzGsA",
+  "jersey_number": 19,
   "match": {
    "captain": false,
    "jersey_espn": "19",
@@ -1543,15 +1706,18 @@
   "player_id": "anthime-hemery",
   "prepared": false,
   "price": 121.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/anthime-hemery-cp3k_0zT-k6isVQ_cCzGsA"
  },
  "anthime-hemery-jqd35S8xREuoi8SAuQMFYw": {
+  "details_checked": true,
   "ended_at": "2025-12-17T20:05:00+01:00",
   "event": "06-12-2025-saracens-asm-clermont-auvergne",
   "id": "anthime-hemery-jqd35S8xREuoi8SAuQMFYw",
+  "jersey_number": 7,
   "match": {
    "captain": false,
    "jersey_espn": "7",
@@ -1567,15 +1733,18 @@
   "player_id": "anthime-hemery",
   "prepared": false,
   "price": 164.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/anthime-hemery-jqd35S8xREuoi8SAuQMFYw"
  },
  "anthime-hemery-k1MPcUJ0uUKHimFLsJf11g": {
+  "details_checked": true,
   "ended_at": "2025-12-11T20:09:00+01:00",
   "event": "28-11-2025-asm-clermont-auvergne-stade-francais",
   "id": "anthime-hemery-k1MPcUJ0uUKHimFLsJf11g",
+  "jersey_number": 7,
   "match": {
    "captain": false,
    "jersey_espn": "7",
@@ -1591,15 +1760,18 @@
   "player_id": "anthime-hemery",
   "prepared": false,
   "price": 160.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/anthime-hemery-k1MPcUJ0uUKHimFLsJf11g"
  },
  "anthime-hemery-m9dnBrLo2k-2x-nGQFOMBw": {
+  "details_checked": true,
   "ended_at": "2026-09-23T18:10:00+01:00",
   "event": "14-09-2026-asm-clermont-auvergne-stade-francais",
   "id": "anthime-hemery-m9dnBrLo2k-2x-nGQFOMBw",
+  "jersey_number": 6,
   "match": {
    "captain": false,
    "jersey_espn": "6",
@@ -1615,15 +1787,18 @@
   "player_id": "anthime-hemery",
   "prepared": false,
   "price": 151.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/anthime-hemery-m9dnBrLo2k-2x-nGQFOMBw"
  },
  "anthime-hemery-n1X9lGYLGEOezPKERlTuYQ": {
+  "details_checked": true,
   "ended_at": "2026-05-28T19:06:00+01:00",
   "event": "14-05-2026-section-paloise-asm-clermont-auvergne",
   "id": "anthime-hemery-n1X9lGYLGEOezPKERlTuYQ",
+  "jersey_number": 7,
   "match": {
    "captain": false,
    "jersey_espn": "7",
@@ -1639,29 +1814,35 @@
   "player_id": "anthime-hemery",
   "prepared": false,
   "price": 102.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/anthime-hemery-n1X9lGYLGEOezPKERlTuYQ"
  },
  "anthime-hemery-tDcwuMJHQ0CKf9Gd7a7C3g": {
+  "details_checked": true,
   "ended_at": "2026-09-16T18:07:00+01:00",
   "event": "08-09-2026-lyon-olympique-universitaire-asm-clermont-auvergne",
   "id": "anthime-hemery-tDcwuMJHQ0CKf9Gd7a7C3g",
+  "jersey_number": 22,
   "match_date": "2026-09-08",
   "player": "Anthime Hemery",
   "player_id": "anthime-hemery",
   "prepared": false,
   "price": 144.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/anthime-hemery-tDcwuMJHQ0CKf9Gd7a7C3g"
  },
  "anthony-jelonch-654JlHb1-0mcDZIcYb1FRg": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:11:00+01:00",
   "event": "28-12-2025-stade-toulousain-stade-rochelais",
   "id": "anthony-jelonch-654JlHb1-0mcDZIcYb1FRg",
+  "jersey_number": 7,
   "match": {
    "captain": false,
    "jersey_espn": "7",
@@ -1677,15 +1858,18 @@
   "player_id": "anthony-jelonch",
   "prepared": false,
   "price": 960.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "Stade Toulousain",
   "url": "https://mws.com/fr/product/anthony-jelonch-654JlHb1-0mcDZIcYb1FRg"
  },
  "antoine-aucagne-_-2nSxjGEEassygNY2EajA": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:20:00+01:00",
   "event": "28-12-2025-rc-toulonnais-usa-perpignan-31",
   "id": "antoine-aucagne-_-2nSxjGEEassygNY2EajA",
+  "jersey_number": 22,
   "match": {
    "captain": false,
    "jersey_espn": "22",
@@ -1701,15 +1885,18 @@
   "player_id": "antoine-aucagne",
   "prepared": false,
   "price": 513.0,
+  "size": "8",
   "snapshots": [],
   "status": "ended",
   "team": "USA Perpignan",
   "url": "https://mws.com/fr/product/antoine-aucagne-_-2nSxjGEEassygNY2EajA"
  },
  "antoine-chalus-_pDmondFvUCt0wYOb6iCmw": {
+  "details_checked": true,
   "ended_at": "2025-12-17T20:05:00+01:00",
   "event": "06-12-2025-saracens-asm-clermont-auvergne",
   "id": "antoine-chalus-_pDmondFvUCt0wYOb6iCmw",
+  "jersey_number": 6,
   "match": {
    "captain": null,
    "jersey_espn": null,
@@ -1725,6 +1912,7 @@
   "player_id": "antoine-chalus",
   "prepared": false,
   "price": 151.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -1785,9 +1973,11 @@
   "url": "https://mws.com/fr/product/antoine-chalus-cercy-zuRIMredWESiLAb7SJPHDw"
  },
  "antoine-dupont-B6fQDBFhC0GI1dI698G5pw": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:11:00+01:00",
   "event": "28-12-2025-stade-toulousain-stade-rochelais",
   "id": "antoine-dupont-B6fQDBFhC0GI1dI698G5pw",
+  "jersey_number": 9,
   "match": {
    "captain": false,
    "jersey_espn": "9",
@@ -1803,15 +1993,18 @@
   "player_id": "antoine-dupont",
   "prepared": false,
   "price": 11054.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "Stade Toulousain",
   "url": "https://mws.com/fr/product/antoine-dupont-B6fQDBFhC0GI1dI698G5pw"
  },
  "antoine-gibert-DhH1O3MsOkGqHIrU9nEXqg": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:13:00+01:00",
   "event": "27-12-2025-racing-92-us-montauban-94",
   "id": "antoine-gibert-DhH1O3MsOkGqHIrU9nEXqg",
+  "jersey_number": 21,
   "match": {
    "captain": false,
    "jersey_espn": "21",
@@ -1827,15 +2020,18 @@
   "player_id": "antoine-gibert",
   "prepared": false,
   "price": 220.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "Racing 92",
   "url": "https://mws.com/fr/product/antoine-gibert-DhH1O3MsOkGqHIrU9nEXqg"
  },
  "antoine-hastoy-vtK4KtQmV0icFUsvQSAxeA": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:11:00+01:00",
   "event": "28-12-2025-stade-toulousain-stade-rochelais-31",
   "id": "antoine-hastoy-vtK4KtQmV0icFUsvQSAxeA",
+  "jersey_number": 10,
   "match": {
    "captain": false,
    "jersey_espn": "10",
@@ -1851,15 +2047,18 @@
   "player_id": "antoine-hastoy",
   "prepared": false,
   "price": 391.0,
+  "size": "9",
   "snapshots": [],
   "status": "ended",
   "team": "Stade Rochelais",
   "url": "https://mws.com/fr/product/antoine-hastoy-vtK4KtQmV0icFUsvQSAxeA"
  },
  "archie-van-der-flier-gLICAKW7NECNI2L6zoR55g": {
+  "details_checked": true,
   "ended_at": "2026-04-05T16:03:00+01:00",
   "event": "28-03-2026-gloucester-rugby-leicester-tigers-87",
   "id": "archie-van-der-flier-gLICAKW7NECNI2L6zoR55g",
+  "jersey_number": 17,
   "match": {
    "captain": false,
    "jersey_espn": "17",
@@ -1875,15 +2074,18 @@
   "player_id": "archie-van-der-flier",
   "prepared": false,
   "price": 201.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Leicester Tigers",
   "url": "https://mws.com/fr/product/archie-van-der-flier-gLICAKW7NECNI2L6zoR55g"
  },
  "arno-botha-o9f7IovSTE2ws7bAcSmxYw": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:08:00+01:00",
   "event": "27-12-2025-castres-olympique-lyon-olympique-universitaire-53",
   "id": "arno-botha-o9f7IovSTE2ws7bAcSmxYw",
+  "jersey_number": 5,
   "match": {
    "captain": false,
    "jersey_espn": "5",
@@ -1899,15 +2101,18 @@
   "player_id": "arno-botha",
   "prepared": false,
   "price": 160.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Lyon Olympique Universitaire",
   "url": "https://mws.com/fr/product/arno-botha-o9f7IovSTE2ws7bAcSmxYw"
  },
  "arthur-clark-JyA2DyPU0UOn_AuX4rL7wA": {
+  "details_checked": true,
   "ended_at": "2026-03-31T11:07:00+01:00",
   "event": "21-03-2026-harlequins-gloucester-rugby",
   "id": "arthur-clark-JyA2DyPU0UOn_AuX4rL7wA",
+  "jersey_number": 4,
   "match": {
    "captain": false,
    "jersey_espn": "4",
@@ -1923,15 +2128,18 @@
   "player_id": "arthur-clark",
   "prepared": false,
   "price": 139.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Gloucester Rugby",
   "url": "https://mws.com/fr/product/arthur-clark-JyA2DyPU0UOn_AuX4rL7wA"
  },
  "arthur-clark-OCG1RFPKy0Oe1UpvQpFDvg": {
+  "details_checked": true,
   "ended_at": "2026-06-06T18:05:00+01:00",
   "event": "30-05-2026-northampton-saints-gloucester-rugby",
   "id": "arthur-clark-OCG1RFPKy0Oe1UpvQpFDvg",
+  "jersey_number": 4,
   "match": {
    "captain": false,
    "jersey_espn": "4",
@@ -1947,6 +2155,7 @@
   "player_id": "arthur-clark",
   "prepared": false,
   "price": 90.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Gloucester Rugby",
@@ -1980,9 +2189,11 @@
   "url": "https://mws.com/fr/product/arthur-clark-RrvM7_2jKkat__dgB0ECnQ"
  },
  "arthur-clark-bACNslEUDEq7_vD4rNVvAg": {
+  "details_checked": true,
   "ended_at": "2026-04-08T21:10:00+01:00",
   "event": "28-03-2026-gloucester-rugby-leicester-tigers",
   "id": "arthur-clark-bACNslEUDEq7_vD4rNVvAg",
+  "jersey_number": 4,
   "match": {
    "captain": false,
    "jersey_espn": "4",
@@ -1998,6 +2209,7 @@
   "player_id": "arthur-clark",
   "prepared": false,
   "price": 138.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Gloucester Rugby",
@@ -2021,6 +2233,7 @@
   "url": "https://mws.com/fr/product/arthur-green-fAlr6FpZl0OAy47Cb9ZPCQ"
  },
  "arthur-iturria-xV_ptADp9Ee11mxSC8iTQg": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:09:00+01:00",
   "event": "27-12-2025-aviron-bayonnais-stade-francais",
   "id": "arthur-iturria-xV_ptADp9Ee11mxSC8iTQg",
@@ -2039,15 +2252,18 @@
   "player_id": "arthur-iturria",
   "prepared": false,
   "price": 390.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Aviron Bayonnais",
   "url": "https://mws.com/fr/product/arthur-iturria-xV_ptADp9Ee11mxSC8iTQg"
  },
  "arthur-retiere-gVwy3yJi7kyxGh5Qe_SE1A": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:12:00+01:00",
   "event": "27-12-2025-asm-clermont-auvergne-union-bordeaux-begles-33",
   "id": "arthur-retiere-gVwy3yJi7kyxGh5Qe_SE1A",
+  "jersey_number": 21,
   "match": {
    "captain": false,
    "jersey_espn": "21",
@@ -2063,15 +2279,18 @@
   "player_id": "arthur-retiere",
   "prepared": false,
   "price": 450.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "Union Bordeaux Bègles",
   "url": "https://mws.com/fr/product/arthur-retiere-gVwy3yJi7kyxGh5Qe_SE1A"
  },
  "arthur-vincent--Ad-Y27ivUu9pBM_pW_jbw": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:06:00+01:00",
   "event": "28-12-2025-section-paloise-montpellier-herault-rugby-16",
   "id": "arthur-vincent--Ad-Y27ivUu9pBM_pW_jbw",
+  "jersey_number": 13,
   "match": {
    "captain": false,
    "jersey_espn": "13",
@@ -2087,15 +2306,18 @@
   "player_id": "arthur-vincent",
   "prepared": false,
   "price": 245.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "Montpellier Hérault Rugby",
   "url": "https://mws.com/fr/product/arthur-vincent--Ad-Y27ivUu9pBM_pW_jbw"
  },
  "aurelien-azar-S0YADkDY40-5tjrSR8uJ_Q": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:17:00+01:00",
   "event": "27-12-2025-castres-olympique-lyon-olympique-universitaire",
   "id": "aurelien-azar-S0YADkDY40-5tjrSR8uJ_Q",
+  "jersey_number": 3,
   "match": {
    "captain": false,
    "jersey_espn": "3",
@@ -2111,6 +2333,7 @@
   "player_id": "aurelien-azar",
   "prepared": false,
   "price": 140.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Castres Olympique",
@@ -2134,9 +2357,11 @@
   "url": "https://mws.com/fr/product/austin-emens-6p30xRdIzU2bejWf8zEv3Q"
  },
  "axel-desperes-rigou-DVyMvUJ_mUiF6jYjA_Bvnw": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:11:00+01:00",
   "event": "28-12-2025-section-paloise-montpellier-herault-rugby",
   "id": "axel-desperes-rigou-DVyMvUJ_mUiF6jYjA_Bvnw",
+  "jersey_number": 10,
   "match": {
    "captain": null,
    "jersey_espn": null,
@@ -2152,15 +2377,18 @@
   "player_id": "axel-desperes-rigou-section-paloise",
   "prepared": false,
   "price": 330.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "Section Paloise",
   "url": "https://mws.com/fr/product/axel-desperes-rigou-DVyMvUJ_mUiF6jYjA_Bvnw"
  },
  "axel-guillaud-4idiJvvwA0maAfmVhvWkcA": {
+  "details_checked": true,
   "ended_at": "2025-12-17T20:05:00+01:00",
   "event": "06-12-2025-saracens-asm-clermont-auvergne",
   "id": "axel-guillaud-4idiJvvwA0maAfmVhvWkcA",
+  "jersey_number": 15,
   "match": {
    "captain": false,
    "jersey_espn": "15",
@@ -2176,15 +2404,18 @@
   "player_id": "axel-guillaud",
   "prepared": false,
   "price": 190.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/axel-guillaud-4idiJvvwA0maAfmVhvWkcA"
  },
  "axel-guillaud-Q4_yrs6s30OWzJSD5PseQw": {
+  "details_checked": true,
   "ended_at": "2026-01-17T12:08:00+01:00",
   "event": "10-01-2026-asm-clermont-auvergne-glasgow-warriors",
   "id": "axel-guillaud-Q4_yrs6s30OWzJSD5PseQw",
+  "jersey_number": 15,
   "match": {
    "captain": false,
    "jersey_espn": "15",
@@ -2200,15 +2431,18 @@
   "player_id": "axel-guillaud",
   "prepared": false,
   "price": 202.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/axel-guillaud-Q4_yrs6s30OWzJSD5PseQw"
  },
  "aymeric-luc-nb1WTqxWZ0u05F2ocIi6mg": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:11:00+01:00",
   "event": "28-12-2025-section-paloise-montpellier-herault-rugby",
   "id": "aymeric-luc-nb1WTqxWZ0u05F2ocIi6mg",
+  "jersey_number": 15,
   "match": {
    "captain": false,
    "jersey_espn": "15",
@@ -2224,15 +2458,18 @@
   "player_id": "aymeric-luc",
   "prepared": false,
   "price": 240.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "Section Paloise",
   "url": "https://mws.com/fr/product/aymeric-luc-nb1WTqxWZ0u05F2ocIi6mg"
  },
  "baptiste-cope-SwvWN_9_lUaRvxadWL-CIQ": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:17:00+01:00",
   "event": "27-12-2025-castres-olympique-lyon-olympique-universitaire",
   "id": "baptiste-cope-SwvWN_9_lUaRvxadWL-CIQ",
+  "jersey_number": 7,
   "match": {
    "captain": false,
    "jersey_espn": "7",
@@ -2248,12 +2485,14 @@
   "player_id": "baptiste-cope",
   "prepared": false,
   "price": 165.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Castres Olympique",
   "url": "https://mws.com/fr/product/baptiste-cope-SwvWN_9_lUaRvxadWL-CIQ"
  },
  "baptiste-delaporte-oAiYMqo_CEKrmNqO_FvUdA": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:17:00+01:00",
   "event": "27-12-2025-castres-olympique-lyon-olympique-universitaire",
   "id": "baptiste-delaporte-oAiYMqo_CEKrmNqO_FvUdA",
@@ -2272,15 +2511,18 @@
   "player_id": "baptiste-delaporte",
   "prepared": false,
   "price": 190.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Castres Olympique",
   "url": "https://mws.com/fr/product/baptiste-delaporte-oAiYMqo_CEKrmNqO_FvUdA"
  },
  "baptiste-erdocio-JrVxIpKXRUOQB5lWpCXaQw": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:06:00+01:00",
   "event": "28-12-2025-section-paloise-montpellier-herault-rugby-16",
   "id": "baptiste-erdocio-JrVxIpKXRUOQB5lWpCXaQw",
+  "jersey_number": 1,
   "match": {
    "captain": false,
    "jersey_espn": "1",
@@ -2296,15 +2538,18 @@
   "player_id": "baptiste-erdocio",
   "prepared": false,
   "price": 170.0,
+  "size": "4XL",
   "snapshots": [],
   "status": "ended",
   "team": "Montpellier Hérault Rugby",
   "url": "https://mws.com/fr/product/baptiste-erdocio-JrVxIpKXRUOQB5lWpCXaQw"
  },
  "baptiste-germain-BwDPUT18qUuzxCh8Mr1ivw": {
+  "details_checked": true,
   "ended_at": "2026-10-21T20:05:00+01:00",
   "event": "10-10-2026-asm-clermont-auvergne-union-bordeaux-begles-58",
   "id": "baptiste-germain-BwDPUT18qUuzxCh8Mr1ivw",
+  "jersey_number": 20,
   "match": {
    "captain": false,
    "jersey_espn": "20",
@@ -2320,6 +2565,7 @@
   "player_id": "baptiste-germain",
   "prepared": false,
   "price": 130.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -2327,7 +2573,7 @@
  },
  "baptiste-germain-Pk3OJ3LX00SeEOxOOS5L8w": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:18:00+00:00",
+  "end_estimate": "2026-12-09T17:05:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "baptiste-germain-Pk3OJ3LX00SeEOxOOS5L8w",
   "jersey_number": 20,
@@ -2357,9 +2603,11 @@
   "url": "https://mws.com/fr/product/baptiste-germain-Pk3OJ3LX00SeEOxOOS5L8w"
  },
  "baptiste-germain-TQc8YxQYE0WamMpaWN5nng": {
+  "details_checked": true,
   "ended_at": "2026-09-23T18:10:00+01:00",
   "event": "14-09-2026-asm-clermont-auvergne-stade-francais",
   "id": "baptiste-germain-TQc8YxQYE0WamMpaWN5nng",
+  "jersey_number": 20,
   "match": {
    "captain": false,
    "jersey_espn": "20",
@@ -2375,6 +2623,7 @@
   "player_id": "baptiste-germain",
   "prepared": false,
   "price": 145.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -2408,9 +2657,11 @@
   "url": "https://mws.com/fr/product/baptiste-germain-j-dOo_BZ6UeuGbsVw_g7Bw"
  },
  "baptiste-heguy-HudnkJPJ_02g8m5p_nxAfQ": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:09:00+01:00",
   "event": "27-12-2025-aviron-bayonnais-stade-francais",
   "id": "baptiste-heguy-HudnkJPJ_02g8m5p_nxAfQ",
+  "jersey_number": 19,
   "match": {
    "captain": false,
    "jersey_espn": "19",
@@ -2426,26 +2677,31 @@
   "player_id": "baptiste-heguy",
   "prepared": false,
   "price": 220.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "Aviron Bayonnais",
   "url": "https://mws.com/fr/product/baptiste-heguy-HudnkJPJ_02g8m5p_nxAfQ"
  },
  "baptiste-jauneau-2jRMW0zwVk-B3dueNtOgrw": {
+  "details_checked": true,
   "ended_at": "2026-06-30T19:06:00+01:00",
   "event": "04-06-2026-union-bordeaux-begles-asm-clermont-auvergne",
   "id": "baptiste-jauneau-2jRMW0zwVk-B3dueNtOgrw",
+  "jersey_number": 9,
   "match_date": "2026-06-04",
   "player": "Baptiste Jauneau",
   "player_id": "baptiste-jauneau",
   "prepared": false,
   "price": 220.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/baptiste-jauneau-2jRMW0zwVk-B3dueNtOgrw"
  },
  "baptiste-jauneau-ABzuN7SdTUCxxdaQxHkKMw": {
+  "details_checked": true,
   "ended_at": "2025-12-11T20:09:00+01:00",
   "event": "28-11-2025-asm-clermont-auvergne-stade-francais",
   "id": "baptiste-jauneau-ABzuN7SdTUCxxdaQxHkKMw",
@@ -2464,6 +2720,7 @@
   "player_id": "100e-apparition",
   "prepared": false,
   "price": 550.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -2496,6 +2753,7 @@
   "url": "https://mws.com/fr/product/baptiste-jauneau-JtHbXClHd0SPQrOqWW40ww"
  },
  "baptiste-jauneau-Lu_NRwyXBUmeMaJd0coTPw": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:08:00+01:00",
   "event": "27-12-2025-asm-clermont-auvergne-union-bordeaux-begles",
   "id": "baptiste-jauneau-Lu_NRwyXBUmeMaJd0coTPw",
@@ -2514,15 +2772,18 @@
   "player_id": "baptiste-jauneau",
   "prepared": false,
   "price": 710.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/baptiste-jauneau-Lu_NRwyXBUmeMaJd0coTPw"
  },
  "baptiste-jauneau-NMCccfopNECW9DCJH-JcKw": {
+  "details_checked": true,
   "ended_at": "2026-05-05T20:09:00+01:00",
   "event": "16-04-2026-asm-clermont-auvergne-lyon-ou",
   "id": "baptiste-jauneau-NMCccfopNECW9DCJH-JcKw",
+  "jersey_number": 9,
   "match": {
    "captain": true,
    "jersey_espn": "9",
@@ -2538,6 +2799,7 @@
   "player_id": "baptiste-jauneau",
   "prepared": false,
   "price": 261.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -2570,9 +2832,11 @@
   "url": "https://mws.com/fr/product/baptiste-jauneau-QLBd-xyXtkGkyg84jxTpzg"
  },
  "baptiste-jauneau-UAb1dvWqMEK5uLSU5vgcNQ": {
+  "details_checked": true,
   "ended_at": "2026-02-25T19:08:00+01:00",
   "event": "13-02-2026-rc-toulonnais-asm-clermont-auvergne",
   "id": "baptiste-jauneau-UAb1dvWqMEK5uLSU5vgcNQ",
+  "jersey_number": 20,
   "match": {
    "captain": false,
    "jersey_espn": "20",
@@ -2588,6 +2852,7 @@
   "player_id": "baptiste-jauneau",
   "prepared": false,
   "price": 240.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -2620,9 +2885,11 @@
   "url": "https://mws.com/fr/product/baptiste-jauneau-ZzzxAJIvkUK1b23YSu_-Pw"
  },
  "baptiste-jauneau-dxfO1bUVrkWCMl44pJeY1g": {
+  "details_checked": true,
   "ended_at": "2026-05-28T19:06:00+01:00",
   "event": "14-05-2026-section-paloise-asm-clermont-auvergne",
   "id": "baptiste-jauneau-dxfO1bUVrkWCMl44pJeY1g",
+  "jersey_number": 9,
   "match": {
    "captain": true,
    "jersey_espn": "9",
@@ -2638,6 +2905,7 @@
   "player_id": "baptiste-jauneau",
   "prepared": false,
   "price": 224.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -2645,7 +2913,7 @@
  },
  "baptiste-jauneau-j00BBA_ZgUWzlzzqaxDAGQ": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:18:00+00:00",
+  "end_estimate": "2026-12-09T17:05:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "baptiste-jauneau-j00BBA_ZgUWzlzzqaxDAGQ",
   "match": {
@@ -2674,6 +2942,7 @@
   "url": "https://mws.com/fr/product/baptiste-jauneau-j00BBA_ZgUWzlzzqaxDAGQ"
  },
  "baptiste-jauneau-jlM4nCMCiESr1INyZZf7lQ": {
+  "details_checked": true,
   "ended_at": "2026-09-16T18:07:00+01:00",
   "event": "08-09-2026-lyon-olympique-universitaire-asm-clermont-auvergne",
   "id": "baptiste-jauneau-jlM4nCMCiESr1INyZZf7lQ",
@@ -2682,15 +2951,18 @@
   "player_id": "baptiste-jauneau",
   "prepared": false,
   "price": 201.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/baptiste-jauneau-jlM4nCMCiESr1INyZZf7lQ"
  },
  "baptiste-jauneau-rH_7ACO8H0ugURpc3VHYXA": {
+  "details_checked": true,
   "ended_at": "2026-03-31T19:05:00+01:00",
   "event": "20-03-2026-asm-clermont-auvergne-montpellier-herault-rugby",
   "id": "baptiste-jauneau-rH_7ACO8H0ugURpc3VHYXA",
+  "jersey_number": 9,
   "match": {
    "captain": false,
    "jersey_espn": "9",
@@ -2706,12 +2978,14 @@
   "player_id": "baptiste-jauneau",
   "prepared": false,
   "price": 422.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/baptiste-jauneau-rH_7ACO8H0ugURpc3VHYXA"
  },
  "baptiste-jauneau-uQMY702v-UWbaW2zrVsgSQ": {
+  "details_checked": true,
   "ended_at": "2026-09-23T18:10:00+01:00",
   "event": "14-09-2026-asm-clermont-auvergne-stade-francais",
   "id": "baptiste-jauneau-uQMY702v-UWbaW2zrVsgSQ",
@@ -2730,15 +3004,18 @@
   "player_id": "baptiste-jauneau",
   "prepared": false,
   "price": 250.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/baptiste-jauneau-uQMY702v-UWbaW2zrVsgSQ"
  },
  "baptiste-jauneau-zjtOgO6wF0CjSTux2PGe-A": {
+  "details_checked": true,
   "ended_at": "2025-12-17T20:05:00+01:00",
   "event": "06-12-2025-saracens-asm-clermont-auvergne",
   "id": "baptiste-jauneau-zjtOgO6wF0CjSTux2PGe-A",
+  "jersey_number": 9,
   "match": {
    "captain": null,
    "jersey_espn": null,
@@ -2754,15 +3031,18 @@
   "player_id": "baptiste-jauneau-asm-clermont-auvergne",
   "prepared": false,
   "price": 300.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/baptiste-jauneau-zjtOgO6wF0CjSTux2PGe-A"
  },
  "baptiste-serin-r_p18dlxdUG9FR-JUWraWw": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:11:00+01:00",
   "event": "28-12-2025-rc-toulonnais-usa-perpignan",
   "id": "baptiste-serin-r_p18dlxdUG9FR-JUWraWw",
+  "jersey_number": 21,
   "match": {
    "captain": false,
    "jersey_espn": "21",
@@ -2778,6 +3058,7 @@
   "player_id": "baptiste-serin",
   "prepared": false,
   "price": 570.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "RC Toulonnais",
@@ -2811,9 +3092,11 @@
   "url": "https://mws.com/fr/product/barnabe-massa--nXW8_PtnEe3vNaoO0_Rcw"
  },
  "barnabe-massa-7Ty7ONSlTU2ospnDInxaDg": {
+  "details_checked": true,
   "ended_at": "2026-05-28T19:06:00+01:00",
   "event": "14-05-2026-section-paloise-asm-clermont-auvergne",
   "id": "barnabe-massa-7Ty7ONSlTU2ospnDInxaDg",
+  "jersey_number": 2,
   "match": {
    "captain": false,
    "jersey_espn": "2",
@@ -2829,15 +3112,18 @@
   "player_id": "barnabe-massa",
   "prepared": false,
   "price": 130.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/barnabe-massa-7Ty7ONSlTU2ospnDInxaDg"
  },
  "barnabe-massa-9DWLgo2SuEuRALXhJ4oV_A": {
+  "details_checked": true,
   "ended_at": "2025-12-11T20:09:00+01:00",
   "event": "28-11-2025-asm-clermont-auvergne-stade-francais",
   "id": "barnabe-massa-9DWLgo2SuEuRALXhJ4oV_A",
+  "jersey_number": 2,
   "match": {
    "captain": false,
    "jersey_espn": "2",
@@ -2853,15 +3139,18 @@
   "player_id": "barnabe-massa",
   "prepared": false,
   "price": 261.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/barnabe-massa-9DWLgo2SuEuRALXhJ4oV_A"
  },
  "barnabe-massa-B1BWS4oWwEuKQ1CoGDo0Vg": {
+  "details_checked": true,
   "ended_at": "2026-01-17T12:08:00+01:00",
   "event": "10-01-2026-asm-clermont-auvergne-glasgow-warriors",
   "id": "barnabe-massa-B1BWS4oWwEuKQ1CoGDo0Vg",
+  "jersey_number": 2,
   "match": {
    "captain": false,
    "jersey_espn": "2",
@@ -2877,6 +3166,7 @@
   "player_id": "barnabe-massa",
   "prepared": false,
   "price": 281.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -2884,7 +3174,7 @@
  },
  "barnabe-massa-Fl-p2aU6s0StpbnzSVCgXw": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:18:00+00:00",
+  "end_estimate": "2026-12-09T17:05:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "barnabe-massa-Fl-p2aU6s0StpbnzSVCgXw",
   "jersey_number": 2,
@@ -2902,11 +3192,15 @@
   "player": "Barnabé Massa",
   "player_id": "barnabe-massa",
   "prepared": false,
-  "price": 57.0,
+  "price": 74.0,
   "snapshots": [
    [
     "2026-12-05T11:18:27+00:00",
     57.0
+   ],
+   [
+    "2026-12-05T13:05:44+00:00",
+    74.0
    ]
   ],
   "status": "live",
@@ -2914,9 +3208,11 @@
   "url": "https://mws.com/fr/product/barnabe-massa-Fl-p2aU6s0StpbnzSVCgXw"
  },
  "barnabe-massa-_JKOhjqm4kWviH5ONDzBUQ": {
+  "details_checked": true,
   "ended_at": "2026-09-23T18:10:00+01:00",
   "event": "14-09-2026-asm-clermont-auvergne-stade-francais",
   "id": "barnabe-massa-_JKOhjqm4kWviH5ONDzBUQ",
+  "jersey_number": 16,
   "match": {
    "captain": false,
    "jersey_espn": "16",
@@ -2932,20 +3228,24 @@
   "player_id": "barnabe-massa",
   "prepared": false,
   "price": 151.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/barnabe-massa-_JKOhjqm4kWviH5ONDzBUQ"
  },
  "barnabe-massa-fYvS2HT9QUOtkY5xsb78iQ": {
+  "details_checked": true,
   "ended_at": "2026-09-16T18:07:00+01:00",
   "event": "08-09-2026-lyon-olympique-universitaire-asm-clermont-auvergne",
   "id": "barnabe-massa-fYvS2HT9QUOtkY5xsb78iQ",
+  "jersey_number": 2,
   "match_date": "2026-09-08",
   "player": "Barnabé Massa",
   "player_id": "barnabe-massa",
   "prepared": false,
   "price": 200.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -3006,9 +3306,11 @@
   "url": "https://mws.com/fr/product/barnabe-massa-sFB7vADPxk-QofwLnz8H8w"
  },
  "barnabe-massa-xQ2hRIEqX0Gy4PfMvSQNXA": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:08:00+01:00",
   "event": "27-12-2025-asm-clermont-auvergne-union-bordeaux-begles",
   "id": "barnabe-massa-xQ2hRIEqX0Gy4PfMvSQNXA",
+  "jersey_number": 2,
   "match": {
    "captain": false,
    "jersey_espn": "2",
@@ -3024,29 +3326,35 @@
   "player_id": "barnabe-massa",
   "prepared": false,
   "price": 280.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/barnabe-massa-xQ2hRIEqX0Gy4PfMvSQNXA"
  },
  "barnabe-massa-yUm2u9KYRkKleuq6BMkCHQ": {
+  "details_checked": true,
   "ended_at": "2026-06-30T19:06:00+01:00",
   "event": "04-06-2026-union-bordeaux-begles-asm-clermont-auvergne",
   "id": "barnabe-massa-yUm2u9KYRkKleuq6BMkCHQ",
+  "jersey_number": 2,
   "match_date": "2026-06-04",
   "player": "Barnabé Massa",
   "player_id": "barnabe-massa",
   "prepared": false,
   "price": 110.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/barnabe-massa-yUm2u9KYRkKleuq6BMkCHQ"
  },
  "barnabe-massa-ycIq4ZTSwUC7OMhxdyU7WQ": {
+  "details_checked": true,
   "ended_at": "2026-02-04T20:18:00+01:00",
   "event": "23-01-2026-asm-clermont-auvergne-stade-rochelais",
   "id": "barnabe-massa-ycIq4ZTSwUC7OMhxdyU7WQ",
+  "jersey_number": 2,
   "match": {
    "captain": false,
    "jersey_espn": "2",
@@ -3062,12 +3370,14 @@
   "player_id": "barnabe-massa",
   "prepared": false,
   "price": 158.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/barnabe-massa-ycIq4ZTSwUC7OMhxdyU7WQ"
  },
  "bastien-chalureau-gefd0E1dmUqLDTNM3xP-9g": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:06:00+01:00",
   "event": "28-12-2025-section-paloise-montpellier-herault-rugby-16",
   "id": "bastien-chalureau-gefd0E1dmUqLDTNM3xP-9g",
@@ -3086,15 +3396,18 @@
   "player_id": "bastien-chalureau",
   "prepared": false,
   "price": 160.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Montpellier Hérault Rugby",
   "url": "https://mws.com/fr/product/bastien-chalureau-gefd0E1dmUqLDTNM3xP-9g"
  },
  "bastien-chinarro-Bfen7uZUA0Cgvkuilf9ZVg": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:20:00+01:00",
   "event": "28-12-2025-rc-toulonnais-usa-perpignan-31",
   "id": "bastien-chinarro-Bfen7uZUA0Cgvkuilf9ZVg",
+  "jersey_number": 4,
   "match": {
    "captain": false,
    "jersey_espn": "4",
@@ -3110,15 +3423,18 @@
   "player_id": "bastien-chinarro",
   "prepared": false,
   "price": 221.0,
+  "size": "11",
   "snapshots": [],
   "status": "ended",
   "team": "USA Perpignan",
   "url": "https://mws.com/fr/product/bastien-chinarro-Bfen7uZUA0Cgvkuilf9ZVg"
  },
  "bastien-taillefer-sgpDVsMZSk2M3JLK66FyGA": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:12:00+01:00",
   "event": "27-12-2025-asm-clermont-auvergne-union-bordeaux-begles-33",
   "id": "bastien-taillefer-sgpDVsMZSk2M3JLK66FyGA",
+  "jersey_number": 19,
   "match": {
    "captain": false,
    "jersey_espn": "19",
@@ -3134,15 +3450,18 @@
   "player_id": "bastien-taillefer",
   "prepared": false,
   "price": 340.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "Union Bordeaux Bègles",
   "url": "https://mws.com/fr/product/bastien-taillefer-sgpDVsMZSk2M3JLK66FyGA"
  },
  "bautista-delguy-8nguQ_Hdo0qgl4bOj4HcPA": {
+  "details_checked": true,
   "ended_at": "2026-01-17T12:08:00+01:00",
   "event": "10-01-2026-asm-clermont-auvergne-glasgow-warriors",
   "id": "bautista-delguy-8nguQ_Hdo0qgl4bOj4HcPA",
+  "jersey_number": 14,
   "match": {
    "captain": false,
    "jersey_espn": "14",
@@ -3158,15 +3477,18 @@
   "player_id": "bautista-delguy",
   "prepared": false,
   "price": 161.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/bautista-delguy-8nguQ_Hdo0qgl4bOj4HcPA"
  },
  "bautista-delguy-9ylm8Q9rW0CFfbaZbGUNbw": {
+  "details_checked": true,
   "ended_at": "2026-09-23T18:10:00+01:00",
   "event": "14-09-2026-asm-clermont-auvergne-stade-francais",
   "id": "bautista-delguy-9ylm8Q9rW0CFfbaZbGUNbw",
+  "jersey_number": 14,
   "match": {
    "captain": false,
    "jersey_espn": "14",
@@ -3182,6 +3504,7 @@
   "player_id": "bautista-delguy",
   "prepared": false,
   "price": 165.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -3215,9 +3538,11 @@
   "url": "https://mws.com/fr/product/bautista-delguy-CJuzg6aNfUGnolV5WmEJvA"
  },
  "bautista-delguy-FOFZN3n7XkuRRN6mIdgApQ": {
+  "details_checked": true,
   "ended_at": "2026-02-04T20:18:00+01:00",
   "event": "23-01-2026-asm-clermont-auvergne-stade-rochelais",
   "id": "bautista-delguy-FOFZN3n7XkuRRN6mIdgApQ",
+  "jersey_number": 14,
   "match": {
    "captain": false,
    "jersey_espn": "14",
@@ -3233,15 +3558,18 @@
   "player_id": "bautista-delguy",
   "prepared": false,
   "price": 151.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/bautista-delguy-FOFZN3n7XkuRRN6mIdgApQ"
  },
  "bautista-delguy-IZWwfw15XUOrnAyovzd5Dw": {
+  "details_checked": true,
   "ended_at": "2025-12-17T20:05:00+01:00",
   "event": "06-12-2025-saracens-asm-clermont-auvergne",
   "id": "bautista-delguy-IZWwfw15XUOrnAyovzd5Dw",
+  "jersey_number": 11,
   "match": {
    "captain": false,
    "jersey_espn": "11",
@@ -3257,15 +3585,18 @@
   "player_id": "bautista-delguy",
   "prepared": false,
   "price": 240.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/bautista-delguy-IZWwfw15XUOrnAyovzd5Dw"
  },
  "bautista-delguy-LZBhcbD430SGzAR9z5YJNg": {
+  "details_checked": true,
   "ended_at": "2025-12-11T20:09:00+01:00",
   "event": "28-11-2025-asm-clermont-auvergne-stade-francais",
   "id": "bautista-delguy-LZBhcbD430SGzAR9z5YJNg",
+  "jersey_number": 14,
   "match": {
    "captain": false,
    "jersey_espn": "14",
@@ -3281,6 +3612,7 @@
   "player_id": "bautista-delguy",
   "prepared": false,
   "price": 263.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -3314,9 +3646,11 @@
   "url": "https://mws.com/fr/product/bautista-delguy-NG1NBbJjcUuBAe6pL1rbZw"
  },
  "bautista-delguy-UNUNQQbAe0G99l04zV4Xog": {
+  "details_checked": true,
   "ended_at": "2026-02-25T19:08:00+01:00",
   "event": "13-02-2026-rc-toulonnais-asm-clermont-auvergne",
   "id": "bautista-delguy-UNUNQQbAe0G99l04zV4Xog",
+  "jersey_number": 14,
   "match": {
    "captain": false,
    "jersey_espn": "14",
@@ -3332,15 +3666,18 @@
   "player_id": "bautista-delguy",
   "prepared": false,
   "price": 171.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/bautista-delguy-UNUNQQbAe0G99l04zV4Xog"
  },
  "bautista-delguy-UtuA2o1awkyT4jYFQ6x67w": {
+  "details_checked": true,
   "ended_at": "2026-05-05T20:09:00+01:00",
   "event": "16-04-2026-asm-clermont-auvergne-lyon-ou",
   "id": "bautista-delguy-UtuA2o1awkyT4jYFQ6x67w",
+  "jersey_number": 14,
   "match": {
    "captain": false,
    "jersey_espn": "14",
@@ -3356,15 +3693,18 @@
   "player_id": "bautista-delguy",
   "prepared": false,
   "price": 161.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/bautista-delguy-UtuA2o1awkyT4jYFQ6x67w"
  },
  "bautista-delguy-jt1CInSUlUeZSCRiged8QQ": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:08:00+01:00",
   "event": "27-12-2025-asm-clermont-auvergne-union-bordeaux-begles",
   "id": "bautista-delguy-jt1CInSUlUeZSCRiged8QQ",
+  "jersey_number": 14,
   "match": {
    "captain": false,
    "jersey_espn": "14",
@@ -3380,15 +3720,18 @@
   "player_id": "bautista-delguy",
   "prepared": false,
   "price": 421.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/bautista-delguy-jt1CInSUlUeZSCRiged8QQ"
  },
  "bautista-delguy-lH0XEAxOtUOCHCmpo1QW3Q": {
+  "details_checked": true,
   "ended_at": "2026-03-31T19:05:00+01:00",
   "event": "20-03-2026-asm-clermont-auvergne-montpellier-herault-rugby",
   "id": "bautista-delguy-lH0XEAxOtUOCHCmpo1QW3Q",
+  "jersey_number": 14,
   "match": {
    "captain": false,
    "jersey_espn": "14",
@@ -3404,29 +3747,35 @@
   "player_id": "bautista-delguy",
   "prepared": false,
   "price": 141.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/bautista-delguy-lH0XEAxOtUOCHCmpo1QW3Q"
  },
  "bautista-delguy-rmUBRyKZbUO35xu-DNgh4g": {
+  "details_checked": true,
   "ended_at": "2026-09-16T18:07:00+01:00",
   "event": "08-09-2026-lyon-olympique-universitaire-asm-clermont-auvergne",
   "id": "bautista-delguy-rmUBRyKZbUO35xu-DNgh4g",
+  "jersey_number": 14,
   "match_date": "2026-09-08",
   "player": "Bautista Delguy",
   "player_id": "bautista-delguy",
   "prepared": false,
   "price": 200.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/bautista-delguy-rmUBRyKZbUO35xu-DNgh4g"
  },
  "bayley-kuenzle-wnLWBO3OkU2Mqkx9oSu5yg": {
+  "details_checked": true,
   "ended_at": "2026-05-29T11:02:00+01:00",
   "event": "16-05-2026-western-force-queensland-reds",
   "id": "bayley-kuenzle-wnLWBO3OkU2Mqkx9oSu5yg",
+  "jersey_number": 22,
   "match": {
    "captain": false,
    "jersey_espn": "22",
@@ -3442,15 +3791,18 @@
   "player_id": "bayley-kuenzle",
   "prepared": false,
   "price": 186.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "Western Force",
   "url": "https://mws.com/fr/product/bayley-kuenzle-wnLWBO3OkU2Mqkx9oSu5yg"
  },
  "beka-gorgadze-9laGWuxNkkqkv0wahmoBsw": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:11:00+01:00",
   "event": "28-12-2025-section-paloise-montpellier-herault-rugby",
   "id": "beka-gorgadze-9laGWuxNkkqkv0wahmoBsw",
+  "jersey_number": 6,
   "match": {
    "captain": false,
    "jersey_espn": "6",
@@ -3466,15 +3818,18 @@
   "player_id": "beka-gorgadze",
   "prepared": false,
   "price": 280.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Section Paloise",
   "url": "https://mws.com/fr/product/beka-gorgadze-9laGWuxNkkqkv0wahmoBsw"
  },
  "beka-shvangiradze-T5rcGhY6oke91Y3tUsm6zQ": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:08:00+01:00",
   "event": "27-12-2025-castres-olympique-lyon-olympique-universitaire-53",
   "id": "beka-shvangiradze-T5rcGhY6oke91Y3tUsm6zQ",
+  "jersey_number": 8,
   "match": {
    "captain": false,
    "jersey_espn": "8",
@@ -3490,15 +3845,18 @@
   "player_id": "beka-shvangiradze",
   "prepared": false,
   "price": 170.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Lyon Olympique Universitaire",
   "url": "https://mws.com/fr/product/beka-shvangiradze-T5rcGhY6oke91Y3tUsm6zQ"
  },
  "ben-donaldson-X6t_Ls_QkEWpTgGrrrRySw": {
+  "details_checked": true,
   "ended_at": "2026-06-15T11:44:00+01:00",
   "event": "30-05-2026-western-force-new-south-wales-waratahs",
   "id": "ben-donaldson-X6t_Ls_QkEWpTgGrrrRySw",
+  "jersey_number": 10,
   "match": {
    "captain": false,
    "jersey_espn": "10",
@@ -3514,15 +3872,18 @@
   "player_id": "ben-donaldson",
   "prepared": false,
   "price": 199.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "Western Force",
   "url": "https://mws.com/fr/product/ben-donaldson-X6t_Ls_QkEWpTgGrrrRySw"
  },
  "ben-loader-tvzSis2_SU-z2M6SsZOF-Q": {
+  "details_checked": true,
   "ended_at": "2026-06-06T18:05:00+01:00",
   "event": "30-05-2026-northampton-saints-gloucester-rugby",
   "id": "ben-loader-tvzSis2_SU-z2M6SsZOF-Q",
+  "jersey_number": 11,
   "match": {
    "captain": false,
    "jersey_espn": "11",
@@ -3538,15 +3899,18 @@
   "player_id": "ben-loader",
   "prepared": false,
   "price": 69.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "Gloucester Rugby",
   "url": "https://mws.com/fr/product/ben-loader-tvzSis2_SU-z2M6SsZOF-Q"
  },
  "ben-redshaw-1NqRz052UE-A9vJHoYF-FA": {
+  "details_checked": true,
   "ended_at": "2026-04-08T21:10:00+01:00",
   "event": "28-03-2026-gloucester-rugby-leicester-tigers",
   "id": "ben-redshaw-1NqRz052UE-A9vJHoYF-FA",
+  "jersey_number": 15,
   "match": {
    "captain": false,
    "jersey_espn": "15",
@@ -3562,15 +3926,18 @@
   "player_id": "ben-redshaw",
   "prepared": false,
   "price": 148.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "Gloucester Rugby",
   "url": "https://mws.com/fr/product/ben-redshaw-1NqRz052UE-A9vJHoYF-FA"
  },
  "ben-redshaw-4FpGPZO8nE2WqVDVeMEz4Q": {
+  "details_checked": true,
   "ended_at": "2025-12-31T19:02:00+01:00",
   "event": "07-12-2025-gloucester-rugby-castres-olympique",
   "id": "ben-redshaw-4FpGPZO8nE2WqVDVeMEz4Q",
+  "jersey_number": 15,
   "match": {
    "captain": false,
    "jersey_espn": "15",
@@ -3586,15 +3953,18 @@
   "player_id": "ben-redshaw",
   "prepared": false,
   "price": 114.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "Gloucester Rugby",
   "url": "https://mws.com/fr/product/ben-redshaw-4FpGPZO8nE2WqVDVeMEz4Q"
  },
  "ben-redshaw-BtXhHRVYckavBP3NG-5ksA": {
+  "details_checked": true,
   "ended_at": "2026-06-06T18:05:00+01:00",
   "event": "30-05-2026-northampton-saints-gloucester-rugby",
   "id": "ben-redshaw-BtXhHRVYckavBP3NG-5ksA",
+  "jersey_number": 15,
   "match": {
    "captain": false,
    "jersey_espn": "15",
@@ -3610,15 +3980,18 @@
   "player_id": "ben-redshaw",
   "prepared": false,
   "price": 81.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "Gloucester Rugby",
   "url": "https://mws.com/fr/product/ben-redshaw-BtXhHRVYckavBP3NG-5ksA"
  },
  "ben-redshaw-zN1bXSG-r0ixDM0dFyDKxw": {
+  "details_checked": true,
   "ended_at": "2026-03-31T11:07:00+01:00",
   "event": "21-03-2026-harlequins-gloucester-rugby",
   "id": "ben-redshaw-zN1bXSG-r0ixDM0dFyDKxw",
+  "jersey_number": 15,
   "match": {
    "captain": false,
    "jersey_espn": "15",
@@ -3634,15 +4007,18 @@
   "player_id": "ben-redshaw",
   "prepared": false,
   "price": 312.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "Gloucester Rugby",
   "url": "https://mws.com/fr/product/ben-redshaw-zN1bXSG-r0ixDM0dFyDKxw"
  },
  "ben-volavola-z5eNAQHvmk23uGVNyqXotg": {
+  "details_checked": true,
   "ended_at": "2026-06-10T09:08:00+01:00",
   "event": "29-05-2026-queensland-reds-fijian-drua",
   "id": "ben-volavola-z5eNAQHvmk23uGVNyqXotg",
+  "jersey_number": 22,
   "match": {
    "captain": false,
    "jersey_espn": "22",
@@ -3658,15 +4034,18 @@
   "player_id": "ben-volavola",
   "prepared": false,
   "price": 103.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "Queensland Reds",
   "url": "https://mws.com/fr/product/ben-volavola-z5eNAQHvmk23uGVNyqXotg"
  },
  "ben-waghorn-ip5eD-XlUkKbSPpaYFy1TQ": {
+  "details_checked": true,
   "ended_at": "2026-03-07T18:02:00+01:00",
   "event": "21-02-2026-leicester-tigers-harlequins",
   "id": "ben-waghorn-ip5eD-XlUkKbSPpaYFy1TQ",
+  "jersey_number": 13,
   "match_date": "2026-02-21",
   "player": "Ben Waghorn",
   "player_id": "ben-waghorn",
@@ -3678,9 +4057,11 @@
   "url": "https://mws.com/fr/product/ben-waghorn-ip5eD-XlUkKbSPpaYFy1TQ"
  },
  "ben-warren-fTXrqXTuHUOi2cQHaNYCMw": {
+  "details_checked": true,
   "ended_at": "2026-05-27T19:32:00+01:00",
   "event": "16-05-2026-leinster-ospreys",
   "id": "ben-warren-fTXrqXTuHUOi2cQHaNYCMw",
+  "jersey_number": 3,
   "match": {
    "captain": false,
    "jersey_espn": "3",
@@ -3696,40 +4077,48 @@
   "player_id": "ben-warren",
   "prepared": false,
   "price": 57.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Ospreys",
   "url": "https://mws.com/fr/product/ben-warren-fTXrqXTuHUOi2cQHaNYCMw"
  },
  "ben-warren-oSacyEaqg0Gh-Yu6ZxRgwg": {
+  "details_checked": true,
   "ended_at": "2026-04-15T15:19:00+01:00",
   "event": "28-03-2026-ospreys-vs-connacht-rugby",
   "id": "ben-warren-oSacyEaqg0Gh-Yu6ZxRgwg",
+  "jersey_number": 18,
   "match_date": "2026-03-28",
   "player": "Ben Warren",
   "player_id": "ben-warren",
   "prepared": false,
   "price": 55.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Ospreys",
   "url": "https://mws.com/fr/product/ben-warren-oSacyEaqg0Gh-Yu6ZxRgwg"
  },
  "benhard-janse-van-rensburg-wnEiELXPx0ylgTKI4aWW5Q": {
+  "details_checked": true,
   "ended_at": "2026-01-03T15:06:00+01:00",
   "event": "11-10-2025-bristol-bears-special",
   "id": "benhard-janse-van-rensburg-wnEiELXPx0ylgTKI4aWW5Q",
+  "jersey_number": 13,
   "match_date": "2025-10-11",
   "player": "Benhard Janse Van Rensburg",
   "player_id": "benhard-janse-van-rensburg",
   "prepared": false,
   "price": 376.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "Bristol Bears",
   "url": "https://mws.com/fr/product/benhard-janse-van-rensburg-wnEiELXPx0ylgTKI4aWW5Q"
  },
  "benjamin-hernandez-section-paloise-montpellier-herault-rugby-Wiz8kgmDZU-yBETtL8o1bQ": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:06:00+01:00",
   "event": "29-12-2025-boxing-day-top-14",
   "id": "benjamin-hernandez-section-paloise-montpellier-herault-rugby-Wiz8kgmDZU-yBETtL8o1bQ",
@@ -3748,15 +4137,18 @@
   "player_id": "benjamin-hernandez-section-paloise-montpellier-herault-rugby",
   "prepared": false,
   "price": 201.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "Kevin Bralley | ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/benjamin-hernandez-section-paloise-montpellier-herault-rugby-Wiz8kgmDZU-yBETtL8o1bQ"
  },
  "benjamin-white-5BnyLck3TE-bkR_JJnSg4A": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:11:00+01:00",
   "event": "28-12-2025-rc-toulonnais-usa-perpignan",
   "id": "benjamin-white-5BnyLck3TE-bkR_JJnSg4A",
+  "jersey_number": 9,
   "match": {
    "captain": false,
    "jersey_espn": "9",
@@ -3772,15 +4164,18 @@
   "player_id": "ben-white",
   "prepared": false,
   "price": 522.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "RC Toulonnais",
   "url": "https://mws.com/fr/product/benjamin-white-5BnyLck3TE-bkR_JJnSg4A"
  },
  "billy-searle-9cy1_8QEgEqO1FZ9xI8_TA": {
+  "details_checked": true,
   "ended_at": "2026-04-05T16:03:00+01:00",
   "event": "28-03-2026-gloucester-rugby-leicester-tigers-87",
   "id": "billy-searle-9cy1_8QEgEqO1FZ9xI8_TA",
+  "jersey_number": 10,
   "match": {
    "captain": false,
    "jersey_espn": "10",
@@ -3796,15 +4191,18 @@
   "player_id": "billy-searle",
   "prepared": false,
   "price": 394.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "Leicester Tigers",
   "url": "https://mws.com/fr/product/billy-searle-9cy1_8QEgEqO1FZ9xI8_TA"
  },
  "blair-kinghorn-mroc37geCEmYPAH-FJMB4w": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:11:00+01:00",
   "event": "28-12-2025-stade-toulousain-stade-rochelais",
   "id": "blair-kinghorn-mroc37geCEmYPAH-FJMB4w",
+  "jersey_number": 21,
   "match": {
    "captain": false,
    "jersey_espn": "21",
@@ -3820,15 +4218,18 @@
   "player_id": "blair-kinghorn",
   "prepared": false,
   "price": 800.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "Stade Toulousain",
   "url": "https://mws.com/fr/product/blair-kinghorn-mroc37geCEmYPAH-FJMB4w"
  },
  "boris-palu-QVdLdbXClUKzea6BQMryLA": {
+  "details_checked": true,
   "ended_at": "2026-01-11T15:12:00+01:00",
   "event": "27-12-2025-asm-clermont-auvergne-union-bordeaux-begles-33",
   "id": "boris-palu-QVdLdbXClUKzea6BQMryLA",
+  "jersey_number": 4,
   "match": {
    "captain": false,
    "jersey_espn": "4",
@@ -3844,15 +4245,18 @@
   "player_id": "boris-palu",
   "prepared": false,
   "price": 360.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Union Bordeaux Bègles",
   "url": "https://mws.com/fr/product/boris-palu-QVdLdbXClUKzea6BQMryLA"
  },
  "brandon-paenga-amosa-opHew3QGoEKBTjpIlMq_8Q": {
+  "details_checked": true,
   "ended_at": "2026-06-15T11:44:00+01:00",
   "event": "30-05-2026-western-force-new-south-wales-waratahs",
   "id": "brandon-paenga-amosa-opHew3QGoEKBTjpIlMq_8Q",
+  "jersey_number": 2,
   "match": {
    "captain": false,
    "jersey_espn": "2",
@@ -3868,15 +4272,18 @@
   "player_id": "brandon-paenga-amosa",
   "prepared": false,
   "price": 127.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Western Force",
   "url": "https://mws.com/fr/product/brandon-paenga-amosa-opHew3QGoEKBTjpIlMq_8Q"
  },
  "brandon-paenga-amosa-xYhhYTNBwEm_1zfcO1qgig": {
+  "details_checked": true,
   "ended_at": "2026-05-29T11:02:00+01:00",
   "event": "16-05-2026-western-force-queensland-reds",
   "id": "brandon-paenga-amosa-xYhhYTNBwEm_1zfcO1qgig",
+  "jersey_number": 2,
   "match": {
    "captain": false,
    "jersey_espn": "2",
@@ -3892,15 +4299,18 @@
   "player_id": "brandon-paenga-amosa",
   "prepared": false,
   "price": 365.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Western Force",
   "url": "https://mws.com/fr/product/brandon-paenga-amosa-xYhhYTNBwEm_1zfcO1qgig"
  },
  "brian-alainuuese-S8YU56nvQESz3DoOCrUW-Q": {
+  "details_checked": true,
   "ended_at": "2026-09-14T20:09:00+01:00",
   "event": "05-09-2026-aviron-bayonnais-rc-toulonnais",
   "id": "brian-alainuuese-S8YU56nvQESz3DoOCrUW-Q",
+  "jersey_number": 18,
   "match": {
    "captain": false,
    "jersey_espn": "18",
@@ -3916,20 +4326,24 @@
   "player_id": "brian-alainuuese",
   "prepared": false,
   "price": 302.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Aviron Bayonnais",
   "url": "https://mws.com/fr/product/brian-alainuuese-S8YU56nvQESz3DoOCrUW-Q"
  },
  "brooklyn-teki-joyce-ilg7dMp-WECZYJZL4vrLLQ": {
+  "details_checked": true,
   "ended_at": "2026-07-14T11:05:00+01:00",
   "event": "27-06-2026-western-force-women-nsw-waratahs-women",
   "id": "brooklyn-teki-joyce-ilg7dMp-WECZYJZL4vrLLQ",
+  "jersey_number": 11,
   "match_date": "2026-06-27",
   "player": "Brooklyn Teki Joyce",
   "player_id": "brooklyn-teki-joyce",
   "prepared": false,
   "price": 147.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "Western Force Women",
@@ -3962,9 +4376,11 @@
   "url": "https://mws.com/fr/product/bryn-bradley-2RMH3Mhqu0GsBv6Mkq2pdg"
  },
  "bryn-bradley-71je5ZGpZ0Gm7lQDz5W9yg": {
+  "details_checked": true,
   "ended_at": "2026-10-11T15:07:00+01:00",
   "event": "03-10-2026-harlequins-gloucester",
   "id": "bryn-bradley-71je5ZGpZ0Gm7lQDz5W9yg",
+  "jersey_number": 12,
   "match": {
    "captain": false,
    "jersey_espn": "12",
@@ -3986,9 +4402,11 @@
   "url": "https://mws.com/fr/product/bryn-bradley-71je5ZGpZ0Gm7lQDz5W9yg"
  },
  "bryn-bradley-NSIpKlmjWE2HJTI45uMSMg": {
+  "details_checked": true,
   "ended_at": "2026-05-24T14:05:00+01:00",
   "event": "16-05-2026-harlequins-exeter-chiefs",
   "id": "bryn-bradley-NSIpKlmjWE2HJTI45uMSMg",
+  "jersey_number": 12,
   "match": {
    "captain": false,
    "jersey_espn": "12",
@@ -4010,9 +4428,11 @@
   "url": "https://mws.com/fr/product/bryn-bradley-NSIpKlmjWE2HJTI45uMSMg"
  },
  "bryn-bradley-NblhbVpavEW_kmUdOSM79g": {
+  "details_checked": true,
   "ended_at": "2026-04-18T15:12:00+01:00",
   "event": "04-04-2026-harlequins-sale-sharks",
   "id": "bryn-bradley-NblhbVpavEW_kmUdOSM79g",
+  "jersey_number": 12,
   "match": {
    "captain": false,
    "jersey_espn": "12",
@@ -4028,15 +4448,18 @@
   "player_id": "bryn-bradley",
   "prepared": false,
   "price": 115.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "Harlequins",
   "url": "https://mws.com/fr/product/bryn-bradley-NblhbVpavEW_kmUdOSM79g"
  },
  "bryn-bradley-UOcIphrebEm0Y2mqCIAMlA": {
+  "details_checked": true,
   "ended_at": "2026-01-27T19:02:00+01:00",
   "event": "18-01-2026-harlequins-la-rochelle",
   "id": "bryn-bradley-UOcIphrebEm0Y2mqCIAMlA",
+  "jersey_number": 12,
   "match": {
    "captain": false,
    "jersey_espn": "12",
@@ -4052,15 +4475,18 @@
   "player_id": "bryn-bradley",
   "prepared": false,
   "price": 160.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "Harlequins",
   "url": "https://mws.com/fr/product/bryn-bradley-UOcIphrebEm0Y2mqCIAMlA"
  },
  "bryn-bradley-hIIAFeFH4k2-NtYHI34wCg": {
+  "details_checked": true,
   "ended_at": "2026-04-26T15:07:00+01:00",
   "event": "18-04-2026-harlequins-bath",
   "id": "bryn-bradley-hIIAFeFH4k2-NtYHI34wCg",
+  "jersey_number": 12,
   "match": {
    "captain": false,
    "jersey_espn": "12",
@@ -4076,15 +4502,18 @@
   "player_id": "bryn-bradley",
   "prepared": false,
   "price": 123.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "Harlequins",
   "url": "https://mws.com/fr/product/bryn-bradley-hIIAFeFH4k2-NtYHI34wCg"
  },
  "bryn-bradley-oKmfuaEAAECxypnBoo4rZg": {
+  "details_checked": true,
   "ended_at": "2026-03-07T18:02:00+01:00",
   "event": "21-02-2026-leicester-tigers-harlequins",
   "id": "bryn-bradley-oKmfuaEAAECxypnBoo4rZg",
+  "jersey_number": 12,
   "match_date": "2026-02-21",
   "player": "Bryn Bradley",
   "player_id": "bryn-bradley",
@@ -4096,9 +4525,11 @@
   "url": "https://mws.com/fr/product/bryn-bradley-oKmfuaEAAECxypnBoo4rZg"
  },
  "cadan-murley-EUBU-IZ1Aky5xalX48HKgQ": {
+  "details_checked": true,
   "ended_at": "2026-05-24T14:05:00+01:00",
   "event": "16-05-2026-harlequins-exeter-chiefs",
   "id": "cadan-murley-EUBU-IZ1Aky5xalX48HKgQ",
+  "jersey_number": 11,
   "match": {
    "captain": false,
    "jersey_espn": "11",
@@ -6636,7 +7067,7 @@
  },
  "etienne-fourcade-EiKGpQMkc0ShkQFJVvDnxA": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:18:00+00:00",
+  "end_estimate": "2026-12-09T17:05:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "etienne-fourcade-EiKGpQMkc0ShkQFJVvDnxA",
   "match": {
@@ -8543,7 +8974,7 @@
  },
  "giorgi-dzmanashvili-rn_QHOrSbku7mxSaa43bbA": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:18:00+00:00",
+  "end_estimate": "2026-12-09T17:05:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "giorgi-dzmanashvili-rn_QHOrSbku7mxSaa43bbA",
   "jersey_number": 3,
@@ -9582,7 +10013,7 @@
  },
  "harry-plummer-rsdlOcIvRkCtR2okc6Odyw": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:18:00+00:00",
+  "end_estimate": "2026-12-09T17:05:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "harry-plummer-rsdlOcIvRkCtR2okc6Odyw",
   "jersey_number": 10,
@@ -13895,7 +14326,7 @@
  },
  "killian-tixeront-lgItiCUHqUiLwbS4DlEfMw": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:18:00+00:00",
+  "end_estimate": "2026-12-09T17:05:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "killian-tixeront-lgItiCUHqUiLwbS4DlEfMw",
   "match": {
@@ -13912,11 +14343,15 @@
   "player": "Killian Tixeront",
   "player_id": "killian-tixeront",
   "prepared": false,
-  "price": 101.0,
+  "price": 111.0,
   "snapshots": [
    [
     "2026-12-05T11:18:27+00:00",
     101.0
+   ],
+   [
+    "2026-12-05T13:05:44+00:00",
+    111.0
    ]
   ],
   "status": "live",
@@ -14318,7 +14753,7 @@
  },
  "kylan-hamdaoui-XbsMiPRPRkSwDe5SuwHnTQ": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:18:00+00:00",
+  "end_estimate": "2026-12-09T17:05:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "kylan-hamdaoui-XbsMiPRPRkSwDe5SuwHnTQ",
   "jersey_number": 15,
@@ -14336,11 +14771,15 @@
   "player": "Kylan Hamdaoui",
   "player_id": "kylan-hamdaoui",
   "prepared": false,
-  "price": 55.0,
+  "price": 75.0,
   "snapshots": [
    [
     "2026-12-05T11:18:27+00:00",
     55.0
+   ],
+   [
+    "2026-12-05T13:05:44+00:00",
+    75.0
    ]
   ],
   "status": "live",
@@ -14787,7 +15226,7 @@
  },
  "leo-michaux-GMPgR-bRU0iOGhasIxX3jg": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:18:00+00:00",
+  "end_estimate": "2026-12-09T17:05:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "leo-michaux-GMPgR-bRU0iOGhasIxX3jg",
   "jersey_number": 18,
@@ -14805,11 +15244,15 @@
   "player": "Léo Michaux",
   "player_id": "leo-michaux",
   "prepared": false,
-  "price": 41.0,
+  "price": 46.0,
   "snapshots": [
    [
     "2026-12-05T11:18:27+00:00",
     41.0
+   ],
+   [
+    "2026-12-05T13:05:44+00:00",
+    46.0
    ]
   ],
   "status": "live",
@@ -15092,7 +15535,7 @@
  },
  "leon-darricarrere-iZZfI4oiTkWnNKSlUGnDOw": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:18:00+00:00",
+  "end_estimate": "2026-12-09T17:05:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "leon-darricarrere-iZZfI4oiTkWnNKSlUGnDOw",
   "jersey_number": 22,
@@ -17469,6 +17912,35 @@
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/matheo-frisach-m7MTA7dzyUG_5Mlgu3FtEw"
  },
+ "matheo-frisach-n8frKKl2Z0KIjB5Eh2pzow": {
+  "end_estimate": "2026-12-09T17:05:00+00:00",
+  "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
+  "id": "matheo-frisach-n8frKKl2Z0KIjB5Eh2pzow",
+  "match": {
+   "captain": false,
+   "jersey_espn": "17",
+   "league": "French Top 14",
+   "result": "V",
+   "score": "Clermont Auvergne 40 - Toulon 14",
+   "starter": false,
+   "tries": 0,
+   "type": "Championnat"
+  },
+  "match_date": "2026-11-28",
+  "player": "Mathéo Frisach",
+  "player_id": "matheo-frisach",
+  "prepared": false,
+  "price": 42.0,
+  "snapshots": [
+   [
+    "2026-12-05T13:05:44+00:00",
+    42.0
+   ]
+  ],
+  "status": "live",
+  "team": "ASM Clermont Auvergne",
+  "url": "https://mws.com/fr/product/matheo-frisach-n8frKKl2Z0KIjB5Eh2pzow"
+ },
  "matheo-frisach-suJHVQvo7UuAI-xrD6kTGQ": {
   "details_checked": true,
   "ended_at": "2026-11-25T20:05:00+01:00",
@@ -17621,7 +18093,7 @@
  },
  "mathys-belaubre-cG9VLQiZYUecaq5qhGttQg": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:18:00+00:00",
+  "end_estimate": "2026-12-09T17:05:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "mathys-belaubre-cG9VLQiZYUecaq5qhGttQg",
   "jersey_number": 12,
@@ -19223,7 +19695,7 @@
  },
  "ofa-tuungafasi-8TT9w61S_EWOjZFJb4XYwA": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:18:00+00:00",
+  "end_estimate": "2026-12-09T17:05:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "ofa-tuungafasi-8TT9w61S_EWOjZFJb4XYwA",
   "jersey_number": 23,
@@ -20353,7 +20825,7 @@
  },
  "pio-muarua-QBqfN9xAh0C9YIbWhujMlA": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:18:00+00:00",
+  "end_estimate": "2026-12-09T17:05:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "pio-muarua-QBqfN9xAh0C9YIbWhujMlA",
   "jersey_number": 19,
@@ -20470,7 +20942,7 @@
  },
  "pita-gus-sowakula-r7rBjbW1iUivWSGQumR8Cw": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:18:00+00:00",
+  "end_estimate": "2026-12-09T17:05:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "pita-gus-sowakula-r7rBjbW1iUivWSGQumR8Cw",
   "jersey_number": 8,
@@ -24174,7 +24646,7 @@
  },
  "thibaud-lanen-9l92fIe0rEm13rRAz1_9mg": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:18:00+00:00",
+  "end_estimate": "2026-12-09T17:05:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "thibaud-lanen-9l92fIe0rEm13rRAz1_9mg",
   "jersey_number": 4,
@@ -24452,7 +24924,7 @@
  },
  "thomas-ceyte-5S2YQCc28Ui3CEbTMx_hyw": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:18:00+00:00",
+  "end_estimate": "2026-12-09T17:05:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "thomas-ceyte-5S2YQCc28Ui3CEbTMx_hyw",
   "jersey_number": 5,
@@ -24911,7 +25383,7 @@
  },
  "timeo-frier-s3Tg7qcWVEGMrG_M3gTh1g": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:18:00+00:00",
+  "end_estimate": "2026-12-09T17:05:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "timeo-frier-s3Tg7qcWVEGMrG_M3gTh1g",
   "jersey_number": 11,
@@ -26735,7 +27207,7 @@
  },
  "yerim-fall-SYRB5CIzVUC_zpp3QKJpkA": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:18:00+00:00",
+  "end_estimate": "2026-12-09T17:05:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "yerim-fall-SYRB5CIzVUC_zpp3QKJpkA",
   "jersey_number": 14,
