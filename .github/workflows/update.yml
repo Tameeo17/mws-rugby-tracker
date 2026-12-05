@@ -1,0 +1,67 @@
+name: Mise à jour des enchères
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # toutes les heures (heure UTC, à la 17e minute)
+  workflow_dispatch:        # bouton « Run workflow » pour lancer à la main
+  push:
+    branches: [main]
+    paths: ["site/**", "scraper/**", ".github/workflows/**"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: mise-a-jour
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Installer les dépendances
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+
+      - name: Récupérer les données (MWS, ESPN, Wikipedia, RugbyPass)
+        run: python -m scraper.run
+
+      - name: Enregistrer les données
+        run: |
+          git config user.name "mws-bot"
+          git config user.email "mws-bot@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || git commit -m "Données du $(date -u +'%Y-%m-%d %H:%M') UTC"
+          git pull --rebase --autostash
+          git push
+
+      - name: Préparer le site
+        run: |
+          mkdir -p public
+          cp site/index.html public/
+          cp -r data public/data
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
