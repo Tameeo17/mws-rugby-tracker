@@ -1,9 +1,9 @@
 {
  "01-12-2026-asm-clermont-auvergne-gifting-season": {
-  "end_estimate": "2026-12-08T17:15:00+00:00",
+  "end_estimate": "2026-12-08T17:18:00+00:00",
   "match_date": "2026-12-01",
   "owner_team": "ASM Clermont Auvergne",
-  "scraped_at": "2026-12-05T15:15:33+00:00",
+  "scraped_at": "2026-12-05T19:18:41+00:00",
   "slug": "01-12-2026-asm-clermont-auvergne-gifting-season",
   "status": "live",
   "teams": [
@@ -14,7 +14,7 @@
  },
  "01-12-2026-asm-clermont-auvergne-legend-players-special-gifting-season": {
   "ended_at": "2026-12-04T18:00:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2026-12-01",
   "owner_team": "ASM Clermont Auvergne",
   "scraped_at": "2026-12-05T11:18:33+00:00",
@@ -434,11 +434,11 @@
   "url": "https://mws.com/fr/event/03-10-2026-harlequins-gloucester"
  },
  "03-12-2026-france-rugby-twickenham-final-winners-2026": {
-  "end_estimate": "2026-12-10T18:15:00+00:00",
-  "game_tries": 3,
+  "end_estimate": "2026-12-10T18:18:00+00:00",
+  "game_tries": 4,
   "match_date": "2026-12-03",
   "owner_team": "France Rugby",
-  "scraped_at": "2026-12-05T15:15:41+00:00",
+  "scraped_at": "2026-12-05T19:18:48+00:00",
   "slug": "03-12-2026-france-rugby-twickenham-final-winners-2026",
   "status": "live",
   "teams": [
@@ -1262,7 +1262,7 @@
  },
  "04-06-2026-union-bordeaux-begles-asm-clermont-auvergne": {
   "ended_at": "2026-06-30T19:06:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2026-06-04",
   "owner_team": "ASM Clermont Auvergne",
   "scraped_at": "2026-12-05T11:19:37+00:00",
@@ -1277,7 +1277,7 @@
  },
  "05-02-2026-france-ireland": {
   "ended_at": "2026-02-14T15:06:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2026-02-05",
   "owner_team": "France Rugby",
   "scraped_at": "2026-12-05T11:21:25+00:00",
@@ -1697,11 +1697,402 @@
   "url": "https://mws.com/fr/event/05-09-2026-aviron-bayonnais-rc-toulonnais"
  },
  "05-12-2026-gloucester-rugby-newcastle-red-bulls": {
-  "end_estimate": "2026-12-15T19:15:00+00:00",
-  "game_tries": 1,
+  "end_estimate": "2026-12-15T19:18:00+00:00",
+  "game": {
+   "competitors": [
+    {
+     "home": true,
+     "score": "53",
+     "team": "Gloucester Rugby",
+     "winner": true
+    },
+    {
+     "home": false,
+     "score": "21",
+     "team": "Newcastle Falcons",
+     "winner": false
+    }
+   ],
+   "date": "2026-12-05T15:00Z",
+   "espn_id": "604640",
+   "league": "Gallagher Prem",
+   "notes": "",
+   "players": {
+    "afolabi fasogbon": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Afolabi Fasogbon",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "alex hearle": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Alex Hearle",
+     "starter": false,
+     "team": "Newcastle Falcons",
+     "tries": 0
+    },
+    "arthur clark": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Arthur Clark",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "ben loader": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Ben Loader",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 1
+    },
+    "brett connon": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Brett Connon",
+     "starter": false,
+     "team": "Newcastle Falcons",
+     "tries": 0
+    },
+    "cam jordan": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Cam Jordan",
+     "starter": false,
+     "team": "Newcastle Falcons",
+     "tries": 0
+    },
+    "caolan englefield": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Caolan Englefield",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "charlie atkinson": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Charlie Atkinson",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 1
+    },
+    "chris harris": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Chris Harris",
+     "starter": false,
+     "team": "Newcastle Falcons",
+     "tries": 0
+    },
+    "christian wade": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Christian Wade",
+     "starter": false,
+     "team": "Newcastle Falcons",
+     "tries": 0
+    },
+    "ciaran knight": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Ciaran Knight",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "dan robson": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Dan Robson",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 1
+    },
+    "deian gwynne": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Deian Gwynne",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "dewi lake": {
+     "captain": true,
+     "jersey": "2",
+     "name": "Dewi Lake",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 1
+    },
+    "dian bleuler": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Dian Bleuler",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "finn baker": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Finn Baker",
+     "starter": false,
+     "team": "Newcastle Falcons",
+     "tries": 0
+    },
+    "francisco moreno": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Francisco Moreno",
+     "starter": false,
+     "team": "Newcastle Falcons",
+     "tries": 0
+    },
+    "franco molina": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Franco Molina",
+     "starter": false,
+     "team": "Newcastle Falcons",
+     "tries": 0
+    },
+    "freddie thomas": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Freddie Thomas",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "george barton": {
+     "captain": false,
+     "jersey": "15",
+     "name": "George Barton",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 1
+    },
+    "george mcguigan": {
+     "captain": false,
+     "jersey": "2",
+     "name": "George McGuigan",
+     "starter": false,
+     "team": "Newcastle Falcons",
+     "tries": 1
+    },
+    "jac morgan": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Jac Morgan",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "jack clement": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Jack Clement",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "jack innard": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Jack Innard",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "james elliott": {
+     "captain": false,
+     "jersey": "9",
+     "name": "James Elliott",
+     "starter": false,
+     "team": "Newcastle Falcons",
+     "tries": 0
+    },
+    "james harper": {
+     "captain": false,
+     "jersey": "3",
+     "name": "James Harper",
+     "starter": false,
+     "team": "Newcastle Falcons",
+     "tries": 0
+    },
+    "josh hodge": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Josh Hodge",
+     "starter": false,
+     "team": "Newcastle Falcons",
+     "tries": 1
+    },
+    "lewis ludlow": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Lewis Ludlow",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "max hicks": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Max Hicks",
+     "starter": false,
+     "team": "Newcastle Falcons",
+     "tries": 0
+    },
+    "max llewellyn": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Max Llewellyn",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 1
+    },
+    "ollie thorley": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Ollie Thorley",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "oscar usher": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Oscar Usher",
+     "starter": false,
+     "team": "Newcastle Falcons",
+     "tries": 0
+    },
+    "pouri rakete stones": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Pouri Rakete-Stones",
+     "starter": false,
+     "team": "Newcastle Falcons",
+     "tries": 1
+    },
+    "sam graham": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Sam Graham",
+     "starter": false,
+     "team": "Newcastle Falcons",
+     "tries": 0
+    },
+    "samson adejimi": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Samson Adejimi",
+     "starter": false,
+     "team": "Newcastle Falcons",
+     "tries": 0
+    },
+    "seb atkinson": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Seb Atkinson",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "simon benitez cruz": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Simon Benitez Cruz",
+     "starter": false,
+     "team": "Newcastle Falcons",
+     "tries": 0
+    },
+    "tom christie": {
+     "captain": true,
+     "jersey": "7",
+     "name": "Tom Christie",
+     "starter": false,
+     "team": "Newcastle Falcons",
+     "tries": 0
+    },
+    "tom west": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Tom West",
+     "starter": false,
+     "team": "Newcastle Falcons",
+     "tries": 0
+    },
+    "val rapava ruskin": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Val Rapava-Ruskin",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "werner kok": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Werner Kok",
+     "starter": false,
+     "team": "Newcastle Falcons",
+     "tries": 0
+    },
+    "will joseph": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Will Joseph",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 1
+    },
+    "will knight": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Will Knight",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 1
+    },
+    "will rigg": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Will Rigg",
+     "starter": false,
+     "team": "Newcastle Falcons",
+     "tries": 0
+    },
+    "will trenholm": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Will Trenholm",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "zack henry": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Zack Henry",
+     "starter": false,
+     "team": "Newcastle Falcons",
+     "tries": 0
+    }
+   },
+   "type": "Championnat"
+  },
+  "game_tries": 2,
   "match_date": "2026-12-05",
   "owner_team": "Gloucester Rugby",
-  "scraped_at": "2026-12-05T15:15:44+00:00",
+  "scraped_at": "2026-12-05T19:18:51+00:00",
   "slug": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "status": "live",
   "teams": [
@@ -1713,7 +2104,7 @@
  },
  "06-11-2026-leicester-tigers-northampton-saints": {
   "ended_at": "2026-11-14T18:12:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2026-11-06",
   "owner_team": "Leicester Tigers",
   "scraped_at": "2026-12-05T11:18:57+00:00",
@@ -2134,7 +2525,7 @@
  },
  "07-03-2026-scotland-france": {
   "ended_at": "2026-03-14T15:15:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2026-03-07",
   "owner_team": "France Rugby",
   "scraped_at": "2026-12-05T11:21:08+00:00",
@@ -3380,7 +3771,7 @@
  },
  "08-09-2026-lyon-olympique-universitaire-asm-clermont-auvergne": {
   "ended_at": "2026-09-16T18:07:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2026-09-08",
   "owner_team": "ASM Clermont Auvergne",
   "scraped_at": "2026-12-05T11:19:24+00:00",
@@ -5438,7 +5829,7 @@
  },
  "12-12-2025-six-nations-special": {
   "ended_at": "2025-12-15T15:02:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2025-12-12",
   "owner_team": "France Rugby",
   "scraped_at": "2026-12-05T11:23:13+00:00",
@@ -7889,7 +8280,7 @@
  },
  "14-11-2026-bath-rugby-gloucester": {
   "ended_at": "2026-11-28T17:13:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2026-11-14",
   "owner_team": "Bath Rugby",
   "scraped_at": "2026-12-05T11:18:37+00:00",
@@ -11558,7 +11949,7 @@
  },
  "18-11-2026-scotland-all-black-poppy-appeal-special": {
   "ended_at": "2026-11-28T17:05:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2026-11-18",
   "owner_team": "Scottish Rugby",
   "scraped_at": "2026-12-05T11:18:40+00:00",
@@ -11979,7 +12370,7 @@
  },
  "20-06-2026-end-of-season-special": {
   "ended_at": "2026-06-27T14:01:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2026-06-20",
   "owner_team": "Harlequins",
   "scraped_at": "2026-12-05T11:19:41+00:00",
@@ -12819,7 +13210,7 @@
  },
  "21-02-2026-leicester-tigers-harlequins": {
   "ended_at": "2026-03-07T18:02:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2026-02-21",
   "owner_team": "Harlequins",
   "scraped_at": "2026-12-05T11:21:11+00:00",
@@ -13240,7 +13631,7 @@
  },
  "21-11-2026-france-rugby-argentina-rugby": {
   "ended_at": "2026-11-28T16:05:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2026-11-21",
   "owner_team": "France Rugby",
   "scraped_at": "2026-12-05T11:18:43+00:00",
@@ -13255,7 +13646,7 @@
  },
  "22-02-2026-france-italy": {
   "ended_at": "2026-02-28T15:02:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2026-02-22",
   "owner_team": "France Rugby",
   "scraped_at": "2026-12-05T11:21:15+00:00",
@@ -13270,7 +13661,7 @@
  },
  "22-11-2025-france-wallabies": {
   "ended_at": "2025-11-29T16:10:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2025-11-22",
   "owner_team": "France Rugby",
   "scraped_at": "2026-12-05T11:23:20+00:00",
@@ -14109,7 +14500,7 @@
  },
  "25-03-2026-six-nations": {
   "ended_at": "2026-03-29T17:10:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2026-03-25",
   "owner_team": "France Rugby",
   "scraped_at": "2026-12-05T11:21:01+00:00",
@@ -14936,7 +15327,7 @@
  },
  "27-05-2026-ospreys-sharks": {
   "ended_at": "2026-05-31T13:07:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2026-05-27",
   "owner_team": "Ospreys",
   "scraped_at": "2026-12-05T11:19:56+00:00",
@@ -14951,7 +15342,7 @@
  },
  "27-06-2026-western-force-women-nsw-waratahs-women": {
   "ended_at": "2026-07-14T11:05:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2026-06-27",
   "owner_team": "Western Force Women",
   "scraped_at": "2026-12-05T11:19:33+00:00",
@@ -19026,7 +19417,7 @@
  },
  "28-03-2026-ospreys-vs-connacht-rugby": {
   "ended_at": "2026-04-15T15:19:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2026-03-28",
   "owner_team": "Ospreys",
   "scraped_at": "2026-12-05T11:20:43+00:00",
@@ -19446,7 +19837,7 @@
   "url": "https://mws.com/fr/event/28-11-2025-asm-clermont-auvergne-stade-francais"
  },
  "28-11-2026-asm-clermont-auvergne-rc-toulonnais": {
-  "end_estimate": "2026-12-09T17:15:00+00:00",
+  "end_estimate": "2026-12-09T17:18:00+00:00",
   "game": {
    "competitors": [
     {
@@ -19841,7 +20232,7 @@
   "game_tries": 1,
   "match_date": "2026-11-28",
   "owner_team": "ASM Clermont Auvergne",
-  "scraped_at": "2026-12-05T15:15:37+00:00",
+  "scraped_at": "2026-12-05T19:18:45+00:00",
   "slug": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "status": "live",
   "teams": [
@@ -22694,7 +23085,7 @@
   "url": "https://mws.com/fr/event/29-05-2026-queensland-reds-fijian-drua"
  },
  "29-11-2026-france-rugby-south-african-rugby-62": {
-  "end_estimate": "2026-12-06T14:15:00+00:00",
+  "end_estimate": "2026-12-06T14:18:00+00:00",
   "game": {
    "competitors": [
     {
@@ -23089,7 +23480,7 @@
   "game_tries": 1,
   "match_date": "2026-11-29",
   "owner_team": "France Rugby",
-  "scraped_at": "2026-12-05T15:15:30+00:00",
+  "scraped_at": "2026-12-05T19:18:38+00:00",
   "slug": "29-11-2026-france-rugby-south-african-rugby-62",
   "status": "live",
   "teams": [
