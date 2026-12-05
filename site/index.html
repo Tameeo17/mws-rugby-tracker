@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suivi des enchères rugby MWS</title>
+<style>
+:root{
+  color-scheme: light;
+  --bg:#f6f5f2; --surface:#ffffff; --line:#e3e1dc; --grid:#ecebe7;
+  --text:#191919; --text2:#666666; --accent:#257de0; --accent-soft:#e8f1fc;
+  --good:#008a17; --bad:#c62828; --warn:#a86b00;
+  --series-1:#257de0; --series-2:#f47230;
+}
+@media (prefers-color-scheme: dark){
+  :root{ color-scheme: dark;
+    --bg:#121212; --surface:#1c1c1c; --line:#2e2e2e; --grid:#262626;
+    --text:#efefef; --text2:#9c9c9c; --accent:#338ced; --accent-soft:#1b2a3d;
+    --good:#2fbf4a; --bad:#ef6b6b; --warn:#e0a63a;
+    --series-1:#338ced; --series-2:#e76624; }
+}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text)}
+header{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.wrap{max-width:1200px;margin:0 auto;padding:0 18px}
+.top{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:12px 0}
+.brand{font-weight:800;letter-spacing:.02em}
+nav a{color:var(--text2);text-decoration:none;margin-right:16px;font-weight:600;padding:6px 0;border-bottom:2px solid transparent}
+nav a.on{color:var(--text);border-color:var(--accent)}
+.upd{margin-left:auto;color:var(--text2);font-size:13px}
+main{padding:22px 0 60px}
+h1{font-size:24px;margin:0 0 4px} h2{font-size:18px;margin:28px 0 10px}
+.sub{color:var(--text2);margin:0 0 18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.tile .k{color:var(--text2);font-size:13px}.tile .v{font-size:26px;font-weight:750;margin-top:2px}.tile .n{color:var(--text2);font-size:12.5px;margin-top:4px}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 12px}
+input[type=search],select{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:7px;background:var(--surface);color:var(--text)}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--grid);white-space:nowrap}
+th{font-size:12.5px;color:var(--text2);font-weight:650;cursor:pointer;user-select:none;background:var(--surface)}
+th.num,td.num{text-align:right;font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:0}
+tbody tr:hover{background:var(--accent-soft)}
+.scroll{overflow-x:auto;border-radius:10px}
+a{color:var(--accent)}
+.score{display:inline-flex;align-items:center;gap:8px}
+.bar{width:60px;height:6px;border-radius:3px;background:var(--grid);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:3px}
+.tag{display:inline-block;font-size:12px;padding:1px 7px;border-radius:20px;border:1px solid var(--line);color:var(--text2);margin-right:4px}
+.tag.v{color:var(--good);border-color:currentColor}.tag.d{color:var(--bad);border-color:currentColor}
+.muted{color:var(--text2)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:800px){.grid2{grid-template-columns:1fr}}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 14px}.kv div:nth-child(odd){color:var(--text2)}
+.slider{display:grid;grid-template-columns:190px 1fr 40px;gap:12px;align-items:center;margin:10px 0}
+.chart{position:relative}
+.tip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:7px 10px;font-size:13px;box-shadow:0 4px 14px rgba(0,0,0,.12);display:none;white-space:nowrap;z-index:3}
+.note{font-size:13px;color:var(--text2);margin-top:8px}
+.warn{color:var(--warn)}
+.legend{display:flex;gap:14px;font-size:13px;color:var(--text2);margin:6px 0}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;background:var(--c)}
+</style>
+</head>
+<body>
+<header><div class="wrap top">
+  <div class="brand">🏉 Suivi MWS rugby</div>
+  <nav>
+    <a href="#/encheres" data-r="encheres">Enchères en cours</a>
+    <a href="#/joueurs" data-r="joueurs">Joueurs</a>
+    <a href="#/stats" data-r="stats">Statistiques</a>
+    <a href="#/reglages" data-r="reglages">Réglages du score</a>
+  </nav>
+  <div class="upd" id="upd">Chargement…</div>
+</div></header>
+<main class="wrap" id="app"></main>
+
+<script>
+"use strict";
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const eur = v => v == null ? "–" : Math.round(v).toLocaleString("fr-FR") + " €";
+const fmtDate = s => s ? new Date(s).toLocaleDateString("fr-FR", {day:"2-digit", month:"2-digit", year:"numeric"}) : "–";
+const median = a => { const b = a.filter(x => x != null).sort((x, y) => x - y); if (!b.length) return null; const m = b.length >> 1; return b.length % 2 ? b[m] : (b[m-1] + b[m]) / 2; };
+
+// ---------- score ----------
+const DEFAULT_W = {caps:25, honours:10, captain:10, years:15, trained:10, price:20, match:10};
+const W_LABELS = {
+  caps:"Sélections internationales", honours:"Palmarès", captain:"Capitanat",
+  years:"Années au club", trained:"Formé au club", price:"Historique de prix (demande)", match:"Contexte du match (enchères en cours)"
+};
+let W = {...DEFAULT_W};
+try { const s = JSON.parse(localStorage.getItem("mws-weights") || "null"); if (s) W = {...DEFAULT_W, ...s}; } catch (e) {}
+const saveW = () => { try { localStorage.setItem("mws-weights", JSON.stringify(W)); } catch (e) {} };
+
+const TYPE_VAL = {"Finale":1, "Phase finale":0.8, "Test-match":0.7, "Coupe d'Europe":0.5, "Championnat":0.3};
+
+let D = {sales:[], players:{}, events:{}, meta:{}, byPlayer:{}, pricePct:{}};
+
+function playerComponents(pid) {
+  const p = D.players[pid] || {};
+  const c = {};
+  if (p.caps != null) c.caps = Math.min(1, Math.log1p(p.caps) / Math.log1p(100));
+  if (p.honours != null) c.honours = Math.min(1, p.honours / 10);
+  if (p.found) c.captain = p.captain ? 1 : 0;
+  if (p.years_at_club != null) c.years = Math.min(1, p.years_at_club / 10);
+  if (p.trained_at_club != null) c.trained = p.trained_at_club ? 1 : 0;
+  if (D.pricePct[pid] != null) c.price = D.pricePct[pid];
+  return c;
+}
+function matchComponent(sale) {
+  const m = sale.match; if (!m) return null;
+  const parts = [];
+  if (m.result) parts.push(m.result === "V" ? 1 : m.result === "N" ? 0.5 : 0);
+  if (m.tries != null) parts.push(m.tries > 0 ? 1 : 0);
+  if (TYPE_VAL[m.type] != null) parts.push(TYPE_VAL[m.type]);
+  return parts.length ? parts.reduce((a, b) => a + b, 0) / parts.length : null;
+}
+function score(pid, sale) {
+  const c = playerComponents(pid);
+  if (sale) { const m = matchComponent(sale); if (m != null) c.match = m; }
+  let num = 0, den = 0, missing = [];
+  for (const k of Object.keys(W)) {
+    if (k === "match" && !sale) continue;
+    if (!W[k]) continue;
+    if (c[k] == null) { missing.push(W_LABELS[k]); continue; }
+    num += W[k] * c[k]; den += W[k];
+  }
+  return {value: den ? Math.round(100 * num / den) : null, missing, parts: c};
+}
+const scoreCell = s => s.value == null ? '<span class="muted">–</span>' :
+  `<span class="score" title="${s.missing.length ? "Données absentes : " + esc(s.missing.join(", ")) : "Toutes les données disponibles"}"><b>${s.value}</b><span class="bar"><i style="width:${s.value}%"></i></span>${s.missing.length ? '<span class="warn">*</span>' : ""}</span>`;
+
+// ---------- données ----------
+async function loadData() {
+  const get = async f => { try { const r = await fetch("data/" + f + "?t=" + Date.now()); return r.ok ? r.json() : {}; } catch (e) { return {}; } };
+  const [sales, players, events, meta] = await Promise.all(["sales.json", "players.json", "events.json", "meta.json"].map(get));
+  D.sales = Object.values(sales || {});
+  D.players = players || {}; D.events = events || {}; D.meta = meta || {};
+  D.byPlayer = {};
+  for (const s of D.sales) (D.byPlayer[s.player_id] ||= []).push(s);
+  for (const arr of Object.values(D.byPlayer)) arr.sort((a, b) => (a.ended_at || a.match_date || "").localeCompare(b.ended_at || b.match_date || ""));
+  // percentile du prix médian de chaque joueur (ventes terminées)
+  const med = Object.entries(D.byPlayer).map(([pid, arr]) => [pid, median(arr.filter(s => s.status === "ended").map(s => s.price))]).filter(x => x[1] != null);
+  med.sort((a, b) => a[1] - b[1]);
+  med.forEach(([pid], i) => D.pricePct[pid] = med.length > 1 ? i / (med.length - 1) : 0.5);
+  $("#upd").textContent = D.meta.updated_at ? "Mis à jour le " + new Date(D.meta.updated_at).toLocaleString("fr-FR", {dateStyle:"short", timeStyle:"short"}) : "Pas encore de données";
+}
+
+function playerSummary(pid) {
+  const arr = D.byPlayer[pid] || [];
+  const ended = arr.filter(s => s.status === "ended" && s.price != null);
+  const prices = ended.map(s => s.price);
+  let trend = null;
+  if (ended.length >= 2) { const last = ended[ended.length - 1].price, prev = median(ended.slice(0, -1).slice(-3).map(s => s.price)); trend = prev ? (last - prev) / prev : null; }
+  const p = D.players[pid] || {};
+  const lastSale = arr[arr.length - 1] || {};
+  return {pid, name: lastSale.player || p.name || pid, team: lastSale.team || p.team, n: ended.length, med: median(prices),
+          last: ended.length ? ended[ended.length - 1].price : null, max: prices.length ? Math.max(...prices) : null, trend,
+          live: arr.filter(s => s.status === "live"), p};
+}
+
+// ---------- tableau triable ----------
+function sortable(tableEl, rows, cols, initial) {
+  let key = initial.key, dir = initial.dir;
+  const tbody = $("tbody", tableEl);
+  const draw = () => {
+    const col = cols.find(c => c.key === key);
+    const sorted = [...rows].sort((a, b) => { const x = col.sort(a), y = col.sort(b);
+      if (x == null && y == null) return 0; if (x == null) return 1; if (y == null) return -1;
+      return (x < y ? -1 : x > y ? 1 : 0) * dir; });
+    tbody.innerHTML = sorted.map(r => "<tr>" + cols.map(c => `<td class="${c.num ? "num" : ""}">${c.html(r)}</td>`).join("") + "</tr>").join("")
+      || `<tr><td colspan="${cols.length}" class="muted">Aucune ligne.</td></tr>`;
+    tableEl.querySelectorAll("th").forEach((th, i) => th.textContent = cols[i].label + (cols[i].key === key ? (dir > 0 ? " ▲" : " ▼") : ""));
+  };
+  tableEl.querySelector("thead").innerHTML = "<tr>" + cols.map(c => `<th class="${c.num ? "num" : ""}">${esc(c.label)}</th>`).join("") + "</tr>";
+  tableEl.querySelectorAll("th").forEach((th, i) => th.onclick = () => { if (key === cols[i].key) dir = -dir; else { key = cols[i].key; dir = cols[i].num ? -1 : 1; } draw(); });
+  draw();
+}
+
+// ---------- vues ----------
+function viewLive() {
+  const live = D.sales.filter(s => s.status === "live");
+  const teams = [...new Set(live.map(s => s.team))].filter(Boolean).sort();
+  $("#app").innerHTML = `
+    <h1>Enchères en cours</h1>
+    <p class="sub">${live.length} maillots portés et signés en vente. Le score (sur 100) combine les critères des <a href="#/reglages">réglages</a> ; une <span class="warn">*</span> signale des données manquantes.</p>
+    <div class="controls"><input type="search" id="q" placeholder="Rechercher un joueur…"><select id="team"><option value="">Toutes les équipes</option>${teams.map(t => `<option>${esc(t)}</option>`).join("")}</select></div>
+    <div class="scroll"><table id="t"><thead></thead><tbody></tbody></table></div>`;
+  const cols = [
+    {key:"score", label:"Score", num:1, sort:r => r.sc.value, html:r => scoreCell(r.sc)},
+    {key:"player", label:"Joueur", sort:r => r.s.player, html:r => `<a href="#/joueur/${encodeURIComponent(r.s.player_id)}">${esc(r.s.player)}</a>`},
+    {key:"team", label:"Équipe", sort:r => r.s.team, html:r => esc(r.s.team)},
+    {key:"match", label:"Match", sort:r => r.s.event, html:r => { const m = r.s.match, ev = D.events[r.s.event] || {};
+      return esc(ev.title || r.s.event) + (m ? ` <span class="tag ${m.result === "V" ? "v" : m.result === "D" ? "d" : ""}">${m.result === "V" ? "Victoire" : m.result === "D" ? "Défaite" : m.result === "N" ? "Nul" : "?"}</span>${m.tries ? `<span class="tag">${m.tries} essai${m.tries > 1 ? "s" : ""}</span>` : ""}<span class="tag">${esc(m.type)}</span>` : ""); }},
+    {key:"price", label:"Enchère actuelle", num:1, sort:r => r.s.price, html:r => eur(r.s.price)},
+    {key:"med", label:"Médiane passée", num:1, sort:r => r.sum.med, html:r => r.sum.n ? `${eur(r.sum.med)} <span class="muted">(${r.sum.n})</span>` : '<span class="muted">1re vente</span>'},
+    {key:"end", label:"Fin (estimée)", sort:r => r.s.end_estimate, html:r => r.s.end_estimate ? new Date(r.s.end_estimate).toLocaleString("fr-FR", {weekday:"short", day:"2-digit", hour:"2-digit", minute:"2-digit"}) : "–"},
+    {key:"link", label:"", sort:() => 0, html:r => `<a href="${esc(r.s.url)}" target="_blank" rel="noopener">MWS ↗</a>`},
+  ];
+  const all = live.map(s => ({s, sc: score(s.player_id, s), sum: playerSummary(s.player_id)}));
+  const draw = () => { const q = $("#q").value.toLowerCase(), t = $("#team").value;
+    sortable($("#t"), all.filter(r => (!q || r.s.player.toLowerCase().includes(q)) && (!t || r.s.team === t)), cols, {key:"score", dir:-1}); };
+  $("#q").oninput = draw; $("#team").onchange = draw; draw();
+}
+
+function viewPlayers() {
+  const pids = Object.keys(D.byPlayer);
+  const teams = [...new Set(pids.map(p => playerSummary(p).team))].filter(Boolean).sort();
+  $("#app").innerHTML = `
+    <h1>Joueurs</h1>
+    <p class="sub">${pids.length} joueurs vendus sur MWS. Cliquez un nom pour son historique.</p>
+    <div class="controls"><input type="search" id="q" placeholder="Rechercher un joueur…"><select id="team"><option value="">Toutes les équipes</option>${teams.map(t => `<option>${esc(t)}</option>`).join("")}</select></div>
+    <div class="scroll"><table id="t"><thead></thead><tbody></tbody></table></div>`;
+  const rows = pids.map(pid => ({...playerSummary(pid), sc: score(pid)}));
+  const yes = v => v == null ? '<span class="muted">?</span>' : v ? "Oui" : "Non";
+  const cols = [
+    {key:"score", label:"Score", num:1, sort:r => r.sc.value, html:r => scoreCell(r.sc)},
+    {key:"name", label:"Joueur", sort:r => r.name, html:r => `<a href="#/joueur/${encodeURIComponent(r.pid)}">${esc(r.name)}</a>${r.live.length ? ' <span class="tag v">en vente</span>' : ""}`},
+    {key:"team", label:"Équipe", sort:r => r.team, html:r => esc(r.team)},
+    {key:"n", label:"Ventes", num:1, sort:r => r.n, html:r => r.n},
+    {key:"med", label:"Prix médian", num:1, sort:r => r.med, html:r => eur(r.med)},
+    {key:"last", label:"Dernier prix", num:1, sort:r => r.last, html:r => eur(r.last)},
+    {key:"trend", label:"Tendance", num:1, sort:r => r.trend, html:r => r.trend == null ? "–" : `<span style="color:var(${r.trend >= 0 ? "--good" : "--bad"})">${r.trend >= 0 ? "▲" : "▼"} ${Math.abs(Math.round(r.trend * 100))} %</span>`},
+    {key:"caps", label:"Sélections", num:1, sort:r => r.p.caps, html:r => r.p.caps ?? '<span class="muted">?</span>'},
+    {key:"years", label:"Années au club", num:1, sort:r => r.p.years_at_club, html:r => r.p.years_at_club ?? '<span class="muted">?</span>'},
+    {key:"cap", label:"Capitaine", sort:r => r.p.captain, html:r => r.p.found ? yes(r.p.captain) : '<span class="muted">?</span>'},
+    {key:"trained", label:"Formé au club", sort:r => r.p.trained_at_club, html:r => yes(r.p.trained_at_club)},
+  ];
+  const draw = () => { const q = $("#q").value.toLowerCase(), t = $("#team").value;
+    sortable($("#t"), rows.filter(r => (!q || r.name.toLowerCase().includes(q)) && (!t || r.team === t)), cols, {key:"score", dir:-1}); };
+  $("#q").oninput = draw; $("#team").onchange = draw; draw();
+}
+
+function priceChart(el, sales) {
+  const pts = sales.filter(s => s.status === "ended" && s.price != null).map(s => ({d: new Date(s.ended_at || s.match_date), v: s.price, s}));
+  if (pts.length < 2) { el.innerHTML = '<p class="muted">Il faut au moins deux ventes terminées pour tracer l\'évolution.</p>'; return; }
+  const W_ = el.clientWidth || 600, H = 260, m = {l:56, r:16, t:14, b:30};
+  const x0 = Math.min(...pts.map(p => +p.d)), x1 = Math.max(...pts.map(p => +p.d));
+  const yMax = Math.max(...pts.map(p => p.v)) * 1.12;
+  const X = t => m.l + (x1 === x0 ? 0.5 : (t - x0) / (x1 - x0)) * (W_ - m.l - m.r);
+  const Y = v => H - m.b - v / yMax * (H - m.t - m.b);
+  const ticks = [0, 0.25, 0.5, 0.75, 1].map(f => Math.round(yMax * f / 10) * 10);
+  const path = pts.map((p, i) => (i ? "L" : "M") + X(+p.d).toFixed(1) + "," + Y(p.v).toFixed(1)).join("");
+  el.innerHTML = `<svg width="${W_}" height="${H}" role="img" aria-label="Évolution du prix de vente">
+    ${ticks.map(t => `<line x1="${m.l}" x2="${W_ - m.r}" y1="${Y(t)}" y2="${Y(t)}" stroke="var(--grid)"/><text x="${m.l - 8}" y="${Y(t) + 4}" text-anchor="end" font-size="11" fill="var(--text2)">${t} €</text>`).join("")}
+    <text x="${m.l}" y="${H - 8}" font-size="11" fill="var(--text2)">${fmtDate(x0)}</text>
+    <text x="${W_ - m.r}" y="${H - 8}" font-size="11" fill="var(--text2)" text-anchor="end">${fmtDate(x1)}</text>
+    <path d="${path}" fill="none" stroke="var(--series-1)" stroke-width="2"/>
+    ${pts.map((p, i) => `<circle data-i="${i}" cx="${X(+p.d)}" cy="${Y(p.v)}" r="4.5" fill="var(--series-1)" stroke="var(--surface)" stroke-width="2"/>`).join("")}
+    ${pts.map((p, i) => `<circle data-i="${i}" cx="${X(+p.d)}" cy="${Y(p.v)}" r="14" fill="transparent" style="cursor:pointer"/>`).join("")}
+  </svg><div class="tip"></div>`;
+  const tip = $(".tip", el);
+  el.querySelectorAll("circle[r='14']").forEach(c => {
+    c.onmouseenter = () => { const p = pts[+c.dataset.i], ev = D.events[p.s.event] || {};
+      tip.innerHTML = `<b>${eur(p.v)}</b><br>${esc(ev.title || p.s.event)}<br><span class="muted">${fmtDate(p.d)}</span>`;
+      tip.style.display = "block"; tip.style.left = Math.min(+c.getAttribute("cx") + 12, W_ - 200) + "px"; tip.style.top = (+c.getAttribute("cy") - 10) + "px"; };
+    c.onmouseleave = () => tip.style.display = "none";
+  });
+}
+
+function viewPlayer(pid) {
+  const sum = playerSummary(pid), p = sum.p, sc = score(pid);
+  const src = p.sources || {};
+  const srcLinks = Object.entries({wikipedia_en:"Wikipedia (en)", wikipedia_fr:"Wikipedia (fr)", wikidata:"Wikidata", rugbypass:"RugbyPass"})
+    .filter(([k]) => src[k]).map(([k, l]) => `<a href="${esc(src[k])}" target="_blank" rel="noopener">${l}</a>`).join(" · ") || '<span class="muted">aucune source trouvée</span>';
+  const bySrc = o => o && Object.keys(o).length ? ' <span class="muted">(' + Object.entries(o).map(([k, v]) => `${k.replace("wikipedia_", "wiki ")} : ${typeof v === "object" ? v.years : v}`).join(", ") + ")</span>" : "";
+  const sales = (D.byPlayer[pid] || []).slice().reverse();
+  $("#app").innerHTML = `
+    <p><a href="#/joueurs">← Joueurs</a></p>
+    <h1>${esc(sum.name)}</h1>
+    <p class="sub">${esc(sum.team || "")}${p.national_team ? " · " + esc(p.national_team) : ""}</p>
+    <div class="tiles">
+      <div class="card tile"><div class="k">Score</div><div class="v">${sc.value ?? "–"}</div><div class="n">${sc.missing.length ? "Données absentes : " + esc(sc.missing.join(", ")) : "Toutes les données disponibles"}</div></div>
+      <div class="card tile"><div class="k">Prix médian</div><div class="v">${eur(sum.med)}</div><div class="n">${sum.n} vente${sum.n > 1 ? "s" : ""} terminée${sum.n > 1 ? "s" : ""}</div></div>
+      <div class="card tile"><div class="k">Record</div><div class="v">${eur(sum.max)}</div><div class="n">Dernier : ${eur(sum.last)}</div></div>
+    </div>
+    <div class="grid2" style="margin-top:16px">
+      <div class="card"><h2 style="margin-top:0">Évolution du prix</h2><div class="chart" id="ch"></div></div>
+      <div class="card"><h2 style="margin-top:0">Profil</h2><div class="kv">
+        <div>Sélections</div><div>${p.caps ?? "?"}${bySrc(p.caps_by_source)}</div>
+        <div>Palmarès (titres)</div><div>${p.honours ?? "?"}${bySrc(p.honours_by_source)}</div>
+        <div>Années au club</div><div>${p.years_at_club ?? "?"}${p.club_since ? " (depuis " + p.club_since + ")" : ""}${bySrc(p.years_by_source)}</div>
+        <div>Formé au club</div><div>${p.trained_at_club == null ? "?" : p.trained_at_club ? "Oui" : "Non"}</div>
+        <div>Capitaine</div><div>${!p.found ? "?" : p.captain ? "Oui" : "Non"}${p.captain_matches ? ` <span class="muted">(${p.captain_matches} match${p.captain_matches > 1 ? "s" : ""} capitaine sur feuille ESPN)</span>` : ""}</div>
+        <div>Club confirmé par RugbyPass</div><div>${p.rugbypass_confirms_club == null ? "?" : p.rugbypass_confirms_club ? "Oui" : "Non"}</div>
+        <div>Sources</div><div>${srcLinks}</div>
+        ${p.overridden && p.overridden.length ? `<div>Corrigé à la main</div><div>${esc(p.overridden.join(", "))}</div>` : ""}
+      </div></div>
+    </div>
+    <h2>Historique des ventes</h2>
+    <div class="scroll"><table><thead><tr><th>Date</th><th>Match</th><th>Résultat</th><th>Essais</th><th>N°</th><th class="num">Prix</th><th>Statut</th><th></th></tr></thead><tbody>
+    ${sales.map(s => { const m = s.match || {}, ev = D.events[s.event] || {};
+      return `<tr><td>${fmtDate(s.ended_at || s.match_date)}</td><td>${esc(ev.title || s.event)}${m.type ? ` <span class="tag">${esc(m.type)}</span>` : ""}</td>
+      <td>${m.result ? `<span class="tag ${m.result === "V" ? "v" : m.result === "D" ? "d" : ""}">${m.result === "V" ? "Victoire" : m.result === "D" ? "Défaite" : "Nul"}</span> <span class="muted">${esc(m.score || "")}</span>` : '<span class="muted">?</span>'}</td>
+      <td>${m.tries ?? "?"}</td><td>${s.jersey_number ?? m.jersey_espn ?? "?"}${m.starter === true ? ' <span class="muted">tit.</span>' : m.starter === false ? ' <span class="muted">remp.</span>' : ""}</td>
+      <td class="num">${eur(s.price)}</td><td>${s.status === "live" ? '<span class="tag v">en cours</span>' : "Terminée"}</td><td><a href="${esc(s.url)}" target="_blank" rel="noopener">MWS ↗</a></td></tr>`; }).join("")}
+    </tbody></table></div>`;
+  priceChart($("#ch"), D.byPlayer[pid] || []);
+}
+
+function compare(title, note, groups) {
+  const vals = groups.map(g => ({...g, med: median(g.items.map(s => s.price)), n: g.items.length}));
+  return `<div class="card tile"><div class="k">${esc(title)}</div>
+    ${vals.map(v => `<div style="display:flex;justify-content:space-between;margin-top:6px"><span>${esc(v.label)}</span><b>${eur(v.med)}</b></div><div class="n" style="margin-top:0">${v.n} ventes</div>`).join("")}
+    <div class="n">${esc(note)}</div></div>`;
+}
+
+function viewStats() {
+  const ended = D.sales.filter(s => s.status === "ended" && s.price != null);
+  const withMatch = ended.filter(s => s.match);
+  const tiles = [];
+  if (withMatch.filter(s => s.match.result).length >= 10) tiles.push(compare("Victoire ou défaite", "Prix médian selon le résultat de l'équipe du joueur.",
+    [{label:"Victoire", items:withMatch.filter(s => s.match.result === "V")}, {label:"Défaite", items:withMatch.filter(s => s.match.result === "D")}]));
+  if (withMatch.filter(s => s.match.tries != null).length >= 10) tiles.push(compare("Essai marqué", "Prix médian selon que le joueur a marqué ou non.",
+    [{label:"A marqué", items:withMatch.filter(s => s.match.tries > 0)}, {label:"N'a pas marqué", items:withMatch.filter(s => s.match.tries === 0)}]));
+  if (withMatch.filter(s => s.match.starter != null).length >= 10) tiles.push(compare("Titulaire ou remplaçant", "Prix médian selon le statut sur la feuille de match.",
+    [{label:"Titulaire", items:withMatch.filter(s => s.match.starter === true)}, {label:"Remplaçant", items:withMatch.filter(s => s.match.starter === false)}]));
+  // capitaine
+  const capS = ended.filter(s => (D.players[s.player_id] || {}).found);
+  if (capS.length >= 10) tiles.push(compare("Capitaines", "Prix médian des joueurs identifiés comme capitaines.",
+    [{label:"Capitaine", items:capS.filter(s => D.players[s.player_id].captain)}, {label:"Autres", items:capS.filter(s => !D.players[s.player_id].captain)}]));
+  // moment où le prix monte
+  const timing = ended.filter(s => (s.snapshots || []).length >= 2 && s.ended_at).map(s => {
+    const end = +new Date(s.ended_at), at = h => { let v = null; for (const [t, p] of s.snapshots) if (+new Date(t) <= end - h * 3600e3) v = p; return v; };
+    return {d24: at(24), d3: at(3), final: s.price};
+  }).filter(x => x.d24 != null && x.final);
+  if (timing.length >= 5) {
+    const r24 = median(timing.map(x => x.d24 / x.final)), r3 = median(timing.filter(x => x.d3 != null).map(x => x.d3 / x.final));
+    tiles.push(`<div class="card tile"><div class="k">Quand les prix montent</div><div class="v">${Math.round(r24 * 100)} %</div>
+      <div class="n">du prix final est atteint 24 h avant la fin (médiane, ${timing.length} ventes suivies)${r3 ? ` ; ${Math.round(r3 * 100)} % à 3 h de la fin` : ""}. L'essentiel de la hausse se joue donc à la fin.</div></div>`);
+  }
+  // par équipe
+  const byTeam = {};
+  for (const s of ended) (byTeam[s.team] ||= []).push(s.price);
+  const teamRows = Object.entries(byTeam).filter(([, a]) => a.length >= 5).map(([t, a]) => ({t, med: median(a), n: a.length})).sort((a, b) => b.med - a.med);
+  const tmax = Math.max(1, ...teamRows.map(r => r.med));
+  // corrélation sélections / prix
+  const capsPts = Object.keys(D.byPlayer).map(pid => ({c: (D.players[pid] || {}).caps, m: playerSummary(pid).med})).filter(x => x.c != null && x.m != null);
+  let capsNote = "";
+  if (capsPts.length >= 10) {
+    const groups = [[0, 0, "0 sélection"], [1, 19, "1 à 19"], [20, 49, "20 à 49"], [50, 999, "50 et plus"]]
+      .map(([a, b, l]) => ({label:l, items: capsPts.filter(x => x.c >= a && x.c <= b).map(x => ({price: x.m}))}));
+    tiles.push(compare("Sélections internationales", "Prix médian des joueurs (leur médiane) par nombre de sélections.", groups));
+  }
+  $("#app").innerHTML = `
+    <h1>Statistiques</h1>
+    <p class="sub">Seules les statistiques qui s'appuient sur assez de ventes sont affichées (${ended.length} ventes terminées, ${withMatch.length} avec la feuille de match).</p>
+    <div class="tiles">${tiles.join("") || '<p class="muted">Pas encore assez de données.</p>'}</div>
+    <h2>Prix médian par équipe</h2>
+    <div class="card">${teamRows.length ? teamRows.map(r => `<div style="display:grid;grid-template-columns:200px 1fr 90px;gap:10px;align-items:center;margin:5px 0" title="${r.n} ventes">
+      <span>${esc(r.t)}</span><span style="background:var(--grid);border-radius:4px;height:12px"><span style="display:block;height:12px;border-radius:4px;background:var(--series-1);width:${100 * r.med / tmax}%"></span></span><span class="num" style="text-align:right">${eur(r.med)}</span></div>`).join("")
+      : '<p class="muted">Pas encore assez de ventes par équipe (5 minimum).</p>'}
+      <p class="note">Équipes avec au moins 5 ventes. Survolez une ligne pour le nombre de ventes.</p></div>`;
+}
+
+function viewSettings() {
+  $("#app").innerHTML = `
+    <h1>Réglages du score</h1>
+    <p class="sub">Le score sur 100 est une moyenne pondérée des critères disponibles pour chaque joueur. Un critère sans donnée est ignoré (le score l'indique par <span class="warn">*</span>). Réglages enregistrés dans ce navigateur.</p>
+    <div class="card" id="sl">${Object.keys(W_LABELS).map(k => `<div class="slider"><label for="w-${k}">${W_LABELS[k]}</label><input type="range" id="w-${k}" min="0" max="50" value="${W[k]}"><b id="v-${k}">${W[k]}</b></div>`).join("")}
+    <button id="reset" style="font:inherit;margin-top:8px;padding:7px 12px;border-radius:7px;border:1px solid var(--line);background:var(--surface);color:var(--text);cursor:pointer">Valeurs par défaut</button></div>
+    <h2>Comment chaque critère est noté</h2>
+    <div class="card"><div class="kv">
+      <div>Sélections</div><div>Échelle logarithmique : 10 sélections ≈ 0,52 ; 50 ≈ 0,85 ; 100 et plus = 1.</div>
+      <div>Palmarès</div><div>Nombre de titres listés sur Wikipedia, 10 titres = 1.</div>
+      <div>Capitanat</div><div>1 si décrit comme capitaine (Wikipedia, RugbyPass) ou capitaine sur une feuille de match ESPN.</div>
+      <div>Années au club</div><div>Saisons cumulées au club du maillot, 10 saisons = 1.</div>
+      <div>Formé au club</div><div>1 si le club figure dans ses clubs de jeunes.</div>
+      <div>Historique de prix</div><div>Rang du prix médian du joueur parmi tous les joueurs (0 = le moins cher, 1 = le plus cher).</div>
+      <div>Contexte du match</div><div>Moyenne de : victoire (1) / nul (0,5) / défaite (0), essai marqué (1/0), type de match (finale 1, phase finale 0,8, test-match 0,7, coupe d'Europe 0,5, championnat 0,3).</div>
+    </div></div>`;
+  for (const k of Object.keys(W_LABELS)) $("#w-" + k).oninput = e => { W[k] = +e.target.value; $("#v-" + k).textContent = W[k]; saveW(); };
+  $("#reset").onclick = () => { W = {...DEFAULT_W}; saveW(); viewSettings(); };
+}
+
+function route() {
+  const h = location.hash.replace(/^#\//, "") || "encheres";
+  const [r, arg] = h.split("/");
+  document.querySelectorAll("nav a").forEach(a => a.classList.toggle("on", a.dataset.r === r || (r === "joueur" && a.dataset.r === "joueurs")));
+  ({encheres: viewLive, joueurs: viewPlayers, stats: viewStats, reglages: viewSettings, joueur: () => viewPlayer(decodeURIComponent(arg || ""))}[r] || viewLive)();
+  window.scrollTo(0, 0);
+}
+window.addEventListener("hashchange", route);
+loadData().then(route);
+</script>
+</body>
+</html>
