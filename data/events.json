@@ -1,9 +1,9 @@
 {
  "01-12-2026-asm-clermont-auvergne-gifting-season": {
-  "end_estimate": "2026-12-08T17:20:00+00:00",
+  "end_estimate": "2026-12-08T17:17:00+00:00",
   "match_date": "2026-12-01",
   "owner_team": "ASM Clermont Auvergne",
-  "scraped_at": "2026-12-06T10:20:34+00:00",
+  "scraped_at": "2026-12-06T19:17:11+00:00",
   "slug": "01-12-2026-asm-clermont-auvergne-gifting-season",
   "status": "live",
   "teams": [
@@ -434,11 +434,11 @@
   "url": "https://mws.com/fr/event/03-10-2026-harlequins-gloucester"
  },
  "03-12-2026-france-rugby-twickenham-final-winners-2026": {
-  "end_estimate": "2026-12-10T18:20:00+00:00",
-  "game_tries": 6,
+  "end_estimate": "2026-12-10T18:17:00+00:00",
+  "game_tries": 7,
   "match_date": "2026-12-03",
   "owner_team": "France Rugby",
-  "scraped_at": "2026-12-06T10:20:41+00:00",
+  "scraped_at": "2026-12-06T19:17:19+00:00",
   "slug": "03-12-2026-france-rugby-twickenham-final-winners-2026",
   "status": "live",
   "teams": [
@@ -1697,7 +1697,7 @@
   "url": "https://mws.com/fr/event/05-09-2026-aviron-bayonnais-rc-toulonnais"
  },
  "05-12-2026-gloucester-rugby-newcastle-red-bulls": {
-  "end_estimate": "2026-12-15T19:20:00+00:00",
+  "end_estimate": "2026-12-15T19:17:00+00:00",
   "game": {
    "competitors": [
     {
@@ -2092,7 +2092,7 @@
   "game_tries": 2,
   "match_date": "2026-12-05",
   "owner_team": "Gloucester Rugby",
-  "scraped_at": "2026-12-06T10:20:44+00:00",
+  "scraped_at": "2026-12-06T19:17:22+00:00",
   "slug": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "status": "live",
   "teams": [
@@ -19837,7 +19837,7 @@
   "url": "https://mws.com/fr/event/28-11-2025-asm-clermont-auvergne-stade-francais"
  },
  "28-11-2026-asm-clermont-auvergne-rc-toulonnais": {
-  "end_estimate": "2026-12-09T17:20:00+00:00",
+  "end_estimate": "2026-12-09T17:17:00+00:00",
   "game": {
    "competitors": [
     {
@@ -20232,7 +20232,7 @@
   "game_tries": 1,
   "match_date": "2026-11-28",
   "owner_team": "ASM Clermont Auvergne",
-  "scraped_at": "2026-12-06T10:20:38+00:00",
+  "scraped_at": "2026-12-06T19:17:14+00:00",
   "slug": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "status": "live",
   "teams": [
@@ -23086,6 +23086,7 @@
  },
  "29-11-2026-france-rugby-south-african-rugby-62": {
   "end_estimate": "2026-12-06T14:20:00+00:00",
+  "ended_at": "2026-12-06T16:11:00+01:00",
   "game": {
    "competitors": [
     {
@@ -23480,9 +23481,9 @@
   "game_tries": 1,
   "match_date": "2026-11-29",
   "owner_team": "France Rugby",
-  "scraped_at": "2026-12-06T10:20:30+00:00",
+  "scraped_at": "2026-12-06T19:17:25+00:00",
   "slug": "29-11-2026-france-rugby-south-african-rugby-62",
-  "status": "live",
+  "status": "ended",
   "teams": [
    "France Rugby",
    "South African Rugby"
