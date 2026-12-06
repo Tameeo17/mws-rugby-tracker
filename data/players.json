@@ -41,6 +41,105 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "aaron-grandidier-nkanang": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2024,
+  "clubs": [
+   {
+    "apps": 7,
+    "club": "Brive",
+    "end": 2024,
+    "source": "wikipedia-en",
+    "start": 2019
+   },
+   {
+    "apps": 48,
+    "club": "Pau",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2024
+   }
+  ],
+  "found": true,
+  "honours": 6,
+  "honours_by_source": {
+   "wikipedia_en": 1,
+   "wikipedia_fr": 6
+  },
+  "name": "Aaron Grandidier-Nkanang",
+  "national_team": null,
+  "overridden": [],
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/aaron-grandidier-nkanang/",
+   "wikidata": "https://www.wikidata.org/wiki/Q126051667",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Aaron_Grandidier-Nkanang",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Aaron_Grandidier-Nkanang"
+  },
+  "team": "Section Paloise",
+  "trained_at_club": false,
+  "updated_at": "2026-12-06T10:31:02+00:00",
+  "years_at_club": 3.0,
+  "years_by_source": {
+   "wikipedia_en": {
+    "since": 2024,
+    "years": 3.0
+   }
+  }
+ },
+ "adam-beard": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2025,
+  "clubs": [
+   {
+    "apps": 135,
+    "club": "Ospreys",
+    "end": 2025,
+    "source": "wikipedia-en",
+    "start": 2014
+   },
+   {
+    "apps": 23,
+    "club": "Montpellier",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2025
+   }
+  ],
+  "found": true,
+  "honours": 5,
+  "honours_by_source": {
+   "wikipedia_en": 5,
+   "wikipedia_fr": 4
+  },
+  "name": "Adam Beard",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/adam-beard/",
+   "wikidata": "https://www.wikidata.org/wiki/Q21620859",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Adam_Beard",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Adam_Beard"
+  },
+  "team": "Montpellier Hérault Rugby",
+  "trained_at_club": true,
+  "updated_at": "2026-12-06T10:31:08+00:00",
+  "years_at_club": 2.0,
+  "years_by_source": {
+   "wikipedia_en": {
+    "since": 2025,
+    "years": 2.0
+   }
+  }
+ },
  "adam-coleman": {
   "caps": null,
   "caps_by_source": {},
@@ -62,6 +161,54 @@
   "team": "Union Bordeaux Bègles",
   "trained_at_club": null,
   "updated_at": "2026-12-05T19:38:49+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "adrien-seguret": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Adrien Seguret",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/adrien-seguret/"
+  },
+  "team": "Stade Rochelais",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:31:13+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "adrien-warion": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Adrien Warion",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/adrien-warion/"
+  },
+  "team": "USA Perpignan",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:31:19+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -179,6 +326,27 @@
   "team": "Bristol Bears",
   "trained_at_club": null,
   "updated_at": "2026-12-05T19:35:46+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "aleksandre-kuntelia": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Aleksandre Kuntelia",
+  "national_team": null,
+  "overridden": [],
+  "sources": {},
+  "team": "Stade Rochelais",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:31:24+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -6458,6 +6626,55 @@
    }
   }
  },
+ "matis-perchaud": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2024,
+  "clubs": [
+   {
+    "apps": 74,
+    "club": "Bayonne",
+    "end": 2024,
+    "source": "wikipedia-en",
+    "start": 2020
+   },
+   {
+    "apps": 11,
+    "club": "Bordeaux Bègles",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2024
+   }
+  ],
+  "found": true,
+  "honours": 2,
+  "honours_by_source": {
+   "wikipedia_fr": 2
+  },
+  "name": "Matis Perchaud",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/matis-perchaud/",
+   "wikidata": "https://www.wikidata.org/wiki/Q112660798",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Matis_Perchaud",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Matis_Perchaud"
+  },
+  "team": "Union Bordeaux Bègles",
+  "trained_at_club": false,
+  "updated_at": "2026-12-06T10:26:52+00:00",
+  "years_at_club": 3.0,
+  "years_by_source": {
+   "wikipedia_en": {
+    "since": 2024,
+    "years": 3.0
+   }
+  }
+ },
  "matt-faessler": {
   "caps": null,
   "caps_by_source": {},
@@ -6573,6 +6790,192 @@
    }
   }
  },
+ "maxime-baudonne": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": true,
+  "captain_matches": 0,
+  "captain_text": true,
+  "club_since": null,
+  "clubs": [
+   {
+    "apps": null,
+    "club": "Rugby Club Courbevoie",
+    "end": null,
+    "source": "wikidata",
+    "start": null
+   },
+   {
+    "apps": null,
+    "club": "Racing 92",
+    "end": null,
+    "source": "wikidata",
+    "start": null
+   },
+   {
+    "apps": null,
+    "club": "France national under-18 rugby union team",
+    "end": null,
+    "source": "wikidata",
+    "start": null
+   },
+   {
+    "apps": null,
+    "club": "France national under-20 rugby union team",
+    "end": null,
+    "source": "wikidata",
+    "start": null
+   }
+  ],
+  "found": true,
+  "honours": 0,
+  "honours_by_source": {
+   "wikipedia_fr": 0
+  },
+  "name": "Maxime Baudonne",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/maxime-baudonne/",
+   "wikidata": "https://www.wikidata.org/wiki/Q124102023",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Maxime_Baudonne"
+  },
+  "team": "Racing 92",
+  "trained_at_club": true,
+  "updated_at": "2026-12-06T10:27:00+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "maxime-gouzou": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [
+   {
+    "apps": null,
+    "club": "Union Sportive Bardos",
+    "end": null,
+    "source": "wikidata",
+    "start": null
+   },
+   {
+    "apps": null,
+    "club": "Biarritz Olympique",
+    "end": null,
+    "source": "wikidata",
+    "start": null
+   },
+   {
+    "apps": null,
+    "club": "Stade Montois",
+    "end": null,
+    "source": "wikidata",
+    "start": null
+   },
+   {
+    "apps": null,
+    "club": "Lyon OU",
+    "end": null,
+    "source": "wikidata",
+    "start": null
+   }
+  ],
+  "found": true,
+  "honours": 1,
+  "honours_by_source": {
+   "wikipedia_fr": 1
+  },
+  "name": "Maxime Gouzou",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/maxime-gouzou/",
+   "wikidata": "https://www.wikidata.org/wiki/Q124710020",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Maxime_Gouzou"
+  },
+  "team": "Lyon Olympique Universitaire",
+  "trained_at_club": false,
+  "updated_at": "2026-12-06T10:27:06+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "maxime-lamothe": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": true,
+  "captain_matches": 0,
+  "captain_text": true,
+  "club_since": 2017,
+  "clubs": [
+   {
+    "apps": 133,
+    "club": "Bordeaux Bègles",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2017
+   },
+   {
+    "apps": 18,
+    "club": "→ Bayonne (loan)",
+    "end": 2020,
+    "source": "wikipedia-en",
+    "start": 2019
+   }
+  ],
+  "found": true,
+  "honours": 4,
+  "honours_by_source": {
+   "wikipedia_en": 4
+  },
+  "name": "Maxime Lamothe",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/maxime-lamothe/",
+   "wikidata": "https://www.wikidata.org/wiki/Q79338577",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Maxime_Lamothe"
+  },
+  "team": "Union Bordeaux Bègles",
+  "trained_at_club": false,
+  "updated_at": "2026-12-06T10:27:11+00:00",
+  "years_at_club": 10.0,
+  "years_by_source": {
+   "wikipedia_en": {
+    "since": 2017,
+    "years": 10.0
+   }
+  }
+ },
+ "maxime-lucu": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Maxime Lucu",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/maxime-lucu/"
+  },
+  "team": "Union Bordeaux Bègles",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:27:16+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "misinale-epenisa": {
   "caps": null,
   "caps_by_source": {},
@@ -6594,6 +6997,30 @@
   "team": "Western Force",
   "trained_at_club": null,
   "updated_at": "2026-12-05T15:36:31+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "monty-ioane": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Monty Ioane",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/monty-ioane/"
+  },
+  "team": "Lyon Olympique Universitaire",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:27:22+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -6681,6 +7108,30 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "moses-alo-emile": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Moses Alo-Emile",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/moses-alo-emile/"
+  },
+  "team": "Stade Français",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:27:27+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "nathan-hastie": {
   "caps": null,
   "caps_by_source": {},
@@ -6702,6 +7153,30 @@
   "team": "Western Force",
   "trained_at_club": null,
   "updated_at": "2026-12-05T15:36:36+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "nathan-hughes": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Nathan Hughes",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/nathan-hughes/"
+  },
+  "team": "Racing 92",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:27:32+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -6815,6 +7290,30 @@
    }
   }
  },
+ "nicolas-depoortere": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Nicolas Depoortere",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/nicolas-depoortere/"
+  },
+  "team": "Union Bordeaux Bègles",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:27:38+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "nicole-wythe": {
   "caps": null,
   "caps_by_source": {},
@@ -6836,6 +7335,30 @@
   "team": "Harlequins W",
   "trained_at_club": null,
   "updated_at": "2026-12-05T19:38:45+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "noa-zinzen": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Noa Zinzen",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/noa-zinzen/"
+  },
+  "team": "Racing 92",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:27:44+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -6987,6 +7510,30 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "pablo-uberti": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Pablo Uberti",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/pablo-uberti/"
+  },
+  "team": "Union Bordeaux Bègles",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:27:49+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "paddy-jackson": {
   "caps": null,
   "caps_by_source": {},
@@ -7050,6 +7597,100 @@
    }
   }
  },
+ "pascal-cotet": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Pascal Cotet",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/pascal-cotet/"
+  },
+  "team": "Aviron Bayonnais",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:27:54+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "paul-alo-emile": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Paul Alo-Emile",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/paul-alo-emile/"
+  },
+  "team": "Stade Français",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:27:59+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "paul-gabrillagues": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2014,
+  "clubs": [
+   {
+    "apps": 216,
+    "club": "Stade Français Paris",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2014
+   }
+  ],
+  "found": true,
+  "honours": 2,
+  "honours_by_source": {
+   "wikipedia_fr": 2
+  },
+  "name": "Paul Gabrillagues",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/paul-gabrillagues/",
+   "wikidata": "https://www.wikidata.org/wiki/Q39757739",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Paul_Gabrillagues",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Paul_Gabrillagues"
+  },
+  "team": "Stade Français",
+  "trained_at_club": true,
+  "updated_at": "2026-12-06T10:28:04+00:00",
+  "years_at_club": 13.0,
+  "years_by_source": {
+   "wikidata": {
+    "since": 2014,
+    "years": 13.0
+   },
+   "wikipedia_en": {
+    "since": 2014,
+    "years": 13.0
+   }
+  }
+ },
  "pedro-delgado": {
   "caps": null,
   "caps_by_source": {},
@@ -7075,6 +7716,50 @@
   "updated_at": "2026-12-05T11:34:14+00:00",
   "years_at_club": null,
   "years_by_source": {}
+ },
+ "peniasi-dakuwaqa": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2022,
+  "clubs": [
+   {
+    "apps": 47,
+    "club": "Stade Français Paris",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2022
+   }
+  ],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Peniasi Dakuwaqa",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/peniasi-dakuwaqa/",
+   "wikidata": "https://www.wikidata.org/wiki/Q127592225",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Peniasi_Dakuwaqa",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Peniasi_Dakuwaqa"
+  },
+  "team": "Stade Français",
+  "trained_at_club": true,
+  "updated_at": "2026-12-06T10:28:09+00:00",
+  "years_at_club": 5.0,
+  "years_by_source": {
+   "wikidata": {
+    "since": 2022,
+    "years": 5.0
+   },
+   "wikipedia_en": {
+    "since": 2022,
+    "years": 5.0
+   }
+  }
  },
  "phil-cokanasiga": {
   "caps": null,
@@ -7153,6 +7838,54 @@
    }
   }
  },
+ "pierre-henri-azagoh": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Pierre-Henri Azagoh",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/pierre-henri-azagoh/"
+  },
+  "team": "Stade Français",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:28:15+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "pierre-popelin": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Pierre Popelin",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/pierre-popelin/"
+  },
+  "team": "Castres Olympique",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:28:20+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "pio-muarua": {
   "caps": null,
   "caps_by_source": {},
@@ -7198,6 +7931,27 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "quentin-walcker": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Quentin Walcker",
+  "national_team": null,
+  "overridden": [],
+  "sources": {},
+  "team": "Castres Olympique",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:28:25+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "regis-montagne": {
   "caps": null,
   "caps_by_source": {},
@@ -7218,6 +7972,30 @@
   "team": "ASM Clermont Auvergne",
   "trained_at_club": null,
   "updated_at": "2026-12-05T11:32:46+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "remy-baget": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Remy Baget",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/remy-baget/"
+  },
+  "team": "Castres Olympique",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:28:26+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -7509,6 +8287,54 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "romain-buros": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Romain Buros",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/romain-buros/"
+  },
+  "team": "Union Bordeaux Bègles",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:28:31+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "romain-taofifenua": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Romain Taofifenua",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/romain-taofifenua/"
+  },
+  "team": "Racing 92",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:28:37+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "ross-byrne": {
   "caps": null,
   "caps_by_source": {},
@@ -7676,6 +8502,30 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "salesi-rayasi": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Salesi Rayasi",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/salesi-rayasi/"
+  },
+  "team": "Union Bordeaux Bègles",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:28:43+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "sam-parry": {
   "caps": null,
   "caps_by_source": {},
@@ -7741,6 +8591,27 @@
     "years": 8.0
    }
   }
+ },
+ "samuel-ezeala": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Samuel Ezeala",
+  "national_team": null,
+  "overridden": [],
+  "sources": {},
+  "team": "Stade Français",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:28:48+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
  },
  "santiago-grondona": {
   "caps": null,
@@ -7901,6 +8772,51 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "sekou-macalou": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Sekou Macalou",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/sekou-macalou/"
+  },
+  "team": "Stade Français",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:28:48+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "selesitino-ravutaumada": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Selesitino Ravutaumada",
+  "national_team": null,
+  "overridden": [],
+  "sources": {},
+  "team": "Racing 92",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:28:53+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "selevasio-tolofua": {
   "caps": null,
   "caps_by_source": {},
@@ -7922,6 +8838,30 @@
   "team": "ASM Clermont Auvergne",
   "trained_at_club": null,
   "updated_at": "2026-12-05T11:32:41+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "sergo-abramishvili": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Sergo Abramishvili",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/sergo-abramishvili/"
+  },
+  "team": "Stade Français",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:28:54+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -7960,6 +8900,27 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "shingirai-manyarara": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Shingirai Manyarara",
+  "national_team": null,
+  "overridden": [],
+  "sources": {},
+  "team": "Racing 92",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:28:59+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "simon-kerrod": {
   "caps": null,
   "caps_by_source": {},
@@ -7981,6 +8942,30 @@
   "team": "Harlequins",
   "trained_at_club": null,
   "updated_at": "2026-12-05T15:33:34+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "sipili-falatea": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Sipili Falatea",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/sipili-falatea/"
+  },
+  "team": "Union Bordeaux Bègles",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:28:59+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -8169,6 +9154,215 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "tanginoa-halaifonua": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2023,
+  "clubs": [
+   {
+    "apps": null,
+    "club": "Lyon OU",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2017
+   },
+   {
+    "apps": null,
+    "club": "RC Massy",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2018
+   },
+   {
+    "apps": null,
+    "club": "Lyon OU",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2019
+   },
+   {
+    "apps": null,
+    "club": "FC Grenoble",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2020
+   },
+   {
+    "apps": null,
+    "club": "Stade Français Paris",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2023
+   }
+  ],
+  "found": true,
+  "honours": 4,
+  "honours_by_source": {
+   "wikipedia_fr": 4
+  },
+  "name": "Tanginoa Halaifonua",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/tanginoa-halaifonua/",
+   "wikidata": "https://www.wikidata.org/wiki/Q86459458",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Tanginoa_Halaifonua",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Tanginoa_Halaifonua"
+  },
+  "team": "Stade Français",
+  "trained_at_club": true,
+  "updated_at": "2026-12-06T10:29:05+00:00",
+  "years_at_club": 4.0,
+  "years_by_source": {
+   "wikidata": {
+    "since": 2023,
+    "years": 4.0
+   },
+   "wikipedia_en": {
+    "since": 2023,
+    "years": 4.0
+   }
+  }
+ },
+ "tani-vili": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2025,
+  "clubs": [
+   {
+    "apps": 36,
+    "club": "Clermont",
+    "end": 2022,
+    "source": "wikipedia-en",
+    "start": 2019
+   },
+   {
+    "apps": 27,
+    "club": "Bordeaux Bègles",
+    "end": 2024,
+    "source": "wikipedia-en",
+    "start": 2022
+   },
+   {
+    "apps": 14,
+    "club": "Vannes",
+    "end": 2025,
+    "source": "wikipedia-en",
+    "start": 2024
+   },
+   {
+    "apps": 18,
+    "club": "Stade Français Paris",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2025
+   }
+  ],
+  "found": true,
+  "honours": 5,
+  "honours_by_source": {
+   "wikipedia_fr": 5
+  },
+  "name": "Tani Vili",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/tani-vili/",
+   "wikidata": "https://www.wikidata.org/wiki/Q82552527",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Tani_Vili",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Tani_Vili"
+  },
+  "team": "Stade Français",
+  "trained_at_club": false,
+  "updated_at": "2026-12-06T10:29:10+00:00",
+  "years_at_club": 2.0,
+  "years_by_source": {
+   "wikipedia_en": {
+    "since": 2025,
+    "years": 2.0
+   }
+  }
+ },
+ "tawera-kerr-barlow": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Tawera Kerr-Barlow",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/tawera-kerr-barlow/"
+  },
+  "team": "Stade Français",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:29:16+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "teddy-durand": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Teddy Durand",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/teddy-durand/"
+  },
+  "team": "Castres Olympique",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:29:21+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "temo-matiu": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Temo Matiu",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/temo-matiu/"
+  },
+  "team": "Union Bordeaux Bègles",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:29:26+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "tevita-ratuva": {
   "caps": null,
   "caps_by_source": {},
@@ -8190,6 +9384,77 @@
   "team": "ASM Clermont Auvergne",
   "trained_at_club": null,
   "updated_at": "2026-12-05T13:13:59+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "theo-chabouni": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Theo Chabouni",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/theo-chabouni/"
+  },
+  "team": "Castres Olympique",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:29:31+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "theo-millet": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Théo Millet",
+  "national_team": null,
+  "overridden": [],
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/theo-millet/"
+  },
+  "team": "Lyon Olympique Universitaire",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:29:36+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "theo-william": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Theo William",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/theo-william/"
+  },
+  "team": "Lyon Olympique Universitaire",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:29:42+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -8217,6 +9482,48 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "thibaud-lanen-asm-clermont-auvergne": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Thibaud Lanen | ASM Clermont Auvergne",
+  "national_team": null,
+  "overridden": [],
+  "sources": {},
+  "team": "ASM Clermont Auvergne",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:29:47+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "thibaut-motassi": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Thibaut Motassi",
+  "national_team": null,
+  "overridden": [],
+  "sources": {},
+  "team": "Stade Français",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:29:47+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "thomas-ceyte": {
   "caps": null,
   "caps_by_source": {},
@@ -8238,6 +9545,82 @@
   "team": "ASM Clermont Auvergne",
   "trained_at_club": null,
   "updated_at": "2026-12-05T11:31:27+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "thomas-lainault": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Thomas Lainault",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/thomas-lainault/"
+  },
+  "team": "Racing 92",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:29:48+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "thomas-moukoro": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Thomas Moukoro",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/thomas-moukoro/"
+  },
+  "team": "Lyon Olympique Universitaire",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:29:53+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "tiaan-jacobs": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": 1,
+  "honours_by_source": {
+   "wikipedia_fr": 1
+  },
+  "name": "Tiaan Jacobs",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/tiaan-jacobs/",
+   "wikidata": "https://www.wikidata.org/wiki/Q131321665",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Tiaan_Jacobs"
+  },
+  "team": "Union Bordeaux Bègles",
+  "trained_at_club": true,
+  "updated_at": "2026-12-06T10:30:03+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -8417,6 +9800,51 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "tom-spring-aviron-bayonnais": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Tom Spring | Aviron Bayonnais",
+  "national_team": null,
+  "overridden": [],
+  "sources": {},
+  "team": "Aviron Bayonnais",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:30:08+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "tom-staniforth": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Tom Staniforth",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/tom-staniforth/"
+  },
+  "team": "Castres Olympique",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:29:58+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "tomos-williams": {
   "caps": null,
   "caps_by_source": {},
@@ -8438,6 +9866,115 @@
   "team": "Gloucester Rugby",
   "trained_at_club": null,
   "updated_at": "2026-12-05T13:16:41+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "tyler-ardron": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": true,
+  "captain_matches": 0,
+  "captain_text": true,
+  "club_since": 2020,
+  "clubs": [
+   {
+    "apps": 64,
+    "club": "Ospreys",
+    "end": 2017,
+    "source": "wikipedia-en",
+    "start": 2013
+   },
+   {
+    "apps": 15,
+    "club": "Bay of Plenty",
+    "end": 2018,
+    "source": "wikipedia-en",
+    "start": 2017
+   },
+   {
+    "apps": 30,
+    "club": "Chiefs",
+    "end": 2020,
+    "source": "wikipedia-en",
+    "start": 2018
+   },
+   {
+    "apps": 45,
+    "club": "Castres",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2020
+   }
+  ],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Tyler Ardron",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/tyler-ardron/",
+   "wikidata": "https://www.wikidata.org/wiki/Q16150064",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Tyler_Ardron",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Tyler_Ardron"
+  },
+  "team": "Castres Olympique",
+  "trained_at_club": true,
+  "updated_at": "2026-12-06T10:30:09+00:00",
+  "years_at_club": 7.0,
+  "years_by_source": {
+   "wikipedia_en": {
+    "since": 2020,
+    "years": 7.0
+   }
+  }
+ },
+ "ugo-boniface": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Ugo Boniface",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/ugo-boniface/"
+  },
+  "team": "Union Bordeaux Bègles",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:30:15+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "ugo-seunes": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Ugo Seunes",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/ugo-seunes/"
+  },
+  "team": "Racing 92",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:30:20+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -8535,6 +10072,27 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "veresa-tuqovu-ramototabua": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Veresa Tuqovu Ramototabua",
+  "national_team": null,
+  "overridden": [],
+  "sources": {},
+  "team": "Castres Olympique",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:30:25+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "viliame-mata-bristol-bears": {
   "caps": null,
   "caps_by_source": {},
@@ -8556,6 +10114,99 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "vilimoni-botitu": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Vilimoni Botitu",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/vilimoni-botitu/"
+  },
+  "team": "Castres Olympique",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:30:25+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "vinaya-habosi": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Vinaya Habosi",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/vinaya-habosi/"
+  },
+  "team": "Racing 92",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:30:31+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "vladi-ashvetia": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Vladi Ashvetia",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/vladi-ashvetia/"
+  },
+  "team": "Racing 92",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:30:36+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "vuata-karawalevu": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Vuata Karawalevu",
+  "national_team": null,
+  "overridden": [],
+  "sources": {},
+  "team": "Castres Olympique",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:30:41+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "w-evans": {
   "caps": null,
   "caps_by_source": {},
@@ -8574,6 +10225,54 @@
   "team": "Harlequins",
   "trained_at_club": null,
   "updated_at": "2026-12-05T19:37:32+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "wilfried-hulleu": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Wilfried Hulleu",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/wilfried-hulleu/"
+  },
+  "team": "Racing 92",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:30:41+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "will-collier": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Will Collier",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/will-collier/"
+  },
+  "team": "Castres Olympique",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:30:46+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -8731,6 +10430,30 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "yanis-basse": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Yanis Basse",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/yanis-basse/"
+  },
+  "team": "Racing 92",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:30:52+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "yerim-fall": {
   "caps": null,
   "caps_by_source": {},
@@ -8777,6 +10500,30 @@
   "team": "Aviron Bayonnais",
   "trained_at_club": false,
   "updated_at": "2026-12-05T15:33:10+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "yoram-moefana": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Yoram Moefana",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/yoram-moefana/"
+  },
+  "team": "Union Bordeaux Bègles",
+  "trained_at_club": null,
+  "updated_at": "2026-12-06T10:30:56+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
