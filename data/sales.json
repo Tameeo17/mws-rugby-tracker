@@ -1007,7 +1007,7 @@
  },
  "alivereti-loaloa-2WIMyFKyV0uL53yQMMtx8w": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:16:00+00:00",
+  "end_estimate": "2026-12-09T17:52:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "alivereti-loaloa-2WIMyFKyV0uL53yQMMtx8w",
   "jersey_number": 13,
@@ -1668,7 +1668,7 @@
  },
  "anthime-hemery-VsWOxkg300GmpJWYAA6IGQ": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:16:00+00:00",
+  "end_estimate": "2026-12-09T17:52:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "anthime-hemery-VsWOxkg300GmpJWYAA6IGQ",
   "jersey_number": 7,
@@ -2152,7 +2152,7 @@
  },
  "arthur-clark--1sH2VKoD0ONeiPqmtkEew": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:16:00+00:00",
+  "end_estimate": "2026-12-15T19:53:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "arthur-clark--1sH2VKoD0ONeiPqmtkEew",
   "jersey_number": 5,
@@ -2655,7 +2655,7 @@
  },
  "baptiste-germain-Pk3OJ3LX00SeEOxOOS5L8w": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:16:00+00:00",
+  "end_estimate": "2026-12-09T17:52:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "baptiste-germain-Pk3OJ3LX00SeEOxOOS5L8w",
   "jersey_number": 20,
@@ -2995,7 +2995,7 @@
  },
  "baptiste-jauneau-j00BBA_ZgUWzlzzqaxDAGQ": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:16:00+00:00",
+  "end_estimate": "2026-12-09T17:52:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "baptiste-jauneau-j00BBA_ZgUWzlzzqaxDAGQ",
   "match": {
@@ -3012,7 +3012,7 @@
   "player": "Baptiste Jauneau",
   "player_id": "baptiste-jauneau",
   "prepared": false,
-  "price": 151.0,
+  "price": 161.0,
   "snapshots": [
    [
     "2026-12-05T11:18:27+00:00",
@@ -3029,6 +3029,10 @@
    [
     "2026-12-07T01:16:09+00:00",
     151.0
+   ],
+   [
+    "2026-12-07T09:52:52+00:00",
+    161.0
    ]
   ],
   "status": "live",
@@ -3268,7 +3272,7 @@
  },
  "barnabe-massa-Fl-p2aU6s0StpbnzSVCgXw": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:16:00+00:00",
+  "end_estimate": "2026-12-09T17:52:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "barnabe-massa-Fl-p2aU6s0StpbnzSVCgXw",
   "jersey_number": 2,
@@ -4005,7 +4009,7 @@
  },
  "ben-loader-zr5FLg1NbE2MeVbO02qcdQ": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:16:00+00:00",
+  "end_estimate": "2026-12-15T19:53:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "ben-loader-zr5FLg1NbE2MeVbO02qcdQ",
   "jersey_number": 11,
@@ -5504,7 +5508,7 @@
  },
  "charlie-atkinson-Pr3DkWi30k-mwTo1hEIN1Q": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:16:00+00:00",
+  "end_estimate": "2026-12-15T19:53:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "charlie-atkinson-Pr3DkWi30k-mwTo1hEIN1Q",
   "jersey_number": 10,
@@ -5837,7 +5841,7 @@
  },
  "coalan-englefield-JxY-NZyDg0WxzsM7dORJcA": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:16:00+00:00",
+  "end_estimate": "2026-12-15T19:53:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "coalan-englefield-JxY-NZyDg0WxzsM7dORJcA",
   "jersey_number": 9,
@@ -6722,7 +6726,7 @@
  },
  "deian-gwynne-AZ0y5sT5FE-YGdIl-otzTw": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:16:00+00:00",
+  "end_estimate": "2026-12-15T19:53:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "deian-gwynne-AZ0y5sT5FE-YGdIl-otzTw",
   "jersey_number": 6,
@@ -6919,7 +6923,7 @@
  },
  "dewi-lake-n-n0a1lO8EGlSHMlL2vCLw": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:16:00+00:00",
+  "end_estimate": "2026-12-15T19:53:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "dewi-lake-n-n0a1lO8EGlSHMlL2vCLw",
   "jersey_number": 2,
@@ -7634,7 +7638,7 @@
  },
  "etienne-fourcade-EiKGpQMkc0ShkQFJVvDnxA": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:16:00+00:00",
+  "end_estimate": "2026-12-09T17:52:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "etienne-fourcade-EiKGpQMkc0ShkQFJVvDnxA",
   "match": {
@@ -8480,7 +8484,7 @@
  },
  "freddie-thomas-JcrpKckgGE--cjPXWH5FZA": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:16:00+00:00",
+  "end_estimate": "2026-12-15T19:53:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "freddie-thomas-JcrpKckgGE--cjPXWH5FZA",
   "jersey_number": 4,
@@ -8498,7 +8502,7 @@
   "player": "Freddie Thomas",
   "player_id": "freddie-thomas",
   "prepared": false,
-  "price": 31.0,
+  "price": 41.0,
   "snapshots": [
    [
     "2026-12-05T15:15:44+00:00",
@@ -8507,6 +8511,10 @@
    [
     "2026-12-05T19:18:51+00:00",
     31.0
+   ],
+   [
+    "2026-12-07T09:53:00+00:00",
+    41.0
    ]
   ],
   "status": "live",
@@ -9015,7 +9023,7 @@
  },
  "george-barton-v3YNORwZsU6KoPGGOlyCMw": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:16:00+00:00",
+  "end_estimate": "2026-12-15T19:53:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "george-barton-v3YNORwZsU6KoPGGOlyCMw",
   "jersey_number": 15,
@@ -9033,11 +9041,15 @@
   "player": "George Barton",
   "player_id": "george-barton",
   "prepared": false,
-  "price": 60.0,
+  "price": 66.0,
   "snapshots": [
    [
     "2026-12-05T19:18:51+00:00",
     60.0
+   ],
+   [
+    "2026-12-07T09:53:00+00:00",
+    66.0
    ]
   ],
   "status": "live",
@@ -9827,7 +9839,7 @@
  },
  "giorgi-dzmanashvili-rn_QHOrSbku7mxSaa43bbA": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:16:00+00:00",
+  "end_estimate": "2026-12-09T17:52:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "giorgi-dzmanashvili-rn_QHOrSbku7mxSaa43bbA",
   "jersey_number": 3,
@@ -10999,7 +11011,7 @@
  },
  "harry-plummer-rsdlOcIvRkCtR2okc6Odyw": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:16:00+00:00",
+  "end_estimate": "2026-12-09T17:52:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "harry-plummer-rsdlOcIvRkCtR2okc6Odyw",
   "jersey_number": 10,
@@ -11017,11 +11029,15 @@
   "player": "Harry Plummer",
   "player_id": "harry-plummer",
   "prepared": false,
-  "price": 171.0,
+  "price": 181.0,
   "snapshots": [
    [
     "2026-12-05T11:18:27+00:00",
     171.0
+   ],
+   [
+    "2026-12-07T09:52:52+00:00",
+    181.0
    ]
   ],
   "status": "live",
@@ -12350,7 +12366,7 @@
  },
  "jac-morgan-uuq3J6RmskeFMcH_MDZk7A": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:16:00+00:00",
+  "end_estimate": "2026-12-15T19:53:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "jac-morgan-uuq3J6RmskeFMcH_MDZk7A",
   "jersey_number": 7,
@@ -12443,7 +12459,7 @@
  },
  "jack-clement-fLvNvdP9U0CpFoW7XwZ6iQ": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:16:00+00:00",
+  "end_estimate": "2026-12-15T19:53:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "jack-clement-fLvNvdP9U0CpFoW7XwZ6iQ",
   "jersey_number": 8,
@@ -14869,7 +14885,7 @@
  },
  "justin-bouraux-kWKER02HxEWyy0ovW1SZqg": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:16:00+00:00",
+  "end_estimate": "2026-12-09T17:52:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "justin-bouraux-kWKER02HxEWyy0ovW1SZqg",
   "jersey_number": 21,
@@ -15901,7 +15917,7 @@
  },
  "killian-tixeront-lgItiCUHqUiLwbS4DlEfMw": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:16:00+00:00",
+  "end_estimate": "2026-12-09T17:52:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "killian-tixeront-lgItiCUHqUiLwbS4DlEfMw",
   "match": {
@@ -16372,7 +16388,7 @@
  },
  "kylan-hamdaoui-XbsMiPRPRkSwDe5SuwHnTQ": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:16:00+00:00",
+  "end_estimate": "2026-12-09T17:52:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "kylan-hamdaoui-XbsMiPRPRkSwDe5SuwHnTQ",
   "jersey_number": 15,
@@ -16896,7 +16912,7 @@
  },
  "leo-michaux-GMPgR-bRU0iOGhasIxX3jg": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:16:00+00:00",
+  "end_estimate": "2026-12-09T17:52:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "leo-michaux-GMPgR-bRU0iOGhasIxX3jg",
   "jersey_number": 18,
@@ -16914,7 +16930,7 @@
   "player": "Léo Michaux",
   "player_id": "leo-michaux",
   "prepared": false,
-  "price": 56.0,
+  "price": 61.0,
   "snapshots": [
    [
     "2026-12-05T11:18:27+00:00",
@@ -16931,6 +16947,10 @@
    [
     "2026-12-07T01:16:09+00:00",
     56.0
+   ],
+   [
+    "2026-12-07T09:52:52+00:00",
+    61.0
    ]
   ],
   "status": "live",
@@ -17243,7 +17263,7 @@
  },
  "leon-darricarrere-iZZfI4oiTkWnNKSlUGnDOw": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:16:00+00:00",
+  "end_estimate": "2026-12-09T17:52:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "leon-darricarrere-iZZfI4oiTkWnNKSlUGnDOw",
   "jersey_number": 22,
@@ -19895,7 +19915,7 @@
  },
  "matheo-frisach-n8frKKl2Z0KIjB5Eh2pzow": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:16:00+00:00",
+  "end_estimate": "2026-12-09T17:52:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "matheo-frisach-n8frKKl2Z0KIjB5Eh2pzow",
   "jersey_number": 17,
@@ -19913,7 +19933,7 @@
   "player": "Mathéo Frisach",
   "player_id": "matheo-frisach",
   "prepared": false,
-  "price": 52.0,
+  "price": 72.0,
   "snapshots": [
    [
     "2026-12-05T13:05:44+00:00",
@@ -19922,6 +19942,10 @@
    [
     "2026-12-06T19:17:14+00:00",
     52.0
+   ],
+   [
+    "2026-12-07T09:52:52+00:00",
+    72.0
    ]
   ],
   "status": "live",
@@ -20092,7 +20116,7 @@
  },
  "mathys-belaubre-cG9VLQiZYUecaq5qhGttQg": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:16:00+00:00",
+  "end_estimate": "2026-12-09T17:52:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "mathys-belaubre-cG9VLQiZYUecaq5qhGttQg",
   "jersey_number": 12,
@@ -21893,7 +21917,7 @@
  },
  "ofa-tuungafasi-8TT9w61S_EWOjZFJb4XYwA": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:16:00+00:00",
+  "end_estimate": "2026-12-09T17:52:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "ofa-tuungafasi-8TT9w61S_EWOjZFJb4XYwA",
   "jersey_number": 23,
@@ -21911,11 +21935,15 @@
   "player": "Ofa Tu'ungafasi",
   "player_id": "ofa-tuungafasi",
   "prepared": false,
-  "price": 62.0,
+  "price": 78.0,
   "snapshots": [
    [
     "2026-12-05T11:18:27+00:00",
     62.0
+   ],
+   [
+    "2026-12-07T09:52:52+00:00",
+    78.0
    ]
   ],
   "status": "live",
@@ -21983,7 +22011,7 @@
  },
  "ollie-thorley-29VBXTzNtUyn-p3I3OKPww": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:16:00+00:00",
+  "end_estimate": "2026-12-15T19:53:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "ollie-thorley-29VBXTzNtUyn-p3I3OKPww",
   "jersey_number": 14,
@@ -23184,7 +23212,7 @@
  },
  "pio-muarua-QBqfN9xAh0C9YIbWhujMlA": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:16:00+00:00",
+  "end_estimate": "2026-12-09T17:52:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "pio-muarua-QBqfN9xAh0C9YIbWhujMlA",
   "jersey_number": 19,
@@ -23325,7 +23353,7 @@
  },
  "pita-gus-sowakula-r7rBjbW1iUivWSGQumR8Cw": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:16:00+00:00",
+  "end_estimate": "2026-12-09T17:52:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "pita-gus-sowakula-r7rBjbW1iUivWSGQumR8Cw",
   "jersey_number": 8,
@@ -24841,7 +24869,7 @@
  },
  "ruskin-Sb7bpephGke0e2cDPDr25w": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:16:00+00:00",
+  "end_estimate": "2026-12-15T19:53:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "ruskin-Sb7bpephGke0e2cDPDr25w",
   "jersey_number": 1,
@@ -25726,7 +25754,7 @@
  },
  "seb-atkinson-TGYIpaKdYESZUwxrShkTZg": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:16:00+00:00",
+  "end_estimate": "2026-12-15T19:53:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "seb-atkinson-TGYIpaKdYESZUwxrShkTZg",
   "jersey_number": 12,
@@ -27553,7 +27581,7 @@
  },
  "thibaud-lanen-9l92fIe0rEm13rRAz1_9mg": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:16:00+00:00",
+  "end_estimate": "2026-12-09T17:52:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "thibaud-lanen-9l92fIe0rEm13rRAz1_9mg",
   "jersey_number": 4,
@@ -27861,7 +27889,7 @@
  },
  "thomas-ceyte-5S2YQCc28Ui3CEbTMx_hyw": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:16:00+00:00",
+  "end_estimate": "2026-12-09T17:52:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "thomas-ceyte-5S2YQCc28Ui3CEbTMx_hyw",
   "jersey_number": 5,
@@ -28372,7 +28400,7 @@
  },
  "timeo-frier-s3Tg7qcWVEGMrG_M3gTh1g": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:16:00+00:00",
+  "end_estimate": "2026-12-09T17:52:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "timeo-frier-s3Tg7qcWVEGMrG_M3gTh1g",
   "jersey_number": 11,
@@ -28390,7 +28418,7 @@
   "player": "Timéo Frier",
   "player_id": "timeo-frier",
   "prepared": false,
-  "price": 71.0,
+  "price": 76.0,
   "snapshots": [
    [
     "2026-12-05T11:18:27+00:00",
@@ -28403,6 +28431,10 @@
    [
     "2026-12-06T19:17:14+00:00",
     71.0
+   ],
+   [
+    "2026-12-07T09:52:52+00:00",
+    76.0
    ]
   ],
   "status": "live",
@@ -29863,7 +29895,7 @@
  },
  "will-joseph-ZRYmWQQC1UKu2HiiXlQ9_A": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:16:00+00:00",
+  "end_estimate": "2026-12-15T19:53:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "will-joseph-ZRYmWQQC1UKu2HiiXlQ9_A",
   "jersey_number": 13,
@@ -30439,7 +30471,7 @@
  },
  "yerim-fall-SYRB5CIzVUC_zpp3QKJpkA": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:16:00+00:00",
+  "end_estimate": "2026-12-09T17:52:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "yerim-fall-SYRB5CIzVUC_zpp3QKJpkA",
   "jersey_number": 14,
