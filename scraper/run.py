@@ -22,6 +22,7 @@ from .common import load, now_iso, save
 MAX_NEW_EVENTS = int(os.environ.get("MAX_NEW_EVENTS", 80))
 MAX_PRODUCTS = int(os.environ.get("MAX_PRODUCTS", 150))
 MAX_PLAYERS = int(os.environ.get("MAX_PLAYERS", 60))
+MAX_IMAGE_EVENTS = int(os.environ.get("MAX_IMAGE_EVENTS", 40))
 PLAYER_REFRESH_DAYS = int(os.environ.get("PLAYER_REFRESH_DAYS", 30))
 
 
@@ -52,6 +53,9 @@ def main() -> int:
         todo = list(live)
         todo += [s for s in past if s not in events or events[s].get("status") != "ended"][:MAX_NEW_EVENTS]
         todo += [s for s, e in events.items() if e.get("status") == "live" and s not in todo]
+        # rattrapage des photos de maillots pour les ventes enregistrées avant leur ajout
+        no_img = {s["event"] for s in sales.values() if "image" not in s}
+        todo += [s for s in events if s in no_img and s not in todo][:MAX_IMAGE_EVENTS]
         for slug in todo:
             try:
                 ev = mws.scrape_event(page, slug)
