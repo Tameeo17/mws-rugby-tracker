@@ -107,6 +107,12 @@ h2{font-size:17px;margin:0 0 12px;letter-spacing:-.01em}
 .lot .lbl{font-size:11.5px;color:var(--text3);text-transform:uppercase;letter-spacing:.04em}
 .lot .right{margin-left:auto;text-align:right;font-size:13px}
 
+.budget{display:grid;grid-template-columns:auto 1fr 96px;gap:14px;align-items:center;padding:12px 16px;margin:0 0 16px;font-size:14px}
+.budget label{font-weight:650}
+.budget input{accent-color:var(--accent);width:100%}
+.budget b{text-align:right}
+@media(max-width:560px){ .budget{grid-template-columns:1fr auto} .budget input{grid-column:1/-1;grid-row:2} }
+
 /* ---------- tableau joueurs ---------- */
 .tbl{width:100%;border-collapse:collapse}
 .tbl th{font-size:12px;color:var(--text3);font-weight:600;text-align:left;padding:12px 12px;border-bottom:1px solid var(--line);cursor:pointer;user-select:none;white-space:nowrap}
@@ -331,6 +337,10 @@ const teamOptions = teams => `<option value="">Toutes les équipes</option>` + t
 function viewLive() {
   const live = D.sales.filter(s => s.status === "live");
   const teams = [...new Set(live.map(s => s.team))].filter(Boolean).sort();
+  const maxPrice = Math.max(0, ...live.map(s => s.price || 0));
+  const step = maxPrice > 2000 ? 50 : 10, top = Math.max(step, Math.ceil(maxPrice / step) * step);
+  let budget = top;
+  try { const b = +localStorage.getItem("mws-budget"); if (b > 0 && b < top) budget = b; } catch (e) {}
   $("#app").innerHTML = `
     <h1>Enchères en cours</h1>
     <p class="sub">${plural(live.length, "maillot")} porté${live.length > 1 ? "s" : ""} et signé${live.length > 1 ? "s" : ""} en vente, classés par score.</p>
@@ -339,6 +349,12 @@ function viewLive() {
       <select id="team">${teamOptions(teams)}</select>
       <select id="sort"><option value="score">Meilleur score</option><option value="end">Fin la plus proche</option><option value="price">Prix le plus bas</option><option value="gap">Sous sa médiane</option></select>
     </div>
+    <div class="card budget">
+      <label for="budget">Mon budget max</label>
+      <input type="range" id="budget" min="${step}" max="${top}" step="${step}" value="${budget}">
+      <b class="num" id="budget-v"></b>
+    </div>
+    <p class="faint" id="count" style="margin:-6px 0 12px;font-size:13px"></p>
     <div class="grid-cards" id="list"></div>`;
   const all = live.map(s => ({s, sc: score(s.player_id, s), sum: playerSummary(s.player_id)}));
   const sorts = {
@@ -348,8 +364,11 @@ function viewLive() {
     gap: (a, b) => ((a.sum.med ? a.s.price / a.sum.med : 9) - (b.sum.med ? b.s.price / b.sum.med : 9)),
   };
   const draw = () => {
-    const q = norm($("#q").value), t = $("#team").value;
-    const rows = all.filter(r => (!q || norm(r.s.player).includes(q)) && (!t || r.s.team === t)).sort(sorts[$("#sort").value]);
+    const q = norm($("#q").value), t = $("#team").value, b = +$("#budget").value, noLimit = b >= top;
+    $("#budget-v").textContent = noLimit ? "Sans limite" : eur(b);
+    try { localStorage.setItem("mws-budget", noLimit ? "" : String(b)); } catch (e) {}
+    const rows = all.filter(r => (!q || norm(r.s.player).includes(q)) && (!t || r.s.team === t) && (noLimit || (r.s.price ?? 0) <= b)).sort(sorts[$("#sort").value]);
+    $("#count").textContent = rows.length === all.length ? "" : `${rows.length} sur ${all.length} affichées`;
     $("#list").innerHTML = rows.map(({s, sc, sum}) => {
       const ev = D.events[s.event] || {};
       return `<article class="card lot">
@@ -373,7 +392,7 @@ function viewLive() {
       </article>`;
     }).join("") || `<div class="card empty" style="grid-column:1/-1">Aucune enchère ne correspond.</div>`;
   };
-  ["q", "team", "sort"].forEach(id => $("#" + id).addEventListener("input", draw));
+  ["q", "team", "sort", "budget"].forEach(id => $("#" + id).addEventListener("input", draw));
   draw();
 }
 
