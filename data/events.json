@@ -1,9 +1,9 @@
 {
  "01-12-2026-asm-clermont-auvergne-gifting-season": {
-  "end_estimate": "2026-12-08T17:12:00+00:00",
+  "end_estimate": "2026-12-08T17:16:00+00:00",
   "match_date": "2026-12-01",
   "owner_team": "ASM Clermont Auvergne",
-  "scraped_at": "2026-12-07T21:12:45+00:00",
+  "scraped_at": "2026-12-07T21:16:51+00:00",
   "slug": "01-12-2026-asm-clermont-auvergne-gifting-season",
   "status": "live",
   "teams": [
@@ -434,11 +434,11 @@
   "url": "https://mws.com/fr/event/03-10-2026-harlequins-gloucester"
  },
  "03-12-2026-france-rugby-twickenham-final-winners-2026": {
-  "end_estimate": "2026-12-10T18:12:00+00:00",
-  "game_tries": 12,
+  "end_estimate": "2026-12-10T18:16:00+00:00",
+  "game_tries": 13,
   "match_date": "2026-12-03",
   "owner_team": "France Rugby",
-  "scraped_at": "2026-12-07T21:12:52+00:00",
+  "scraped_at": "2026-12-07T21:16:59+00:00",
   "slug": "03-12-2026-france-rugby-twickenham-final-winners-2026",
   "status": "live",
   "teams": [
@@ -1697,7 +1697,7 @@
   "url": "https://mws.com/fr/event/05-09-2026-aviron-bayonnais-rc-toulonnais"
  },
  "05-12-2026-gloucester-rugby-newcastle-red-bulls": {
-  "end_estimate": "2026-12-15T19:12:00+00:00",
+  "end_estimate": "2026-12-15T19:17:00+00:00",
   "game": {
    "competitors": [
     {
@@ -2092,7 +2092,7 @@
   "game_tries": 2,
   "match_date": "2026-12-05",
   "owner_team": "Gloucester Rugby",
-  "scraped_at": "2026-12-07T21:12:56+00:00",
+  "scraped_at": "2026-12-07T21:17:03+00:00",
   "slug": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "status": "live",
   "teams": [
@@ -15345,7 +15345,7 @@
   "game_tries": 4,
   "match_date": "2026-06-27",
   "owner_team": "Western Force Women",
-  "scraped_at": "2026-12-05T11:19:33+00:00",
+  "scraped_at": "2026-12-07T21:17:07+00:00",
   "slug": "27-06-2026-western-force-women-nsw-waratahs-women",
   "status": "ended",
   "teams": [
@@ -15751,7 +15751,7 @@
   "game_tries": 1,
   "match_date": "2025-12-27",
   "owner_team": "ASM Clermont Auvergne",
-  "scraped_at": "2026-12-05T11:22:35+00:00",
+  "scraped_at": "2026-12-07T21:17:11+00:00",
   "slug": "27-12-2025-asm-clermont-auvergne-union-bordeaux-begles",
   "status": "ended",
   "teams": [
@@ -16157,7 +16157,7 @@
   "game_tries": 1,
   "match_date": "2025-12-27",
   "owner_team": "Union Bordeaux Bègles",
-  "scraped_at": "2026-12-05T11:22:11+00:00",
+  "scraped_at": "2026-12-07T21:17:15+00:00",
   "slug": "27-12-2025-asm-clermont-auvergne-union-bordeaux-begles-33",
   "status": "ended",
   "teams": [
@@ -16563,7 +16563,7 @@
   "game_tries": 1,
   "match_date": "2025-12-27",
   "owner_team": "Aviron Bayonnais",
-  "scraped_at": "2026-12-05T11:22:32+00:00",
+  "scraped_at": "2026-12-07T21:17:20+00:00",
   "slug": "27-12-2025-aviron-bayonnais-stade-francais",
   "status": "ended",
   "teams": [
@@ -16969,7 +16969,7 @@
   "game_tries": 1,
   "match_date": "2025-12-27",
   "owner_team": "Stade Français",
-  "scraped_at": "2026-12-05T11:22:04+00:00",
+  "scraped_at": "2026-12-07T21:17:24+00:00",
   "slug": "27-12-2025-aviron-bayonnais-stade-francais-68",
   "status": "ended",
   "teams": [
@@ -17375,7 +17375,7 @@
   "game_tries": 1,
   "match_date": "2025-12-27",
   "owner_team": "Castres Olympique",
-  "scraped_at": "2026-12-05T11:22:01+00:00",
+  "scraped_at": "2026-12-07T21:17:28+00:00",
   "slug": "27-12-2025-castres-olympique-lyon-olympique-universitaire",
   "status": "ended",
   "teams": [
@@ -17781,7 +17781,7 @@
   "game_tries": 1,
   "match_date": "2025-12-27",
   "owner_team": "Lyon Olympique Universitaire",
-  "scraped_at": "2026-12-05T11:22:38+00:00",
+  "scraped_at": "2026-12-07T21:17:32+00:00",
   "slug": "27-12-2025-castres-olympique-lyon-olympique-universitaire-53",
   "status": "ended",
   "teams": [
@@ -18593,7 +18593,7 @@
   "game_tries": 1,
   "match_date": "2025-12-27",
   "owner_team": "Racing 92",
-  "scraped_at": "2026-12-05T11:22:07+00:00",
+  "scraped_at": "2026-12-07T21:17:37+00:00",
   "slug": "27-12-2025-racing-92-us-montauban-94",
   "status": "ended",
   "teams": [
@@ -18999,7 +18999,7 @@
   "game_tries": 1,
   "match_date": "2026-03-28",
   "owner_team": "Gloucester Rugby",
-  "scraped_at": "2026-12-05T11:20:47+00:00",
+  "scraped_at": "2026-12-07T21:17:41+00:00",
   "slug": "28-03-2026-gloucester-rugby-leicester-tigers",
   "status": "ended",
   "teams": [
@@ -19405,7 +19405,7 @@
   "game_tries": 1,
   "match_date": "2026-03-28",
   "owner_team": "Leicester Tigers",
-  "scraped_at": "2026-12-05T11:20:51+00:00",
+  "scraped_at": "2026-12-07T21:17:45+00:00",
   "slug": "28-03-2026-gloucester-rugby-leicester-tigers-87",
   "status": "ended",
   "teams": [
@@ -19420,7 +19420,7 @@
   "game_tries": 4,
   "match_date": "2026-03-28",
   "owner_team": "Ospreys",
-  "scraped_at": "2026-12-05T11:20:43+00:00",
+  "scraped_at": "2026-12-07T21:17:50+00:00",
   "slug": "28-03-2026-ospreys-vs-connacht-rugby",
   "status": "ended",
   "teams": [
@@ -19826,7 +19826,7 @@
   "game_tries": 1,
   "match_date": "2025-11-28",
   "owner_team": "ASM Clermont Auvergne",
-  "scraped_at": "2026-12-05T11:23:17+00:00",
+  "scraped_at": "2026-12-07T21:17:54+00:00",
   "slug": "28-11-2025-asm-clermont-auvergne-stade-francais",
   "status": "ended",
   "teams": [
@@ -19837,7 +19837,7 @@
   "url": "https://mws.com/fr/event/28-11-2025-asm-clermont-auvergne-stade-francais"
  },
  "28-11-2026-asm-clermont-auvergne-rc-toulonnais": {
-  "end_estimate": "2026-12-09T17:12:00+00:00",
+  "end_estimate": "2026-12-09T17:16:00+00:00",
   "game": {
    "competitors": [
     {
@@ -20232,7 +20232,7 @@
   "game_tries": 1,
   "match_date": "2026-11-28",
   "owner_team": "ASM Clermont Auvergne",
-  "scraped_at": "2026-12-07T21:12:48+00:00",
+  "scraped_at": "2026-12-07T21:16:55+00:00",
   "slug": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "status": "live",
   "teams": [
@@ -20638,7 +20638,7 @@
   "game_tries": 1,
   "match_date": "2025-12-28",
   "owner_team": "RC Toulonnais",
-  "scraped_at": "2026-12-05T11:22:28+00:00",
+  "scraped_at": "2026-12-07T21:17:58+00:00",
   "slug": "28-12-2025-rc-toulonnais-usa-perpignan",
   "status": "ended",
   "teams": [
@@ -21044,7 +21044,7 @@
   "game_tries": 1,
   "match_date": "2025-12-28",
   "owner_team": "USA Perpignan",
-  "scraped_at": "2026-12-05T11:21:57+00:00",
+  "scraped_at": "2026-12-07T21:18:03+00:00",
   "slug": "28-12-2025-rc-toulonnais-usa-perpignan-31",
   "status": "ended",
   "teams": [
@@ -21450,7 +21450,7 @@
   "game_tries": 1,
   "match_date": "2025-12-28",
   "owner_team": "Section Paloise",
-  "scraped_at": "2026-12-05T11:22:22+00:00",
+  "scraped_at": "2026-12-07T21:18:07+00:00",
   "slug": "28-12-2025-section-paloise-montpellier-herault-rugby",
   "status": "ended",
   "teams": [
@@ -21856,7 +21856,7 @@
   "game_tries": 1,
   "match_date": "2025-12-28",
   "owner_team": "Montpellier Hérault Rugby",
-  "scraped_at": "2026-12-05T11:22:45+00:00",
+  "scraped_at": "2026-12-07T21:18:11+00:00",
   "slug": "28-12-2025-section-paloise-montpellier-herault-rugby-16",
   "status": "ended",
   "teams": [
@@ -22262,7 +22262,7 @@
   "game_tries": 1,
   "match_date": "2025-12-28",
   "owner_team": "Stade Toulousain",
-  "scraped_at": "2026-12-05T11:22:19+00:00",
+  "scraped_at": "2026-12-07T21:18:15+00:00",
   "slug": "28-12-2025-stade-toulousain-stade-rochelais",
   "status": "ended",
   "teams": [
@@ -22668,7 +22668,7 @@
   "game_tries": 1,
   "match_date": "2025-12-28",
   "owner_team": "Stade Rochelais",
-  "scraped_at": "2026-12-05T11:22:25+00:00",
+  "scraped_at": "2026-12-07T21:18:19+00:00",
   "slug": "28-12-2025-stade-toulousain-stade-rochelais-31",
   "status": "ended",
   "teams": [
@@ -23074,7 +23074,7 @@
   "game_tries": 1,
   "match_date": "2026-05-29",
   "owner_team": "Queensland Reds",
-  "scraped_at": "2026-12-05T11:19:48+00:00",
+  "scraped_at": "2026-12-07T21:18:23+00:00",
   "slug": "29-05-2026-queensland-reds-fijian-drua",
   "status": "ended",
   "teams": [
@@ -23886,7 +23886,7 @@
   },
   "game_tries": 1,
   "match_date": "2025-12-29",
-  "scraped_at": "2026-12-05T11:22:41+00:00",
+  "scraped_at": "2026-12-07T21:18:28+00:00",
   "slug": "29-12-2025-boxing-day-top-14",
   "status": "ended",
   "teams": [
@@ -24292,7 +24292,7 @@
   "game_tries": 1,
   "match_date": "2026-05-30",
   "owner_team": "Gloucester Rugby",
-  "scraped_at": "2026-12-05T11:19:53+00:00",
+  "scraped_at": "2026-12-07T21:18:32+00:00",
   "slug": "30-05-2026-northampton-saints-gloucester-rugby",
   "status": "ended",
   "teams": [
@@ -24698,7 +24698,7 @@
   "game_tries": 1,
   "match_date": "2026-05-30",
   "owner_team": "Western Force",
-  "scraped_at": "2026-12-05T11:19:44+00:00",
+  "scraped_at": "2026-12-07T21:18:36+00:00",
   "slug": "30-05-2026-western-force-new-south-wales-waratahs",
   "status": "ended",
   "teams": [
@@ -25104,7 +25104,7 @@
   "game_tries": 1,
   "match_date": "2026-10-31",
   "owner_team": "Gloucester Rugby",
-  "scraped_at": "2026-12-05T11:19:01+00:00",
+  "scraped_at": "2026-12-07T21:18:40+00:00",
   "slug": "31-10-2026-northampton-saints-gloucester-rugby",
   "status": "ended",
   "teams": [
