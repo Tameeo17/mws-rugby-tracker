@@ -45,8 +45,9 @@ def main() -> int:
         page = ctx.new_page()
 
         # 1. découverte des événements
-        backfill = len(events) < 50
-        live, past = mws.discover(page, set(events), max_clicks=60 if backfill else 6)
+        # tant que tout l'historique n'est pas récupéré, on déroule la liste complète des ventes passées
+        backfill = not meta.get("backfill_done")
+        live, past = mws.discover(page, set() if backfill else set(events), max_clicks=60 if backfill else 6)
         log(f"découverte : {len(live)} en cours, {len(past)} passés visibles")
 
         # 2. pages d'événement : en cours + passés inconnus ou pas encore clôturés
@@ -64,6 +65,10 @@ def main() -> int:
             except Exception as e:
                 errors.append(f"event {slug}: {e}")
                 log("ERREUR", slug, e)
+
+        if backfill and len(past) > 100 and all(events.get(x, {}).get("status") == "ended" for x in past):
+            meta["backfill_done"] = True
+            log("historique complet récupéré")
 
         # 3. numéro et taille des maillots
         missing = [s for s in sales.values() if not s.get("details_checked")][:MAX_PRODUCTS]
