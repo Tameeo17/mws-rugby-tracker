@@ -180,7 +180,11 @@ def scrape_event(page, slug: str) -> dict:
 
     cards = page.eval_on_selector_all(
         'main a[href*="/product/"]',
-        "els => els.map(a => ({href: a.getAttribute('href'), text: a.innerText}))",
+        """els => els.map(a => {
+            const imgs = [...a.querySelectorAll('img')].map(i => i.currentSrc || i.src || i.getAttribute('data-src') || '');
+            const img = imgs.find(u => /shirt_back/.test(u)) || imgs.find(u => /imgix|products/.test(u)) || '';
+            return {href: a.getAttribute('href'), text: a.innerText, img};
+        })""",
     )
     products, seen = [], set()
     for c in cards:
@@ -190,6 +194,8 @@ def scrape_event(page, slug: str) -> dict:
         seen.add(pid)
         card = parse_card(c["text"] or "")
         card["id"] = pid
+        if c.get("img"):
+            card["image"] = c["img"].split("?")[0]  # photo du maillot (sans les paramètres de taille)
         products.append(card)
     end_estimate = None
     if remaining is not None:
@@ -251,6 +257,9 @@ def merge_event(ev: dict, events: dict, sales: dict) -> int:
                 "snapshots": [],
             }
         s["prepared"] = p["prepared"]
+        if p.get("image"):
+            s["image"] = p["image"]
+        s.setdefault("image", None)  # None = cherchée mais absente (évite de relire l'événement à chaque passage)
         s["price"] = p["price"]
         ended = p["ended"] or ev["status"] == "ended"
         s["status"] = "ended" if ended else "live"
