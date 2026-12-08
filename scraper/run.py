@@ -3,7 +3,7 @@
 Variables d'environnement (facultatives) :
   MAX_NEW_EVENTS   événements passés à rattraper par exécution (80)
   MAX_PRODUCTS     pages produit à lire par exécution (150)
-  MAX_PLAYERS      fiches joueurs à (re)construire par exécution (60)
+  MAX_PLAYERS      fiches joueurs à (re)construire par exécution (150)
   PLAYER_REFRESH_DAYS  âge maximum d'une fiche joueur (30)
 """
 from __future__ import annotations
@@ -21,7 +21,7 @@ from .common import load, now_iso, save
 
 MAX_NEW_EVENTS = int(os.environ.get("MAX_NEW_EVENTS", 80))
 MAX_PRODUCTS = int(os.environ.get("MAX_PRODUCTS", 150))
-MAX_PLAYERS = int(os.environ.get("MAX_PLAYERS", 60))
+MAX_PLAYERS = int(os.environ.get("MAX_PLAYERS", 150))
 MAX_IMAGE_EVENTS = int(os.environ.get("MAX_IMAGE_EVENTS", 40))
 PLAYER_REFRESH_DAYS = int(os.environ.get("PLAYER_REFRESH_DAYS", 30))
 
@@ -126,6 +126,7 @@ def main() -> int:
         cutoff = datetime.now(timezone.utc) - timedelta(days=PLAYER_REFRESH_DAYS)
         stale = [pid for pid, s in latest.items()
                  if pid not in people or people[pid].get("team") != s.get("team")
+                 or people[pid].get("schema") != players.SCHEMA
                  or datetime.fromisoformat(people[pid]["updated_at"]) < cutoff]
         # priorité : joueurs avec une enchère en cours, puis les plus vendus
         live_ids = {s["player_id"] for s in sales.values() if s.get("status") == "live"}
