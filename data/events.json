@@ -407,7 +407,7 @@
  },
  "01-10-2023-harlequins-saracens": {
   "ended_at": "2023-10-08T15:25:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-10-01",
   "owner_team": "Harlequins",
   "scraped_at": "2026-12-07T23:55:59+00:00",
@@ -422,7 +422,7 @@
  },
  "01-10-2023-rugby-world-cup-special-event": {
   "ended_at": "2023-10-07T12:48:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-10-01",
   "scraped_at": "2026-12-07T23:56:21+00:00",
   "slug": "01-10-2023-rugby-world-cup-special-event",
@@ -436,7 +436,7 @@
  },
  "01-11-2022-dragons-ospreys": {
   "ended_at": "2022-11-17T15:14:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "match_date": "2022-11-01",
   "owner_team": "Dragons",
   "scraped_at": "2026-12-08T08:48:58+00:00",
@@ -450,10 +450,10 @@
   "url": "https://mws.com/fr/event/01-11-2022-dragons-ospreys"
  },
  "01-12-2026-asm-clermont-auvergne-gifting-season": {
-  "end_estimate": "2026-12-08T17:47:00+00:00",
+  "end_estimate": "2026-12-08T17:03:00+00:00",
   "match_date": "2026-12-01",
   "owner_team": "ASM Clermont Auvergne",
-  "scraped_at": "2026-12-08T08:47:04+00:00",
+  "scraped_at": "2026-12-08T09:03:21+00:00",
   "slug": "01-12-2026-asm-clermont-auvergne-gifting-season",
   "status": "live",
   "teams": [
@@ -2175,7 +2175,7 @@
  },
  "03-06-2024-blues-hurricanes": {
   "ended_at": "2024-06-09T09:43:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2024-06-03",
   "owner_team": "Blues",
   "scraped_at": "2026-12-07T22:08:16+00:00",
@@ -3002,7 +3002,7 @@
  },
  "03-11-2024-dragons-end-of-season-2024": {
   "ended_at": "2024-11-10T16:13:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2024-11-03",
   "owner_team": "Dragons",
   "scraped_at": "2026-12-07T22:06:57+00:00",
@@ -3422,11 +3422,11 @@
   "url": "https://mws.com/fr/event/03-12-2022-asm-clermont-auvergne-montpellier-herault-rugby"
  },
  "03-12-2026-france-rugby-twickenham-final-winners-2026": {
-  "end_estimate": "2026-12-10T18:47:00+00:00",
-  "game_tries": 17,
+  "end_estimate": "2026-12-10T18:03:00+00:00",
+  "game_tries": 18,
   "match_date": "2026-12-03",
   "owner_team": "France Rugby",
-  "scraped_at": "2026-12-08T08:47:11+00:00",
+  "scraped_at": "2026-12-08T09:03:28+00:00",
   "slug": "03-12-2026-france-rugby-twickenham-final-winners-2026",
   "status": "live",
   "teams": [
@@ -5531,7 +5531,7 @@
  },
  "05-08-2024-sale-sharks-harlequins": {
   "ended_at": "2024-09-29T15:21:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2024-08-05",
   "owner_team": "Harlequins",
   "scraped_at": "2026-12-07T22:07:43+00:00",
@@ -5952,7 +5952,7 @@
  },
  "05-10-2023-rugby-world-cup-special-event": {
   "ended_at": "2023-10-14T12:33:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-10-05",
   "scraped_at": "2026-12-07T23:55:46+00:00",
   "slug": "05-10-2023-rugby-world-cup-special-event",
@@ -5965,7 +5965,7 @@
   "url": "https://mws.com/fr/event/05-10-2023-rugby-world-cup-special-event"
  },
  "05-12-2026-gloucester-rugby-newcastle-red-bulls": {
-  "end_estimate": "2026-12-15T19:47:00+00:00",
+  "end_estimate": "2026-12-15T19:03:00+00:00",
   "game": {
    "competitors": [
     {
@@ -6360,7 +6360,7 @@
   "game_tries": 2,
   "match_date": "2026-12-05",
   "owner_team": "Gloucester Rugby",
-  "scraped_at": "2026-12-08T08:47:15+00:00",
+  "scraped_at": "2026-12-08T09:03:32+00:00",
   "slug": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "status": "live",
   "teams": [
@@ -7184,7 +7184,7 @@
  },
  "06-10-2023-france-v-italy": {
   "ended_at": "2023-10-14T16:29:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-10-06",
   "scraped_at": "2026-12-07T23:55:31+00:00",
   "slug": "06-10-2023-france-v-italy",
@@ -7634,7 +7634,7 @@
  },
  "07-05-2024-leinster-ospreys": {
   "ended_at": "2024-06-01T15:13:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2024-05-07",
   "owner_team": "Ospreys",
   "scraped_at": "2026-12-07T22:08:29+00:00",
@@ -7664,7 +7664,7 @@
  },
  "07-09-2023-rugby-world-cup-2023-france-new-zealand": {
   "ended_at": "2023-09-16T12:13:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-09-07",
   "scraped_at": "2026-12-07T23:58:07+00:00",
   "slug": "07-09-2023-rugby-world-cup-2023-france-new-zealand",
@@ -8084,7 +8084,7 @@
  },
  "07-10-2023-england-v-samoa": {
   "ended_at": "2023-10-14T12:22:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-10-07",
   "scraped_at": "2026-12-07T23:55:50+00:00",
   "slug": "07-10-2023-england-v-samoa",
@@ -8098,7 +8098,7 @@
  },
  "07-10-2023-ireland-v-scotland": {
   "ended_at": "2023-10-20T16:13:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-10-07",
   "scraped_at": "2026-12-07T23:55:28+00:00",
   "slug": "07-10-2023-ireland-v-scotland",
@@ -8112,7 +8112,7 @@
  },
  "07-10-2023-wales-v-georgia": {
   "ended_at": "2023-10-14T14:14:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-10-07",
   "scraped_at": "2026-12-07T23:55:40+00:00",
   "slug": "07-10-2023-wales-v-georgia",
@@ -10199,7 +10199,7 @@
  },
  "08-09-2023-rugby-world-cup-special-event": {
   "ended_at": "2023-09-16T16:09:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-09-08",
   "scraped_at": "2026-12-07T23:57:44+00:00",
   "slug": "08-09-2023-rugby-world-cup-special-event",
@@ -10228,7 +10228,7 @@
  },
  "08-10-2023-fiji-v-portugal": {
   "ended_at": "2023-10-14T12:43:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-10-08",
   "scraped_at": "2026-12-07T23:55:43+00:00",
   "slug": "08-10-2023-fiji-v-portugal",
@@ -10242,7 +10242,7 @@
  },
  "08-10-2023-japan-v-argentina": {
   "ended_at": "2023-10-14T14:32:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-10-08",
   "scraped_at": "2026-12-07T23:55:35+00:00",
   "slug": "08-10-2023-japan-v-argentina",
@@ -10256,7 +10256,7 @@
  },
  "08-10-2023-tonga-v-romania": {
   "ended_at": "2023-10-14T12:15:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-10-08",
   "scraped_at": "2026-12-07T23:55:54+00:00",
   "slug": "08-10-2023-tonga-v-romania",
@@ -10676,7 +10676,7 @@
  },
  "08-12-2024-ospreys-lions": {
   "ended_at": "2024-12-21T13:01:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2024-12-08",
   "owner_team": "Ospreys",
   "scraped_at": "2026-12-07T22:06:03+00:00",
@@ -11126,7 +11126,7 @@
  },
  "09-09-2023-rugby-world-cup-special-event": {
   "ended_at": "2023-09-16T12:20:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-09-09",
   "scraped_at": "2026-12-07T23:58:03+00:00",
   "slug": "09-09-2023-rugby-world-cup-special-event",
@@ -11140,7 +11140,7 @@
  },
  "09-11-2024-bath-rugby-bristol-bears": {
   "ended_at": "2024-11-17T15:25:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2024-11-09",
   "owner_team": "Bath Rugby",
   "scraped_at": "2026-12-07T22:06:48+00:00",
@@ -14416,7 +14416,7 @@
  },
  "10-11-2024-harlequins-rbl-special": {
   "ended_at": "2024-11-17T14:37:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2024-11-10",
   "owner_team": "Harlequins",
   "scraped_at": "2026-12-07T22:06:52+00:00",
@@ -14431,7 +14431,7 @@
  },
  "10-11-2024-newcastle-falcons-doncaster-knights": {
   "ended_at": "2024-11-24T14:23:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2024-11-10",
   "owner_team": "Newcastle Falcons",
   "scraped_at": "2026-12-07T22:06:29+00:00",
@@ -15258,7 +15258,7 @@
  },
  "11-02-2023-ospreys-special-event": {
   "ended_at": "2023-02-19T15:31:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "match_date": "2023-02-11",
   "scraped_at": "2026-12-08T08:47:20+00:00",
   "slug": "11-02-2023-ospreys-special-event",
@@ -18597,7 +18597,7 @@
  },
  "12-12-2023-asm-clermont-auvergne-montpellier-herault-rugby": {
   "ended_at": "2023-12-23T14:38:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-12-12",
   "owner_team": "ASM Clermont Auvergne",
   "scraped_at": "2026-12-07T23:53:38+00:00",
@@ -19451,7 +19451,7 @@
  },
  "13-09-2023-rugby-world-cup-special-event": {
   "ended_at": "2023-09-23T16:42:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-09-13",
   "scraped_at": "2026-12-07T23:57:10+00:00",
   "slug": "13-09-2023-rugby-world-cup-special-event",
@@ -19465,7 +19465,7 @@
  },
  "13-09-2024-bath-rugby-dragons": {
   "ended_at": "2024-09-22T16:32:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2024-09-13",
   "owner_team": "Dragons",
   "scraped_at": "2026-12-07T22:07:55+00:00",
@@ -21104,7 +21104,7 @@
  },
  "14-03-2024-leicester-tigers-gloucester": {
   "ended_at": "2024-03-30T15:47:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2024-03-14",
   "owner_team": "Leicester Tigers",
   "scraped_at": "2026-12-07T22:09:45+00:00",
@@ -21946,7 +21946,7 @@
  },
  "14-09-2023-rugby-world-cup-special-event": {
   "ended_at": "2023-09-23T12:12:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-09-14",
   "scraped_at": "2026-12-07T23:57:24+00:00",
   "slug": "14-09-2023-rugby-world-cup-special-event",
@@ -22772,7 +22772,7 @@
  },
  "14-10-2023-ireland-v-new-zealand": {
   "ended_at": "2023-10-21T13:25:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-10-14",
   "scraped_at": "2026-12-07T23:55:17+00:00",
   "slug": "14-10-2023-ireland-v-new-zealand",
@@ -22786,7 +22786,7 @@
  },
  "14-10-2023-wales-v-argentina": {
   "ended_at": "2023-10-21T16:54:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-10-14",
   "scraped_at": "2026-12-07T23:55:05+00:00",
   "slug": "14-10-2023-wales-v-argentina",
@@ -24491,7 +24491,7 @@
  },
  "15-09-2023-rugby-world-cup-special-event": {
   "ended_at": "2023-09-23T12:00:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-09-15",
   "scraped_at": "2026-12-07T23:57:28+00:00",
   "slug": "15-09-2023-rugby-world-cup-special-event",
@@ -24911,7 +24911,7 @@
  },
  "15-10-2023-england-v-fiji": {
   "ended_at": "2023-10-21T12:14:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-10-15",
   "scraped_at": "2026-12-07T23:55:21+00:00",
   "slug": "15-10-2023-england-v-fiji",
@@ -24925,7 +24925,7 @@
  },
  "15-10-2023-france-v-south-africa": {
   "ended_at": "2023-10-21T17:05:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-10-15",
   "scraped_at": "2026-12-07T23:55:01+00:00",
   "slug": "15-10-2023-france-v-south-africa",
@@ -27387,7 +27387,7 @@
  },
  "16-06-2024-leicester-tigers-end-of-season-event": {
   "ended_at": "2024-06-23T15:13:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2024-06-16",
   "owner_team": "Leicester Tigers",
   "scraped_at": "2026-12-07T22:08:13+00:00",
@@ -27402,7 +27402,7 @@
  },
  "16-09-2023-rugby-world-cup-special-event": {
   "ended_at": "2023-09-23T16:00:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-09-16",
   "scraped_at": "2026-12-07T23:57:14+00:00",
   "slug": "16-09-2023-rugby-world-cup-special-event",
@@ -27431,7 +27431,7 @@
  },
  "16-11-2024-france-new-zealand": {
   "ended_at": "2024-11-23T16:39:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2024-11-16",
   "owner_team": "France Rugby",
   "scraped_at": "2026-12-07T22:06:34+00:00",
@@ -33200,7 +33200,7 @@
  },
  "18-10-2024-leicester-tigers-coventry": {
   "ended_at": "2024-11-23T15:19:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2024-10-18",
   "owner_team": "Leicester Tigers",
   "scraped_at": "2026-12-07T22:06:42+00:00",
@@ -33621,7 +33621,7 @@
  },
  "18-10-2024-valence-romans-drome-rugby-us-montauban": {
   "ended_at": "2024-10-31T19:00:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2024-10-18",
   "owner_team": "Valence Romans Drôme Rugby",
   "scraped_at": "2026-12-07T22:07:11+00:00",
@@ -35733,7 +35733,7 @@
  },
  "19-10-2023-rc-vannes-biarritz-olympique": {
   "ended_at": "2023-10-28T18:48:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-10-19",
   "owner_team": "RC Vannes",
   "scraped_at": "2026-12-07T23:54:49+00:00",
@@ -37055,7 +37055,7 @@
  },
  "20-09-2023-rugby-world-cup-special-event": {
   "ended_at": "2023-09-30T16:29:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-09-20",
   "scraped_at": "2026-12-07T23:56:59+00:00",
   "slug": "20-09-2023-rugby-world-cup-special-event",
@@ -37475,7 +37475,7 @@
  },
  "20-10-2023-semi-final-1": {
   "ended_at": "2023-10-28T16:12:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-10-20",
   "scraped_at": "2026-12-07T23:54:56+00:00",
   "slug": "20-10-2023-semi-final-1",
@@ -38707,7 +38707,7 @@
  },
  "2022-30-09-usa-perpignan-special-event": {
   "ended_at": "2022-10-12T20:57:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "scraped_at": "2026-12-08T08:49:06+00:00",
   "slug": "2022-30-09-usa-perpignan-special-event",
   "status": "ended",
@@ -40399,7 +40399,7 @@
  },
  "21-09-2023-rugby-world-cup-special-event": {
   "ended_at": "2023-10-04T16:08:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-09-21",
   "scraped_at": "2026-12-07T23:56:42+00:00",
   "slug": "21-09-2023-rugby-world-cup-special-event",
@@ -41225,7 +41225,7 @@
  },
  "21-10-2023-second-rugby-would-cup-semi-final-2": {
   "ended_at": "2023-10-28T16:13:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-10-21",
   "scraped_at": "2026-12-07T23:54:52+00:00",
   "slug": "21-10-2023-second-rugby-would-cup-semi-final-2",
@@ -42930,7 +42930,7 @@
  },
  "22-07-2023-ospreys-special-event": {
   "ended_at": "2023-07-29T15:07:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-07-22",
   "scraped_at": "2026-12-07T23:58:12+00:00",
   "slug": "22-07-2023-ospreys-special-event",
@@ -42944,7 +42944,7 @@
  },
  "22-09-2023-rugby-world-cup-special-event": {
   "ended_at": "2023-09-30T22:00:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-09-22",
   "scraped_at": "2026-12-07T23:56:45+00:00",
   "slug": "22-09-2023-rugby-world-cup-special-event",
@@ -43376,7 +43376,7 @@
  },
  "22-11-2024-france-argentina": {
   "ended_at": "2024-11-30T15:07:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2024-11-22",
   "owner_team": "France Rugby",
   "scraped_at": "2026-12-07T22:06:24+00:00",
@@ -46291,7 +46291,7 @@
  },
  "23-09-2023-rugby-world-cup-special-event": {
   "ended_at": "2023-09-30T16:00:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-09-23",
   "scraped_at": "2026-12-07T23:57:03+00:00",
   "slug": "23-09-2023-rugby-world-cup-special-event",
@@ -49553,7 +49553,7 @@
  },
  "24": {
   "ended_at": "2023-09-16T16:11:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "scraped_at": "2026-12-07T23:57:40+00:00",
   "slug": "24",
   "status": "ended",
@@ -50012,7 +50012,7 @@
  },
  "24-09-2023-rugby-world-cup-special-event": {
   "ended_at": "2023-09-30T17:02:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-09-24",
   "scraped_at": "2026-12-07T23:56:52+00:00",
   "slug": "24-09-2023-rugby-world-cup-special-event",
@@ -52920,7 +52920,7 @@
  },
  "25-05-2024-harlequins-w-bristol-bears": {
   "ended_at": "2024-06-01T17:34:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2024-05-25",
   "owner_team": "Harlequins W",
   "scraped_at": "2026-12-07T22:08:23+00:00",
@@ -52935,7 +52935,7 @@
  },
  "25-06-2024-ospreys-dragons": {
   "ended_at": "2024-06-30T15:09:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2024-06-25",
   "owner_team": "Ospreys",
   "scraped_at": "2026-12-07T22:08:09+00:00",
@@ -54590,7 +54590,7 @@
  },
  "26-06-2024-yokohama-canon-eagles-blues": {
   "ended_at": "2024-07-06T09:25:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2024-06-26",
   "owner_team": "Blues",
   "scraped_at": "2026-12-07T22:08:04+00:00",
@@ -56289,7 +56289,7 @@
  },
  "27-05-2023-ospreys-montpellier-herault-rugby": {
   "ended_at": "2023-06-03T15:14:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-05-27",
   "owner_team": "Ospreys",
   "scraped_at": "2026-12-07T23:58:28+00:00",
@@ -56304,7 +56304,7 @@
  },
  "27-05-2023-oyonnax-rugby-fc-grenoble-rugby": {
   "ended_at": "2023-06-04T15:22:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-05-27",
   "owner_team": "Oyonnax Rugby",
   "scraped_at": "2026-12-07T23:58:23+00:00",
@@ -56349,7 +56349,7 @@
  },
  "27-09-2023-rugby-world-cup-special-event": {
   "ended_at": "2023-10-07T16:04:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-09-27",
   "scraped_at": "2026-12-07T23:56:14+00:00",
   "slug": "27-09-2023-rugby-world-cup-special-event",
@@ -56363,7 +56363,7 @@
  },
  "27-10-2023-rugby-world-cup-special-event": {
   "ended_at": "2023-11-04T16:14:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-10-27",
   "scraped_at": "2026-12-07T23:54:39+00:00",
   "slug": "27-10-2023-rugby-world-cup-special-event",
@@ -59625,7 +59625,7 @@
  },
  "28": {
   "ended_at": "2023-09-30T18:14:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "scraped_at": "2026-12-07T23:56:48+00:00",
   "slug": "28",
   "status": "ended",
@@ -60871,7 +60871,7 @@
  },
  "28-09-2023-rugby-world-cup-special-event": {
   "ended_at": "2023-10-07T12:40:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-09-28",
   "scraped_at": "2026-12-07T23:56:26+00:00",
   "slug": "28-09-2023-rugby-world-cup-special-event",
@@ -61291,7 +61291,7 @@
  },
  "28-09-2024-stade-francais-rc-toulonnais": {
   "ended_at": "2024-10-05T15:35:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2024-09-28",
   "owner_team": "Stade Français",
   "scraped_at": "2026-12-07T22:07:38+00:00",
@@ -61712,7 +61712,7 @@
  },
  "28-10-2023-rugby-world-cup-special-event": {
   "ended_at": "2023-11-05T14:43:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-10-28",
   "scraped_at": "2026-12-07T23:54:35+00:00",
   "slug": "28-10-2023-rugby-world-cup-special-event",
@@ -62131,7 +62131,7 @@
   "url": "https://mws.com/fr/event/28-11-2025-asm-clermont-auvergne-stade-francais"
  },
  "28-11-2026-asm-clermont-auvergne-rc-toulonnais": {
-  "end_estimate": "2026-12-09T17:47:00+00:00",
+  "end_estimate": "2026-12-09T17:03:00+00:00",
   "game": {
    "competitors": [
     {
@@ -62526,7 +62526,7 @@
   "game_tries": 1,
   "match_date": "2026-11-28",
   "owner_team": "ASM Clermont Auvergne",
-  "scraped_at": "2026-12-08T08:47:07+00:00",
+  "scraped_at": "2026-12-08T09:03:25+00:00",
   "slug": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "status": "live",
   "teams": [
@@ -70267,7 +70267,7 @@
  },
  "29-09-2023-rugby-world-cup-special-event": {
   "ended_at": "2023-10-07T13:47:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-09-29",
   "scraped_at": "2026-12-07T23:56:18+00:00",
   "slug": "29-09-2023-rugby-world-cup-special-event",
@@ -75965,7 +75965,7 @@
  },
  "30-09-2023-gloucester-barbarian-fc": {
   "ended_at": "2023-10-07T16:53:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-09-30",
   "owner_team": "Gloucester Rugby",
   "scraped_at": "2026-12-07T23:56:07+00:00",
@@ -75980,7 +75980,7 @@
  },
  "30-09-2023-rugby-world-cup-special-event": {
   "ended_at": "2023-10-07T11:57:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2023-09-30",
   "scraped_at": "2026-12-07T23:56:37+00:00",
   "slug": "30-09-2023-rugby-world-cup-special-event",
@@ -75994,7 +75994,7 @@
  },
  "30-11-2024-france-japan": {
   "ended_at": "2024-12-07T15:11:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2024-11-30",
   "owner_team": "France Rugby",
   "scraped_at": "2026-12-07T22:06:18+00:00",
@@ -80475,7 +80475,7 @@
  },
  "31": {
   "ended_at": "2023-10-07T16:13:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "scraped_at": "2026-12-07T23:56:11+00:00",
   "slug": "31",
   "status": "ended",
@@ -81719,7 +81719,7 @@
  },
  "35-53": {
   "ended_at": "2023-09-16T12:45:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "scraped_at": "2026-12-07T23:57:55+00:00",
   "slug": "35-53",
   "status": "ended",
@@ -81732,7 +81732,7 @@
  },
  "38": {
   "ended_at": "2023-10-07T12:19:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "scraped_at": "2026-12-07T23:56:30+00:00",
   "slug": "38",
   "status": "ended",
@@ -81745,7 +81745,7 @@
  },
  "46": {
   "ended_at": "2023-09-30T12:19:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "scraped_at": "2026-12-07T23:57:07+00:00",
   "slug": "46",
   "status": "ended",
@@ -81758,7 +81758,7 @@
  },
  "50": {
   "ended_at": "2023-09-30T16:39:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "scraped_at": "2026-12-07T23:56:55+00:00",
   "slug": "50",
   "status": "ended",
@@ -81771,7 +81771,7 @@
  },
  "52": {
   "ended_at": "2023-09-23T13:18:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "scraped_at": "2026-12-07T23:57:21+00:00",
   "slug": "52",
   "status": "ended",
@@ -81784,7 +81784,7 @@
  },
  "63": {
   "ended_at": "2023-09-16T12:27:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "scraped_at": "2026-12-07T23:57:59+00:00",
   "slug": "63",
   "status": "ended",
@@ -81797,7 +81797,7 @@
  },
  "64": {
   "ended_at": "2023-09-16T16:00:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "scraped_at": "2026-12-07T23:57:48+00:00",
   "slug": "64",
   "status": "ended",
@@ -81810,7 +81810,7 @@
  },
  "66": {
   "ended_at": "2023-09-16T16:00:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "scraped_at": "2026-12-07T23:57:51+00:00",
   "slug": "66",
   "status": "ended",
@@ -81823,7 +81823,7 @@
  },
  "68": {
   "ended_at": "2023-09-23T12:00:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "scraped_at": "2026-12-07T23:57:32+00:00",
   "slug": "68",
   "status": "ended",
@@ -81836,7 +81836,7 @@
  },
  "79": {
   "ended_at": "2023-10-07T12:12:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "scraped_at": "2026-12-07T23:56:34+00:00",
   "slug": "79",
   "status": "ended",
@@ -81849,7 +81849,7 @@
  },
  "asm-clermont-auvergne-biarritz-olympique-AuoDOprrrkWTmW1OWaJ_DQ": {
   "ended_at": "2022-06-04T16:15:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "owner_team": "ASM Clermont Auvergne",
   "scraped_at": "2026-12-08T08:49:10+00:00",
   "slug": "asm-clermont-auvergne-biarritz-olympique-AuoDOprrrkWTmW1OWaJ_DQ",
@@ -81863,7 +81863,7 @@
  },
  "asm-clermont-auvergne-biarritz-olympique-qVEDOkW6BcvALiZfT-4Ehw": {
   "ended_at": "2021-12-12T16:34:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "owner_team": "ASM Clermont Auvergne",
   "scraped_at": "2026-12-08T08:50:04+00:00",
   "slug": "asm-clermont-auvergne-biarritz-olympique-qVEDOkW6BcvALiZfT-4Ehw",
@@ -81877,7 +81877,7 @@
  },
  "asm-clermont-auvergne-usa-perpignan-qVEDOjy6AMCdjX-VEfUqeA": {
   "ended_at": "2022-03-05T16:19:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "owner_team": "ASM Clermont Auvergne",
   "scraped_at": "2026-12-08T08:49:32+00:00",
   "slug": "asm-clermont-auvergne-usa-perpignan-qVEDOjy6AMCdjX-VEfUqeA",
@@ -81891,7 +81891,7 @@
  },
  "australia-v-fiji": {
   "ended_at": "2023-09-23T12:00:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "scraped_at": "2026-12-07T23:57:36+00:00",
   "slug": "australia-v-fiji",
   "status": "ended",
@@ -81915,7 +81915,7 @@
  },
  "canada-rugby-hsbc-canada-sevens-qVEDOka67Vt6ciCR0R6kew": {
   "ended_at": "2022-04-19T06:13:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "owner_team": "Canada Rugby",
   "scraped_at": "2026-12-08T08:49:28+00:00",
   "slug": "canada-rugby-hsbc-canada-sevens-qVEDOka67Vt6ciCR0R6kew",
@@ -81929,7 +81929,7 @@
  },
  "canada-womens-rugby-womens-rugby-sevens-1HEDOjiy7R896JJkfqE5jQ": {
   "ended_at": "2022-05-07T21:22:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "owner_team": "Canada Women's Rugby",
   "scraped_at": "2026-12-08T08:49:23+00:00",
   "slug": "canada-womens-rugby-womens-rugby-sevens-1HEDOjiy7R896JJkfqE5jQ",
@@ -81943,7 +81943,7 @@
  },
  "castres-olympique-lyon-ou-qVEDOj26WOC15afYbVE_jw": {
   "ended_at": "2022-02-27T15:24:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "owner_team": "Castres Olympique",
   "scraped_at": "2026-12-08T08:49:42+00:00",
   "slug": "castres-olympique-lyon-ou-qVEDOj26WOC15afYbVE_jw",
@@ -81957,7 +81957,7 @@
  },
  "castres-olympique-lyon-ou-qVEDOkC6SCCwkQkXnBXeLA": {
   "ended_at": "2022-02-27T15:36:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "owner_team": "Lyon OU",
   "scraped_at": "2026-12-08T08:49:37+00:00",
   "slug": "castres-olympique-lyon-ou-qVEDOkC6SCCwkQkXnBXeLA",
@@ -81971,7 +81971,7 @@
  },
  "dragons-edinburgh-qVEDOj26y8d0ICF7-VQeOA": {
   "ended_at": "2021-12-11T15:36:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "owner_team": "Dragons",
   "scraped_at": "2026-12-08T08:50:09+00:00",
   "slug": "dragons-edinburgh-qVEDOj26y8d0ICF7-VQeOA",
@@ -81985,7 +81985,7 @@
  },
  "england-v-japan": {
   "ended_at": "2023-09-23T16:00:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "scraped_at": "2026-12-07T23:57:17+00:00",
   "slug": "england-v-japan",
   "status": "ended",
@@ -81998,7 +81998,7 @@
  },
  "england-womens-rugby-canada-womens-rugby-qVEDOkG69gZ96woQS4lBEw": {
   "ended_at": "2021-11-28T21:10:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "owner_team": "Canada Women's Rugby",
   "scraped_at": "2026-12-08T08:50:17+00:00",
   "slug": "england-womens-rugby-canada-womens-rugby-qVEDOkG69gZ96woQS4lBEw",
@@ -82012,7 +82012,7 @@
  },
  "fc-grenoble-rugby-rouen-normandie-rugby-qVEDOkO6hZBN83UBPCJd_Q": {
   "ended_at": "2022-02-05T17:03:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "owner_team": "FC Grenoble Rugby",
   "scraped_at": "2026-12-08T08:49:56+00:00",
   "slug": "fc-grenoble-rugby-rouen-normandie-rugby-qVEDOkO6hZBN83UBPCJd_Q",
@@ -82026,7 +82026,7 @@
  },
  "hurricanes-melbourne-rebels-bOMDOojA7sTGpOH73RQTGQ": {
   "ended_at": "2022-06-04T12:41:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "owner_team": "Hurricanes",
   "scraped_at": "2026-12-08T08:49:14+00:00",
   "slug": "hurricanes-melbourne-rebels-bOMDOojA7sTGpOH73RQTGQ",
@@ -82040,7 +82040,7 @@
  },
  "hurricanes-moana-pasifika": {
   "ended_at": "2023-06-02T10:33:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "scraped_at": "2026-12-07T23:58:32+00:00",
   "slug": "hurricanes-moana-pasifika",
   "status": "ended",
@@ -82053,7 +82053,7 @@
  },
  "irish-rugby-football-union-fundacion-union-argentina-de-rugby-qVEDOkW6tKtkjlI2YDbzcA": {
   "ended_at": "2021-12-03T15:29:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "owner_team": "FUNDACIÓN UNIÓN ARGENTINA DE RUGBY",
   "scraped_at": "2026-12-08T08:50:13+00:00",
   "slug": "irish-rugby-football-union-fundacion-union-argentina-de-rugby-qVEDOkW6tKtkjlI2YDbzcA",
@@ -82067,7 +82067,7 @@
  },
  "montpellier-herault-rugby-stade-rochelais-qVEDOkC693aRgWeOS1y-Rw": {
   "ended_at": "2021-10-09T21:30:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "owner_team": "Montpellier Hérault Rugby",
   "scraped_at": "2026-12-08T08:50:33+00:00",
   "slug": "montpellier-herault-rugby-stade-rochelais-qVEDOkC693aRgWeOS1y-Rw",
@@ -82081,7 +82081,7 @@
  },
  "queensland-reds-anzac": {
   "ended_at": "2024-05-04T12:10:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "owner_team": "Queensland Reds",
   "scraped_at": "2026-12-07T22:08:56+00:00",
   "slug": "queensland-reds-anzac",
@@ -82095,7 +82095,7 @@
  },
  "rc-toulonnais-en-soutien-aux-iles-tonga-qVEDOjy6iy-yG6U9g8QJOg": {
   "ended_at": "2022-02-12T16:13:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "owner_team": "RC Toulonnais",
   "scraped_at": "2026-12-08T08:49:50+00:00",
   "slug": "rc-toulonnais-en-soutien-aux-iles-tonga-qVEDOjy6iy-yG6U9g8QJOg",
@@ -82109,7 +82109,7 @@
  },
  "rc-vannes-su-agen-qVEDOkG6YJTKDGFEWxQzRA": {
   "ended_at": "2021-10-23T17:16:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "owner_team": "RC Vannes",
   "scraped_at": "2026-12-08T08:50:28+00:00",
   "slug": "rc-vannes-su-agen-qVEDOkG6YJTKDGFEWxQzRA",
@@ -82123,7 +82123,7 @@
  },
  "stade-montois-rugby-fc-grenoble-rugby-iocDOmgM69dWlTLH4ti-Cg": {
   "ended_at": "2022-05-14T15:17:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "owner_team": "Stade Montois Rugby",
   "scraped_at": "2026-12-08T08:49:19+00:00",
   "slug": "stade-montois-rugby-fc-grenoble-rugby-iocDOmgM69dWlTLH4ti-Cg",
@@ -82137,7 +82137,7 @@
  },
  "usa-perpignan-stade-francais-qVEDOju6ZMwE5DY4ePISFQ": {
   "ended_at": "2021-10-30T21:11:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "owner_team": "USA Perpignan",
   "scraped_at": "2026-12-08T08:50:21+00:00",
   "slug": "usa-perpignan-stade-francais-qVEDOju6ZMwE5DY4ePISFQ",
@@ -82151,7 +82151,7 @@
  },
  "usbpa-rugby-su-agen-qVEDOj26Taci8xKL02bO7g": {
   "ended_at": "2022-02-26T16:58:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "owner_team": "USBPA Rugby",
   "scraped_at": "2026-12-08T08:49:46+00:00",
   "slug": "usbpa-rugby-su-agen-qVEDOj26Taci8xKL02bO7g",
