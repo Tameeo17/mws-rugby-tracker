@@ -11,21 +11,44 @@ Champs consolidés :
 from __future__ import annotations
 
 import re
+import time
 from datetime import date
 
 import requests
 
+from . import allrugby
 from .common import norm, now_iso, same_person, same_team
 
-UA = {"User-Agent": "mws-rugby-tracker/1.0 (suivi personnel d'enchères ; contact via GitHub)"}
+# Wikimedia exige un User-Agent identifiable avec un moyen de contact
+UA = {"User-Agent": "mws-rugby-tracker/1.1 (https://github.com/Tameeo17/mws-rugby-tracker; suivi personnel) python-requests"}
 NOT_SENIOR = re.compile(r"\bu ?\d{2}\b|under|sevens|\b7s\b|\bxv\b|barbarian|emerging|\ba\b$|students|universit|schools|jeunes|espoirs|-20|moins de", re.I)
 
 
+class SourceError(Exception):
+    """La source n'a pas répondu (blocage, quota) : à distinguer de « joueur absent »."""
+
+
+def _get_json(url: str, params: dict | None = None) -> dict:
+    last = None
+    for attempt in range(4):
+        try:
+            r = requests.get(url, params=params, headers=UA, timeout=30)
+        except requests.RequestException as e:
+            last = e
+            time.sleep(2 * (attempt + 1))
+            continue
+        if r.status_code in (403, 429, 503):
+            last = f"HTTP {r.status_code}"
+            time.sleep(int(r.headers.get("Retry-After", 0) or 0) or 5 * (attempt + 1))
+            continue
+        r.raise_for_status()
+        time.sleep(0.2)
+        return r.json()
+    raise SourceError(f"{url}: {last}")
+
+
 def _api(lang: str, params: dict) -> dict:
-    params = {"format": "json", "formatversion": 2, **params}
-    r = requests.get(f"https://{lang}.wikipedia.org/w/api.php", params=params, headers=UA, timeout=30)
-    r.raise_for_status()
-    return r.json()
+    return _get_json(f"https://{lang}.wikipedia.org/w/api.php", {"format": "json", "formatversion": 2, **params})
 
 
 def clean(v: str) -> str:
@@ -123,10 +146,10 @@ def parse_en(wikitext: str) -> dict:
     for i in sorted(cls):
         s, e, _ = parse_years(yrs.get(i, ""))
         clubs.append({"club": clean(cls[i]), "start": s, "end": e, "apps": to_int(apps.get(i)), "source": "wikipedia-en"})
-    youth = [clean(v) for _, v in sorted(numbered(p, ("youthclubs", "youthclub")).items())]
+    youth = [clean(v) for _, v in sorted(numbered(p, ("youthclubs", "youthclub", "youth_clubs")).items())]
     caps = 0
     found = False
-    nt, nc = numbered(p, ("nationalteam",)), numbered(p, ("nationalcaps", "nationalapps"))
+    nt, nc = numbered(p, ("nationalteam", "rep_team")), numbered(p, ("nationalcaps", "nationalapps", "rep_caps"))
     for i, team in nt.items():
         if NOT_SENIOR.search(clean(team)):
             continue
@@ -194,21 +217,18 @@ def mentions_captain(wikitext: str, words: tuple[str, ...]) -> bool:
 
 def wiki_lookup(lang: str, name: str) -> tuple[str | None, str | None, str | None]:
     """Renvoie (titre, wikitexte, qid) de la page du joueur, ou (None, None, None)."""
-    try:
-        q = _api(lang, {"action": "query", "list": "search", "srsearch": f'"{name}" rugby', "srlimit": 5})
-    except Exception:
-        return None, None, None
+    q = _api(lang, {"action": "query", "list": "search", "srsearch": f'"{name}" rugby', "srlimit": 5})
     for hit in q.get("query", {}).get("search", []):
         title = hit["title"]
         base = re.sub(r"\s*\(.*\)$", "", title)
         if not same_person(base, name):
             continue
+        r = _api(lang, {"action": "query", "prop": "revisions|pageprops", "rvprop": "content",
+                        "rvslots": "main", "titles": title, "redirects": 1})
         try:
-            r = _api(lang, {"action": "query", "prop": "revisions|pageprops", "rvprop": "content",
-                            "rvslots": "main", "titles": title, "redirects": 1})
             page = r["query"]["pages"][0]
             text = page["revisions"][0]["slots"]["main"]["content"]
-        except Exception:
+        except (KeyError, IndexError):
             continue
         if not re.search(r"rugby", text, re.I):
             continue
@@ -219,10 +239,10 @@ def wiki_lookup(lang: str, name: str) -> tuple[str | None, str | None, str | Non
 def wikidata(qid: str) -> dict:
     """Parcours club (P54) avec dates et nombre de matchs (P1350)."""
     out = {"clubs": [], "caps": None}
+    e = _get_json(f"https://www.wikidata.org/wiki/Special:EntityData/{qid}.json")
     try:
-        e = requests.get(f"https://www.wikidata.org/wiki/Special:EntityData/{qid}.json", headers=UA, timeout=30).json()
         claims = e["entities"][qid]["claims"].get("P54", [])
-    except Exception:
+    except KeyError:
         return out
     rows, ids = [], []
     for c in claims:
@@ -249,9 +269,9 @@ def wikidata(qid: str) -> dict:
     labels = {}
     for i in range(0, len(ids), 50):
         try:
-            r = requests.get("https://www.wikidata.org/w/api.php", headers=UA, timeout=30, params={
+            r = _get_json("https://www.wikidata.org/w/api.php", {
                 "action": "wbgetentities", "ids": "|".join(ids[i:i + 50]), "props": "labels",
-                "languages": "en|fr", "format": "json"}).json()
+                "languages": "en|fr", "format": "json"})
             for k, v in r.get("entities", {}).items():
                 lab = v.get("labels", {})
                 labels[k] = (lab.get("en") or lab.get("fr") or {}).get("value", k)
@@ -318,28 +338,45 @@ def years_at(clubs: list[dict], team: str, today: date | None = None) -> tuple[f
     return float(total), min(c["start"] for c in spells)
 
 
+SCHEMA = 2  # à augmenter quand les sources changent : toutes les fiches seront refaites
+
+
 def build_player(name: str, team: str | None, page=None) -> dict:
     """Interroge toutes les sources et consolide."""
-    rec = {"name": name, "team": team, "updated_at": now_iso(), "sources": {}}
-    en_title, en_text, qid = wiki_lookup("en", name)
+    rec = {"name": name, "team": team, "updated_at": now_iso(), "sources": {}, "failed_sources": []}
+
+    def safe(label, fn, *args, default=None):
+        try:
+            return fn(*args)
+        except SourceError:
+            rec["failed_sources"].append(label)
+            return default
+
+    en_title, en_text, qid = safe("wikipedia_en", wiki_lookup, "en", name, default=(None, None, None))
     en = parse_en(en_text) if en_text else None
     if en_title:
         rec["sources"]["wikipedia_en"] = f"https://en.wikipedia.org/wiki/{en_title.replace(' ', '_')}"
-    fr_title, fr_text, qid_fr = wiki_lookup("fr", name)
+    fr_title, fr_text, qid_fr = safe("wikipedia_fr", wiki_lookup, "fr", name, default=(None, None, None))
     fr = parse_fr(fr_text) if fr_text else None
     if fr_title:
         rec["sources"]["wikipedia_fr"] = f"https://fr.wikipedia.org/wiki/{fr_title.replace(' ', '_')}"
     qid = qid or qid_fr
-    wd = wikidata(qid) if qid else None
+    wd = safe("wikidata", wikidata, qid) if qid else None
     if qid:
         rec["sources"]["wikidata"] = f"https://www.wikidata.org/wiki/{qid}"
+    ar = allrugby.lookup(name, team)
+    if ar.get("url"):
+        rec["sources"]["allrugby"] = ar["url"]
+        rec["position"] = ar.get("position")
+        rec["age"] = ar.get("age")
+        rec["nationality"] = ar.get("nationality")
     rp = rugbypass(page, name) if page is not None else {}
     if rp.get("url"):
         rec["sources"]["rugbypass"] = rp["url"]
 
     # --- sélections : la valeur la plus haute (les sources sont souvent en retard)
     caps_by = {k: v for k, v in (("wikipedia_en", en and en["caps"]), ("wikipedia_fr", fr and fr["caps"]),
-                                  ("wikidata", wd and wd["caps"])) if v is not None}
+                                  ("wikidata", wd and wd["caps"]), ("allrugby", ar.get("caps"))) if v is not None}
     rec["caps_by_source"] = caps_by
     rec["caps"] = max(caps_by.values()) if caps_by else None
     rec["national_team"] = en and en.get("national_team")
@@ -350,17 +387,17 @@ def build_player(name: str, team: str | None, page=None) -> dict:
     rec["honours"] = max(hon.values()) if hon else None
 
     # --- parcours / ancienneté au club du maillot
-    rec["clubs"] = (en and en["clubs"]) or (wd and wd["clubs"]) or (fr and fr["clubs"]) or []
+    rec["clubs"] = ar.get("clubs") or (en and en["clubs"]) or (wd and wd["clubs"]) or (fr and fr["clubs"]) or []
     if team:
         per_source = {}
-        for label, clubs in (("wikipedia_en", en and en["clubs"]), ("wikidata", wd and wd["clubs"]), ("wikipedia_fr", fr and fr["clubs"])):
+        for label, clubs in (("allrugby", ar.get("clubs")), ("wikipedia_en", en and en["clubs"]), ("wikidata", wd and wd["clubs"]), ("wikipedia_fr", fr and fr["clubs"])):
             if clubs:
                 y, since = years_at(clubs, team)
                 if y is not None:
                     per_source[label] = {"years": y, "since": since}
         rec["years_by_source"] = per_source
         if per_source:
-            best = per_source.get("wikipedia_en") or per_source.get("wikidata") or per_source.get("wikipedia_fr")
+            best = per_source.get("allrugby") or per_source.get("wikipedia_en") or per_source.get("wikidata") or per_source.get("wikipedia_fr")
             rec["years_at_club"], rec["club_since"] = best["years"], best["since"]
         else:
             rec["years_at_club"], rec["club_since"] = None, None
@@ -370,12 +407,19 @@ def build_player(name: str, team: str | None, page=None) -> dict:
 
         youth = (en and en["youth"] or []) + (fr and fr["youth"] or [])
         trained = any(same_team(y, team) for y in youth)
+        if not trained and ar.get("trained_at"):  # « formé en France à Clermont » (JIFF)
+            trained = same_team(ar["trained_at"], team)
+        if not trained and ar.get("age") and ar.get("clubs"):  # arrivé au club avant 20 ans
+            born = date.today().year - ar["age"]
+            trained = any(same_team(c["club"], team) and c["start"] - born < 20 for c in ar["clubs"])
         if not trained and fr and fr.get("trained_where"):
             trained = any(same_team(w, team) for w in fr["trained_where"])
         if not trained and en and en.get("trained_text") and rec["clubs"] and same_team(rec["clubs"][0]["club"], team):
             trained = True
-        rec["trained_at_club"] = trained if (youth or en or fr) else None
+        rec["trained_at_club"] = trained if (youth or en or fr or ar) else None
 
     rec["captain_text"] = bool((en and en["captain_text"]) or (fr and fr["captain_text"]) or rp.get("captain_text"))
-    rec["found"] = bool(en or fr or wd or rp.get("url"))
+    rec["found"] = bool(en or fr or wd or ar or rp.get("url"))
+    # une source en panne : la fiche sera refaite au prochain passage
+    rec["schema"] = SCHEMA if not rec["failed_sources"] else 0
     return rec
