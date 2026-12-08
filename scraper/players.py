@@ -338,7 +338,7 @@ def years_at(clubs: list[dict], team: str, today: date | None = None) -> tuple[f
     return float(total), min(c["start"] for c in spells)
 
 
-SCHEMA = 2  # à augmenter quand les sources changent : toutes les fiches seront refaites
+SCHEMA = 3  # à augmenter quand les sources changent : toutes les fiches seront refaites
 
 
 def build_player(name: str, team: str | None, page=None) -> dict:
@@ -377,6 +377,10 @@ def build_player(name: str, team: str | None, page=None) -> dict:
     # --- sélections : la valeur la plus haute (les sources sont souvent en retard)
     caps_by = {k: v for k, v in (("wikipedia_en", en and en["caps"]), ("wikipedia_fr", fr and fr["caps"]),
                                   ("wikidata", wd and wd["caps"]), ("allrugby", ar.get("caps"))) if v is not None}
+    # garde-fou : allrugby très au-dessus de Wikipedia = tableau mal lu, on l'écarte
+    wiki_caps = [v for k, v in caps_by.items() if k != "allrugby"]
+    if "allrugby" in caps_by and (caps_by["allrugby"] > 200 or (wiki_caps and caps_by["allrugby"] > 1.3 * max(wiki_caps) + 10)):
+        rec["caps_allrugby_rejected"] = caps_by.pop("allrugby")
     rec["caps_by_source"] = caps_by
     rec["caps"] = max(caps_by.values()) if caps_by else None
     rec["national_team"] = en and en.get("national_team")
