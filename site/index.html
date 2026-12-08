@@ -113,6 +113,25 @@ h2{font-size:17px;margin:0 0 12px;letter-spacing:-.01em}
 .budget b{text-align:right}
 @media(max-width:560px){ .budget{grid-template-columns:1fr auto} .budget input{grid-column:1/-1;grid-row:2} }
 
+/* favoris */
+.fav{background:none;border:0;padding:4px;margin:-4px;cursor:pointer;color:var(--text3);line-height:0;border-radius:8px;flex:none}
+.fav:hover{color:var(--warn)}
+.fav svg{width:20px;height:20px}
+.fav[aria-pressed="true"]{color:#e3a008}
+.fav[aria-pressed="true"] svg{fill:currentColor}
+.navcount{display:inline-grid;place-items:center;min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--accent-soft);color:var(--accent);font-size:11px;font-weight:700}
+nav.tabs a.on .navcount{background:rgba(255,255,255,.22);color:#fff}
+.fcard{padding:16px;display:flex;flex-direction:column;gap:12px}
+.fcard .top2{display:flex;gap:12px;align-items:center}
+.fcard .top2 .who{flex:1;min-width:0}
+.fcard .nm{font-weight:700;font-size:16px;color:var(--text);display:block}
+.fnums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;font-size:12px;color:var(--text3)}
+.fnums b{display:block;font-size:16px;color:var(--text)}
+.flive{display:flex;gap:10px;align-items:center;padding:10px;border-radius:10px;background:var(--accent-soft)}
+.flive .p{font-weight:800;font-size:17px}
+.fnone{font-size:13px;color:var(--text2);padding:10px;border-radius:10px;background:var(--surface2)}
+@media(max-width:760px){ nav.tabs a .navcount{position:absolute;margin:-26px 0 0 22px;min-width:16px;height:16px;font-size:10px} nav.tabs a{position:relative} }
+
 /* ---------- tableau joueurs ---------- */
 .tbl{width:100%;border-collapse:collapse}
 .tbl th{font-size:12px;color:var(--text3);font-weight:600;text-align:left;padding:12px 12px;border-bottom:1px solid var(--line);cursor:pointer;user-select:none;white-space:nowrap}
@@ -174,6 +193,7 @@ h2{font-size:17px;margin:0 0 12px;letter-spacing:-.01em}
   <nav class="tabs">
     <a href="#/encheres" data-r="encheres"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Enchères</a>
     <a href="#/joueurs" data-r="joueurs"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/></svg>Joueurs</a>
+    <a href="#/favoris" data-r="favoris"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9Z"/></svg>Favoris<i class="navcount" id="favcount" style="font-style:normal"></i></a>
     <a href="#/stats" data-r="stats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Stats</a>
     <a href="#/reglages" data-r="reglages"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12M20 18h0"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></svg>Réglages</a>
   </nav>
@@ -265,6 +285,22 @@ const W_LABELS = {
 let W = {...DEFAULT_W};
 try { const s = JSON.parse(localStorage.getItem("mws-weights") || "null"); if (s) W = {...DEFAULT_W, ...s}; } catch (e) {}
 const saveW = () => { try { localStorage.setItem("mws-weights", JSON.stringify(W)); } catch (e) {} };
+// ---------- favoris (enregistrés dans ce navigateur) ----------
+let FAV = new Set();
+try { FAV = new Set(JSON.parse(localStorage.getItem("mws-favs") || "[]")); } catch (e) {}
+const STAR = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2L12 17.3 6.4 20.2l1.1-6.2L3 9.6l6.2-.9Z"/></svg>`;
+const favBtn = pid => `<button class="fav" data-fav="${esc(pid)}" aria-pressed="${FAV.has(pid)}" title="${FAV.has(pid) ? "Retirer des favoris" : "Ajouter aux favoris"}">${STAR}</button>`;
+function updateFavCount() { const el = $("#favcount"); if (el) el.textContent = FAV.size || ""; }
+document.addEventListener("click", e => {
+  const b = e.target.closest("button.fav"); if (!b) return;
+  e.preventDefault(); e.stopPropagation();
+  const pid = b.dataset.fav;
+  FAV.has(pid) ? FAV.delete(pid) : FAV.add(pid);
+  try { localStorage.setItem("mws-favs", JSON.stringify([...FAV])); } catch (err) {}
+  document.querySelectorAll(`button.fav[data-fav="${CSS.escape(pid)}"]`).forEach(x => { x.setAttribute("aria-pressed", FAV.has(pid)); x.title = FAV.has(pid) ? "Retirer des favoris" : "Ajouter aux favoris"; });
+  updateFavCount();
+  if (location.hash.startsWith("#/favoris")) viewFavs();
+}, true);
 const TYPE_VAL = {"Finale":1, "Phase finale":0.8, "Test-match":0.7, "Coupe d'Europe":0.5, "Championnat":0.3};
 
 let D = {sales:[], players:{}, events:{}, meta:{}, byPlayer:{}, pricePct:{}};
@@ -346,7 +382,7 @@ function viewLive() {
     <p class="sub">${plural(live.length, "maillot")} porté${live.length > 1 ? "s" : ""} et signé${live.length > 1 ? "s" : ""} en vente, classés par score.</p>
     <div class="toolbar">
       <input type="search" id="q" placeholder="Rechercher un joueur…">
-      <select id="team">${teamOptions(teams)}</select>
+      <select id="team">${teamOptions(teams).replace('</option>', '</option><option value="__fav">★ Mes favoris</option>')}</select>
       <select id="sort"><option value="score">Meilleur score</option><option value="end">Fin la plus proche</option><option value="price">Prix le plus bas</option><option value="gap">Sous sa médiane</option></select>
     </div>
     <div class="card budget">
@@ -367,7 +403,7 @@ function viewLive() {
     const q = norm($("#q").value), t = $("#team").value, b = +$("#budget").value, noLimit = b >= top;
     $("#budget-v").textContent = noLimit ? "Sans limite" : eur(b);
     try { localStorage.setItem("mws-budget", noLimit ? "" : String(b)); } catch (e) {}
-    const rows = all.filter(r => (!q || norm(r.s.player).includes(q)) && (!t || r.s.team === t) && (noLimit || (r.s.price ?? 0) <= b)).sort(sorts[$("#sort").value]);
+    const rows = all.filter(r => (!q || norm(r.s.player).includes(q)) && (!t || r.s.team === t || (t === "__fav" && FAV.has(r.s.player_id))) && (noLimit || (r.s.price ?? 0) <= b)).sort(sorts[$("#sort").value]);
     $("#count").textContent = rows.length === all.length ? "" : `${rows.length} sur ${all.length} affichées`;
     $("#list").innerHTML = rows.map(({s, sc, sum}) => {
       const ev = D.events[s.event] || {};
@@ -375,7 +411,7 @@ function viewLive() {
         <div class="head">
           ${shirt(s.image, 76)}
           <div class="who">
-            <a class="name" href="#/joueur/${encodeURIComponent(s.player_id)}">${esc(s.player)}</a>
+            <div style="display:flex;align-items:center;gap:6px"><a class="name" style="margin:0" href="#/joueur/${encodeURIComponent(s.player_id)}">${esc(s.player)}</a>${favBtn(s.player_id)}</div>
             ${teamLine(s.team)}
             <div class="match">${esc(ev.title || "")}</div>
             ${s.match ? `<div class="tags" style="margin-top:6px">${matchTags(s.match)}</div>` : ""}
@@ -408,7 +444,7 @@ function viewPlayers() {
     <div class="card" style="overflow-x:auto"><table class="tbl" id="t"><thead></thead><tbody></tbody></table></div>`;
   const yes = v => v == null ? '<span class="faint">?</span>' : v ? "Oui" : '<span class="faint">Non</span>';
   const cols = [
-    {key:"name", label:"Joueur", sort:r => norm(r.name), html:r => `<span class="pl">${avatar(r.name, r.team, 30)}<span>${esc(r.name)}${r.live.length ? ' <span class="tag live">en vente</span>' : ""}</span></span>`},
+    {key:"name", label:"Joueur", sort:r => norm(r.name), html:r => `<span class="pl">${favBtn(r.pid)}${avatar(r.name, r.team, 30)}<span>${esc(r.name)}${r.live.length ? ' <span class="tag live">en vente</span>' : ""}</span></span>`},
     {key:"team", label:"Équipe", opt:1, sort:r => r.team, html:r => teamLine(r.team)},
     {key:"score", label:"Score", sort:r => r.sc.value, html:r => r.sc.value == null ? '<span class="faint">–</span>' : `<span class="scorebar" title="${esc(scoreTitle(r.sc))}"><b class="num">${r.sc.value}</b><i><b style="width:${r.sc.value}%"></b></i></span>`},
     {key:"med", label:"Médiane", r:1, sort:r => r.med, html:r => `<span class="num">${eur(r.med)}</span>`},
@@ -479,7 +515,7 @@ function viewPlayer(pid) {
     <section class="card hero">
       ${avatar(sum.name, sum.team, 68)}
       <div class="info">
-        <h1>${esc(sum.name)}</h1>
+        <h1 style="display:flex;align-items:center;gap:10px">${esc(sum.name)} ${favBtn(pid)}</h1>
         <div class="tags" style="align-items:center">${teamLine(sum.team)}${p.national_team ? `<span class="tag">${esc(p.national_team)}</span>` : ""}${sum.live.length ? '<span class="tag live">en vente</span>' : ""}</div>
       </div>
       <span title="${esc(scoreTitle(sc))}">${ring(sc.value, 72, 6, "lg")}</span>
@@ -574,14 +610,47 @@ function viewSettings() {
   $("#reset").onclick = () => { W = {...DEFAULT_W}; saveW(); viewSettings(); };
 }
 
+// ---------- vue : favoris ----------
+function sparkline(sales) {
+  const v = sales.filter(s => s.status === "ended" && s.price != null).map(s => s.price);
+  if (v.length < 2) return "";
+  const W_ = 120, H = 32, mx = Math.max(...v), mn = Math.min(...v), r = mx - mn || 1;
+  const pts = v.map((p, i) => `${(i / (v.length - 1) * W_).toFixed(1)},${(H - 3 - (p - mn) / r * (H - 6)).toFixed(1)}`).join(" ");
+  return `<svg width="${W_}" height="${H}" aria-label="Évolution des prix" style="display:block"><polyline points="${pts}" fill="none" stroke="var(--series-1)" stroke-width="2" stroke-linejoin="round"/></svg>`;
+}
+function viewFavs() {
+  const pids = [...FAV].filter(pid => D.byPlayer[pid]);
+  const lost = FAV.size - pids.length;
+  if (!pids.length) {
+    $("#app").innerHTML = `<h1>Favoris</h1><p class="sub">Suivez une poignée de joueurs au même endroit.</p>
+      <div class="card empty">Aucun favori pour l'instant.<br>Touchez l'étoile ${STAR.replace('<svg', '<svg style="width:16px;height:16px;vertical-align:-3px"')} à côté d'un joueur (Enchères, Joueurs ou sa fiche) pour l'ajouter ici.</div>`;
+    return;
+  }
+  const rows = pids.map(pid => ({...playerSummary(pid), sc: score(pid)}));
+  rows.sort((a, b) => (b.live.length > 0) - (a.live.length > 0) || ((a.live[0] || {}).end_estimate || "~").localeCompare((b.live[0] || {}).end_estimate || "~") || a.name.localeCompare(b.name));
+  const nLive = rows.filter(r => r.live.length).length;
+  $("#app").innerHTML = `<h1>Favoris</h1>
+    <p class="sub">${plural(rows.length, "joueur")} suivi${rows.length > 1 ? "s" : ""}, dont ${nLive} en vente en ce moment.${lost ? ` <span class="faint">(${lost} sans vente enregistrée)</span>` : ""}</p>
+    <div class="grid-cards">${rows.map(r => `<article class="card fcard">
+      <div class="top2">${avatar(r.name, r.team, 44)}
+        <div class="who"><a class="nm" href="#/joueur/${encodeURIComponent(r.pid)}">${esc(r.name)}</a>${teamLine(r.team)}</div>
+        <span title="${esc(scoreTitle(r.sc))}">${ring(r.sc.value, 40)}</span>${favBtn(r.pid)}</div>
+      ${r.live.length ? r.live.map(s => `<div class="flive">${shirt(s.image, 44)}<div style="flex:1;min-width:0"><div class="p num">${eur(s.price)}</div><div class="faint" style="font-size:12.5px">${esc((D.events[s.event] || {}).title || "")}</div></div>
+        <div style="text-align:right;font-size:13px"><b>${until(s.end_estimate)}</b><br><a href="${esc(s.url)}" target="_blank" rel="noopener">MWS ↗</a></div></div>`).join("")
+        : `<div class="fnone">Pas de vente en cours${r.last != null ? ` · dernière vente ${eur(r.last)}` : ""}</div>`}
+      <div style="display:flex;align-items:flex-end;gap:12px"><div class="fnums" style="flex:1"><div>Médiane<b class="num">${eur(r.med)}</b></div><div>Record<b class="num">${eur(r.max)}</b></div><div>Ventes<b class="num">${r.n}</b></div></div>${sparkline(D.byPlayer[r.pid])}</div>
+    </article>`).join("")}</div>`;
+}
+
 function route() {
   const h = location.hash.replace(/^#\//, "") || "encheres";
   const [r, arg] = h.split("/");
   document.querySelectorAll("nav.tabs a").forEach(a => a.classList.toggle("on", a.dataset.r === r || (r === "joueur" && a.dataset.r === "joueurs")));
-  ({encheres: viewLive, joueurs: viewPlayers, stats: viewStats, reglages: viewSettings, joueur: () => viewPlayer(decodeURIComponent(arg || ""))}[r] || viewLive)();
+  ({encheres: viewLive, favoris: viewFavs, joueurs: viewPlayers, stats: viewStats, reglages: viewSettings, joueur: () => viewPlayer(decodeURIComponent(arg || ""))}[r] || viewLive)();
   window.scrollTo(0, 0);
 }
 window.addEventListener("hashchange", route);
+updateFavCount();
 loadData().then(route);
 </script>
 </body>
