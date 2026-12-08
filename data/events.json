@@ -450,10 +450,10 @@
   "url": "https://mws.com/fr/event/01-11-2022-dragons-ospreys"
  },
  "01-12-2026-asm-clermont-auvergne-gifting-season": {
-  "end_estimate": "2026-12-08T17:53:00+00:00",
+  "end_estimate": "2026-12-08T17:21:00+00:00",
   "match_date": "2026-12-01",
   "owner_team": "ASM Clermont Auvergne",
-  "scraped_at": "2026-12-08T10:53:50+00:00",
+  "scraped_at": "2026-12-08T11:21:55+00:00",
   "slug": "01-12-2026-asm-clermont-auvergne-gifting-season",
   "status": "live",
   "teams": [
@@ -3422,11 +3422,11 @@
   "url": "https://mws.com/fr/event/03-12-2022-asm-clermont-auvergne-montpellier-herault-rugby"
  },
  "03-12-2026-france-rugby-twickenham-final-winners-2026": {
-  "end_estimate": "2026-12-10T18:53:00+00:00",
-  "game_tries": 20,
+  "end_estimate": "2026-12-10T18:22:00+00:00",
+  "game_tries": 21,
   "match_date": "2026-12-03",
   "owner_team": "France Rugby",
-  "scraped_at": "2026-12-08T10:53:58+00:00",
+  "scraped_at": "2026-12-08T11:22:03+00:00",
   "slug": "03-12-2026-france-rugby-twickenham-final-winners-2026",
   "status": "live",
   "teams": [
@@ -5965,7 +5965,7 @@
   "url": "https://mws.com/fr/event/05-10-2023-rugby-world-cup-special-event"
  },
  "05-12-2026-gloucester-rugby-newcastle-red-bulls": {
-  "end_estimate": "2026-12-15T19:54:00+00:00",
+  "end_estimate": "2026-12-15T19:22:00+00:00",
   "game": {
    "competitors": [
     {
@@ -6360,7 +6360,7 @@
   "game_tries": 2,
   "match_date": "2026-12-05",
   "owner_team": "Gloucester Rugby",
-  "scraped_at": "2026-12-08T10:54:01+00:00",
+  "scraped_at": "2026-12-08T11:22:07+00:00",
   "slug": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "status": "live",
   "teams": [
@@ -62131,7 +62131,7 @@
   "url": "https://mws.com/fr/event/28-11-2025-asm-clermont-auvergne-stade-francais"
  },
  "28-11-2026-asm-clermont-auvergne-rc-toulonnais": {
-  "end_estimate": "2026-12-09T17:53:00+00:00",
+  "end_estimate": "2026-12-09T17:21:00+00:00",
   "game": {
    "competitors": [
     {
@@ -62526,7 +62526,7 @@
   "game_tries": 1,
   "match_date": "2026-11-28",
   "owner_team": "ASM Clermont Auvergne",
-  "scraped_at": "2026-12-08T10:53:53+00:00",
+  "scraped_at": "2026-12-08T11:21:59+00:00",
   "slug": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "status": "live",
   "teams": [
