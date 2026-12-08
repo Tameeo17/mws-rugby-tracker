@@ -1,8 +1,9 @@
 {
- "events": 325,
+ "backfill_done": true,
+ "events": 367,
  "last_errors": [],
  "live_sales": 38,
- "players": 817,
- "sales": 4062,
- "updated_at": "2026-12-08T00:11:17+00:00"
+ "players": 877,
+ "sales": 4729,
+ "updated_at": "2026-12-08T09:02:13+00:00"
 }
