@@ -405,11 +405,40 @@
   "title": "Dragons - Scarlets",
   "url": "https://mws.com/fr/event/01-01-2025-dragons-scarlets"
  },
+ "01-10-2023-harlequins-saracens": {
+  "ended_at": "2023-10-08T15:25:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-10-01",
+  "owner_team": "Harlequins",
+  "scraped_at": "2026-12-07T23:55:59+00:00",
+  "slug": "01-10-2023-harlequins-saracens",
+  "status": "ended",
+  "teams": [
+   "Harlequins",
+   "Saracens"
+  ],
+  "title": "Harlequins - Saracens",
+  "url": "https://mws.com/fr/event/01-10-2023-harlequins-saracens"
+ },
+ "01-10-2023-rugby-world-cup-special-event": {
+  "ended_at": "2023-10-07T12:48:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-10-01",
+  "scraped_at": "2026-12-07T23:56:21+00:00",
+  "slug": "01-10-2023-rugby-world-cup-special-event",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/01-10-2023-rugby-world-cup-special-event"
+ },
  "01-12-2026-asm-clermont-auvergne-gifting-season": {
-  "end_estimate": "2026-12-08T17:05:00+00:00",
+  "end_estimate": "2026-12-08T17:53:00+00:00",
   "match_date": "2026-12-01",
   "owner_team": "ASM Clermont Auvergne",
-  "scraped_at": "2026-12-07T22:05:08+00:00",
+  "scraped_at": "2026-12-07T23:53:12+00:00",
   "slug": "01-12-2026-asm-clermont-auvergne-gifting-season",
   "status": "live",
   "teams": [
@@ -841,7 +870,7 @@
  },
  "02-08-2025-wallabies-the-british-irish-lions": {
   "ended_at": "2025-08-09T14:12:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2025-08-02",
   "owner_team": "The British & Irish Lions",
   "scraped_at": "2026-12-07T21:40:35+00:00",
@@ -1262,7 +1291,7 @@
  },
  "02-11-2025-sale-sharks-gloucester-rugby": {
   "ended_at": "2025-11-22T16:00:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2025-11-02",
   "owner_team": "Gloucester Rugby",
   "scraped_at": "2026-12-07T21:39:42+00:00",
@@ -1275,9 +1304,415 @@
   "title": "Sale Sharks - Gloucester Rugby",
   "url": "https://mws.com/fr/event/02-11-2025-sale-sharks-gloucester-rugby"
  },
+ "02-12-2023-ospreys-benetton": {
+  "ended_at": "2023-12-16T15:29:00+01:00",
+  "game": {
+   "competitors": [
+    {
+     "home": true,
+     "score": "18",
+     "team": "Benetton Treviso",
+     "winner": true
+    },
+    {
+     "home": false,
+     "score": "13",
+     "team": "Ospreys",
+     "winner": false
+    }
+   ],
+   "date": "2023-12-02T19:35Z",
+   "espn_id": "597981",
+   "league": "United Rugby Championship",
+   "notes": "",
+   "players": {
+    "alessandro izekor": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Alessandro Izekor",
+     "starter": false,
+     "team": "Benetton Treviso",
+     "tries": 0
+    },
+    "andy uren": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Andy Uren",
+     "starter": false,
+     "team": "Benetton Treviso",
+     "tries": 0
+    },
+    "bautista bernasconi": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Bautista Bernasconi",
+     "starter": false,
+     "team": "Benetton Treviso",
+     "tries": 1
+    },
+    "ben warren": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Ben Warren",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "dan edwards": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Dan Edwards",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "dewaldt duvenage": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Dewaldt Duvenage",
+     "starter": false,
+     "team": "Benetton Treviso",
+     "tries": 0
+    },
+    "edoardo iachizzi": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Edoardo Iachizzi",
+     "starter": false,
+     "team": "Benetton Treviso",
+     "tries": 0
+    },
+    "edoardo padovani": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Edoardo Padovani",
+     "starter": false,
+     "team": "Benetton Treviso",
+     "tries": 0
+    },
+    "ethan lewis": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Ethan Lewis",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "federico ruzza": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Federico Ruzza",
+     "starter": false,
+     "team": "Benetton Treviso",
+     "tries": 0
+    },
+    "gareth thomas": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Gareth Thomas",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "garyn phillips": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Garyn Phillips",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "giacomo da re": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Giacomo Da Re",
+     "starter": false,
+     "team": "Benetton Treviso",
+     "tries": 1
+    },
+    "gianmarco lucchesi": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Gianmarco Lucchesi",
+     "starter": false,
+     "team": "Benetton Treviso",
+     "tries": 0
+    },
+    "giosue zilocchi": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Giosue Zilocchi",
+     "starter": false,
+     "team": "Benetton Treviso",
+     "tries": 0
+    },
+    "harri deaves": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Harri Deaves",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "harri houston": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Harri Houston",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "iestyn hopkins": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Iestyn Hopkins",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "jacob umaga": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Jacob Umaga",
+     "starter": false,
+     "team": "Benetton Treviso",
+     "tries": 0
+    },
+    "james fender": {
+     "captain": false,
+     "jersey": "5",
+     "name": "James Fender",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "keiran williams": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Keiran Williams",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "lewis jones": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Lewis Jones",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "lorenzo cannone": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Lorenzo Cannone",
+     "starter": false,
+     "team": "Benetton Treviso",
+     "tries": 0
+    },
+    "luke davies": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Luke Davies",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 1
+    },
+    "luke morgan": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Luke Morgan",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "luke scully": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Luke Scully",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "malakai fekitoa": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Malakai Fekitoa",
+     "starter": false,
+     "team": "Benetton Treviso",
+     "tries": 0
+    },
+    "manuel zuliani": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Manuel Zuliani",
+     "starter": false,
+     "team": "Benetton Treviso",
+     "tries": 0
+    },
+    "marco zanon": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Marco Zanon",
+     "starter": false,
+     "team": "Benetton Treviso",
+     "tries": 0
+    },
+    "marnus van der merwe": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Marnus van der Merwe",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "max nagy": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Max Nagy",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 1
+    },
+    "michele lamaro": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Michele Lamaro",
+     "starter": false,
+     "team": "Benetton Treviso",
+     "tries": 0
+    },
+    "mirco spagnolo": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Mirco Spagnolo",
+     "starter": false,
+     "team": "Benetton Treviso",
+     "tries": 0
+    },
+    "morgan morris": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Morgan Morris",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "morgan morse": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Morgan Morse",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "owen williams": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Owen Williams",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "paolo odogwu": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Paolo Odogwu",
+     "starter": false,
+     "team": "Benetton Treviso",
+     "tries": 0
+    },
+    "rewan kruger": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Rewan Kruger",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "rhyno smith": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Rhyno Smith",
+     "starter": false,
+     "team": "Benetton Treviso",
+     "tries": 0
+    },
+    "rhys davies": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Rhys Davies",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "rhys henry": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Rhys Henry",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "riccardo favretto": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Riccardo Favretto",
+     "starter": false,
+     "team": "Benetton Treviso",
+     "tries": 0
+    },
+    "thomas gallo": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Thomas Gallo",
+     "starter": false,
+     "team": "Benetton Treviso",
+     "tries": 0
+    },
+    "tiziano pasquali": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Tiziano Pasquali",
+     "starter": false,
+     "team": "Benetton Treviso",
+     "tries": 0
+    },
+    "toa halafihi": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Toa Halafihi",
+     "starter": false,
+     "team": "Benetton Treviso",
+     "tries": 0
+    },
+    "tristan davies": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Tristan Davies",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    }
+   },
+   "type": "Test-match"
+  },
+  "game_tries": 1,
+  "match_date": "2023-12-02",
+  "owner_team": "Ospreys",
+  "scraped_at": "2026-12-07T23:53:51+00:00",
+  "slug": "02-12-2023-ospreys-benetton",
+  "status": "ended",
+  "teams": [
+   "Ospreys",
+   "Benetton"
+  ],
+  "title": "Ospreys - Benetton",
+  "url": "https://mws.com/fr/event/02-12-2023-ospreys-benetton"
+ },
  "03-03-2025-rugby-special-1": {
   "ended_at": "2025-03-09T15:06:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2025-03-03",
   "scraped_at": "2026-12-07T21:43:27+00:00",
   "slug": "03-03-2025-rugby-special-1",
@@ -1288,6 +1723,18 @@
   ],
   "title": "Harlequins - Saracens",
   "url": "https://mws.com/fr/event/03-03-2025-rugby-special-1"
+ },
+ "03-04-2023-proyecto-social-deportivo-barrio-31-special-event": {
+  "ended_at": "2023-05-21T19:59:00+01:00",
+  "match_date": "2023-04-03",
+  "scraped_at": "2026-12-07T23:58:39+00:00",
+  "slug": "03-04-2023-proyecto-social-deportivo-barrio-31-special-event",
+  "status": "ended",
+  "teams": [
+   "03-04-2023-proyecto-social-deportivo-barrio-31-special-event"
+  ],
+  "title": "03-04-2023-proyecto-social-deportivo-barrio-31-special-event",
+  "url": "https://mws.com/fr/event/03-04-2023-proyecto-social-deportivo-barrio-31-special-event"
  },
  "03-05-2024-hurricanes-waratahs": {
   "ended_at": "2024-05-18T09:37:00+01:00",
@@ -1713,7 +2160,7 @@
  },
  "03-06-2024-blues-hurricanes": {
   "ended_at": "2024-06-09T09:43:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "match_date": "2024-06-03",
   "owner_team": "Blues",
   "scraped_at": "2026-12-07T22:08:16+00:00",
@@ -2132,9 +2579,415 @@
   "title": "Harlequins - Gloucester",
   "url": "https://mws.com/fr/event/03-10-2026-harlequins-gloucester"
  },
+ "03-11-2023-ospreys-sharks": {
+  "ended_at": "2023-11-11T15:14:00+01:00",
+  "game": {
+   "competitors": [
+    {
+     "home": true,
+     "score": "19",
+     "team": "Ospreys",
+     "winner": true
+    },
+    {
+     "home": false,
+     "score": "5",
+     "team": "Sharks",
+     "winner": false
+    }
+   ],
+   "date": "2023-11-03T19:35Z",
+   "espn_id": "597943",
+   "league": "United Rugby Championship",
+   "notes": "",
+   "players": {
+    "aphelele fassi": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Aphelele Fassi",
+     "starter": false,
+     "team": "Sharks",
+     "tries": 0
+    },
+    "aphiwe dyantyi": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Aphiwe Dyantyi",
+     "starter": false,
+     "team": "Sharks",
+     "tries": 0
+    },
+    "ben warren": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Ben Warren",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "boeta chamberlain": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Boeta Chamberlain",
+     "starter": false,
+     "team": "Sharks",
+     "tries": 0
+    },
+    "cameron wright": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Cameron Wright",
+     "starter": false,
+     "team": "Sharks",
+     "tries": 0
+    },
+    "coenie oosthuizen": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Coenie Oosthuizen",
+     "starter": false,
+     "team": "Sharks",
+     "tries": 0
+    },
+    "corne rahl": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Corne Rahl",
+     "starter": false,
+     "team": "Sharks",
+     "tries": 0
+    },
+    "curwin bosch": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Curwin Bosch",
+     "starter": false,
+     "team": "Sharks",
+     "tries": 0
+    },
+    "dian bleuler": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Dian Bleuler",
+     "starter": false,
+     "team": "Sharks",
+     "tries": 0
+    },
+    "dylan richardson": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Dylan Richardson",
+     "starter": false,
+     "team": "Sharks",
+     "tries": 0
+    },
+    "emile van heerden": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Emile van Heerden",
+     "starter": false,
+     "team": "Sharks",
+     "tries": 0
+    },
+    "ethan lewis": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Ethan Lewis",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "francois venter": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Francois Venter",
+     "starter": false,
+     "team": "Sharks",
+     "tries": 0
+    },
+    "garyn phillips": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Garyn Phillips",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "george cronje": {
+     "captain": false,
+     "jersey": "20",
+     "name": "George Cronje",
+     "starter": false,
+     "team": "Sharks",
+     "tries": 0
+    },
+    "hanro jacobs": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Hanro Jacobs",
+     "starter": false,
+     "team": "Sharks",
+     "tries": 0
+    },
+    "harri deaves": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Harri Deaves",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "hyron andrews": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Hyron Andrews",
+     "starter": false,
+     "team": "Sharks",
+     "tries": 0
+    },
+    "jack walsh": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Jack Walsh",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 1
+    },
+    "james fender": {
+     "captain": false,
+     "jersey": "5",
+     "name": "James Fender",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "james ratti": {
+     "captain": false,
+     "jersey": "6",
+     "name": "James Ratti",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "james venter": {
+     "captain": false,
+     "jersey": "6",
+     "name": "James Venter",
+     "starter": false,
+     "team": "Sharks",
+     "tries": 0
+    },
+    "keiran williams": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Keiran Williams",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 1
+    },
+    "kerron van vuuren": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Kerron van Vuuren",
+     "starter": false,
+     "team": "Sharks",
+     "tries": 0
+    },
+    "lewis jones": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Lewis Jones",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "lewis lloyd": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Lewis Lloyd",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "luke davies": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Luke Davies",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "luke morgan": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Luke Morgan",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "luke scully": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Luke Scully",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "max nagy": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Max Nagy",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 1
+    },
+    "morgan morris": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Morgan Morris",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "morgan morse": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Morgan Morse",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "murray koster": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Murray Koster",
+     "starter": false,
+     "team": "Sharks",
+     "tries": 0
+    },
+    "ntuthuko mchunu": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Ntuthuko Mchunu",
+     "starter": false,
+     "team": "Sharks",
+     "tries": 0
+    },
+    "owen watkin": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Owen Watkin",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "owen williams": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Owen Williams",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "phepsi buthelezi": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Phepsi Buthelezi",
+     "starter": false,
+     "team": "Sharks",
+     "tries": 1
+    },
+    "reuben morgan williams": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Reuben Morgan-Williams",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "rhys davies": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Rhys Davies",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "rhys henry": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Rhys Henry",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "rohan janse van rensburg": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Rohan Janse van Rensburg",
+     "starter": false,
+     "team": "Sharks",
+     "tries": 0
+    },
+    "sikhumbuzo notshe": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Sikhumbuzo Notshe",
+     "starter": false,
+     "team": "Sharks",
+     "tries": 0
+    },
+    "toby fricker": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Toby Fricker",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "tom botha": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Tom Botha",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "werner kok": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Werner Kok",
+     "starter": false,
+     "team": "Sharks",
+     "tries": 0
+    },
+    "zee mkhabela": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Zee Mkhabela",
+     "starter": false,
+     "team": "Sharks",
+     "tries": 0
+    }
+   },
+   "type": "Test-match"
+  },
+  "game_tries": 1,
+  "match_date": "2023-11-03",
+  "owner_team": "Ospreys",
+  "scraped_at": "2026-12-07T23:54:25+00:00",
+  "slug": "03-11-2023-ospreys-sharks",
+  "status": "ended",
+  "teams": [
+   "Ospreys",
+   "Sharks"
+  ],
+  "title": "Ospreys - Sharks",
+  "url": "https://mws.com/fr/event/03-11-2023-ospreys-sharks"
+ },
  "03-11-2024-dragons-end-of-season-2024": {
   "ended_at": "2024-11-10T16:13:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "match_date": "2024-11-03",
   "owner_team": "Dragons",
   "scraped_at": "2026-12-07T22:06:57+00:00",
@@ -2148,11 +3001,11 @@
   "url": "https://mws.com/fr/event/03-11-2024-dragons-end-of-season-2024"
  },
  "03-12-2026-france-rugby-twickenham-final-winners-2026": {
-  "end_estimate": "2026-12-10T18:05:00+00:00",
-  "game_tries": 15,
+  "end_estimate": "2026-12-10T18:53:00+00:00",
+  "game_tries": 16,
   "match_date": "2026-12-03",
   "owner_team": "France Rugby",
-  "scraped_at": "2026-12-07T22:05:16+00:00",
+  "scraped_at": "2026-12-07T23:53:20+00:00",
   "slug": "03-12-2026-france-rugby-twickenham-final-winners-2026",
   "status": "live",
   "teams": [
@@ -4257,7 +5110,7 @@
  },
  "05-08-2024-sale-sharks-harlequins": {
   "ended_at": "2024-09-29T15:21:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "match_date": "2024-08-05",
   "owner_team": "Harlequins",
   "scraped_at": "2026-12-07T22:07:43+00:00",
@@ -4676,8 +5529,22 @@
   "title": "Aviron Bayonnais - RC Toulonnais",
   "url": "https://mws.com/fr/event/05-09-2026-aviron-bayonnais-rc-toulonnais"
  },
+ "05-10-2023-rugby-world-cup-special-event": {
+  "ended_at": "2023-10-14T12:33:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-10-05",
+  "scraped_at": "2026-12-07T23:55:46+00:00",
+  "slug": "05-10-2023-rugby-world-cup-special-event",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/05-10-2023-rugby-world-cup-special-event"
+ },
  "05-12-2026-gloucester-rugby-newcastle-red-bulls": {
-  "end_estimate": "2026-12-15T19:05:00+00:00",
+  "end_estimate": "2026-12-15T19:53:00+00:00",
   "game": {
    "competitors": [
     {
@@ -5072,7 +5939,7 @@
   "game_tries": 2,
   "match_date": "2026-12-05",
   "owner_team": "Gloucester Rugby",
-  "scraped_at": "2026-12-07T22:05:20+00:00",
+  "scraped_at": "2026-12-07T23:53:23+00:00",
   "slug": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "status": "live",
   "teams": [
@@ -5894,6 +6761,20 @@
   "title": "Crusaders - Queensland Reds",
   "url": "https://mws.com/fr/event/06-06-2025-crusaders-queensland-reds"
  },
+ "06-10-2023-france-v-italy": {
+  "ended_at": "2023-10-14T16:29:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-10-06",
+  "scraped_at": "2026-12-07T23:55:31+00:00",
+  "slug": "06-10-2023-france-v-italy",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/06-10-2023-france-v-italy"
+ },
  "06-11-2026-leicester-tigers-northampton-saints": {
   "ended_at": "2026-11-14T18:12:00+01:00",
   "game_tries": 4,
@@ -6332,7 +7213,7 @@
  },
  "07-05-2024-leinster-ospreys": {
   "ended_at": "2024-06-01T15:13:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "match_date": "2024-05-07",
   "owner_team": "Ospreys",
   "scraped_at": "2026-12-07T22:08:29+00:00",
@@ -6347,7 +7228,7 @@
  },
  "07-07-2025-queensland-reds-the-british-irish-lions": {
   "ended_at": "2025-07-12T11:09:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2025-07-07",
   "owner_team": "The British & Irish Lions",
   "scraped_at": "2026-12-07T21:41:01+00:00",
@@ -6359,6 +7240,20 @@
   ],
   "title": "Queensland Reds - The British & Irish Lions",
   "url": "https://mws.com/fr/event/07-07-2025-queensland-reds-the-british-irish-lions"
+ },
+ "07-09-2023-rugby-world-cup-2023-france-new-zealand": {
+  "ended_at": "2023-09-16T12:13:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-09-07",
+  "scraped_at": "2026-12-07T23:58:07+00:00",
+  "slug": "07-09-2023-rugby-world-cup-2023-france-new-zealand",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/07-09-2023-rugby-world-cup-2023-france-new-zealand"
  },
  "07-09-2025-asm-clermont-auvergne-stade-toulousain": {
   "ended_at": "2025-09-13T14:10:00+01:00",
@@ -6765,6 +7660,48 @@
   ],
   "title": "ASM Clermont Auvergne - Stade Toulousain",
   "url": "https://mws.com/fr/event/07-09-2025-asm-clermont-auvergne-stade-toulousain"
+ },
+ "07-10-2023-england-v-samoa": {
+  "ended_at": "2023-10-14T12:22:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-10-07",
+  "scraped_at": "2026-12-07T23:55:50+00:00",
+  "slug": "07-10-2023-england-v-samoa",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/07-10-2023-england-v-samoa"
+ },
+ "07-10-2023-ireland-v-scotland": {
+  "ended_at": "2023-10-20T16:13:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-10-07",
+  "scraped_at": "2026-12-07T23:55:28+00:00",
+  "slug": "07-10-2023-ireland-v-scotland",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/07-10-2023-ireland-v-scotland"
+ },
+ "07-10-2023-wales-v-georgia": {
+  "ended_at": "2023-10-14T14:14:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-10-07",
+  "scraped_at": "2026-12-07T23:55:40+00:00",
+  "slug": "07-10-2023-wales-v-georgia",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/07-10-2023-wales-v-georgia"
  },
  "07-11-2026-france-rugby-fiji-10": {
   "ended_at": "2026-11-13T16:10:00+01:00",
@@ -8405,7 +9342,7 @@
  },
  "08-03-2025-bristol-bears-w-exeter-chiefs-w-iwd-special": {
   "ended_at": "2025-03-15T15:19:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2025-03-08",
   "owner_team": "Bristol Bears W",
   "scraped_at": "2026-12-07T21:43:03+00:00",
@@ -8826,7 +9763,7 @@
  },
  "08-03-2025-ireland-france": {
   "ended_at": "2025-03-15T15:13:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2025-03-08",
   "owner_team": "France Rugby",
   "scraped_at": "2026-12-07T21:43:07+00:00",
@@ -8838,6 +9775,20 @@
   ],
   "title": "Irlande - France Rugby",
   "url": "https://mws.com/fr/event/08-03-2025-ireland-france"
+ },
+ "08-09-2023-rugby-world-cup-special-event": {
+  "ended_at": "2023-09-16T16:09:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-09-08",
+  "scraped_at": "2026-12-07T23:57:44+00:00",
+  "slug": "08-09-2023-rugby-world-cup-special-event",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/08-09-2023-rugby-world-cup-special-event"
  },
  "08-09-2026-lyon-olympique-universitaire-asm-clermont-auvergne": {
   "ended_at": "2026-09-16T18:07:00+01:00",
@@ -8853,6 +9804,48 @@
   ],
   "title": "Lyon Olympique Universitaire - ASM Clermont Auvergne",
   "url": "https://mws.com/fr/event/08-09-2026-lyon-olympique-universitaire-asm-clermont-auvergne"
+ },
+ "08-10-2023-fiji-v-portugal": {
+  "ended_at": "2023-10-14T12:43:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-10-08",
+  "scraped_at": "2026-12-07T23:55:43+00:00",
+  "slug": "08-10-2023-fiji-v-portugal",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/08-10-2023-fiji-v-portugal"
+ },
+ "08-10-2023-japan-v-argentina": {
+  "ended_at": "2023-10-14T14:32:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-10-08",
+  "scraped_at": "2026-12-07T23:55:35+00:00",
+  "slug": "08-10-2023-japan-v-argentina",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/08-10-2023-japan-v-argentina"
+ },
+ "08-10-2023-tonga-v-romania": {
+  "ended_at": "2023-10-14T12:15:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-10-08",
+  "scraped_at": "2026-12-07T23:55:54+00:00",
+  "slug": "08-10-2023-tonga-v-romania",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/08-10-2023-tonga-v-romania"
  },
  "08-11-2025-france-south-african-rugby": {
   "ended_at": "2025-11-15T16:07:00+01:00",
@@ -9262,7 +10255,7 @@
  },
  "08-12-2024-ospreys-lions": {
   "ended_at": "2024-12-21T13:01:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "match_date": "2024-12-08",
   "owner_team": "Ospreys",
   "scraped_at": "2026-12-07T22:06:03+00:00",
@@ -9277,7 +10270,7 @@
  },
  "09-01-2025-ospreys-cardiff-blues": {
   "ended_at": "2025-03-15T13:01:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2025-01-09",
   "owner_team": "Ospreys",
   "scraped_at": "2026-12-07T21:43:22+00:00",
@@ -9292,7 +10285,7 @@
  },
  "09-03-2025-rugby-special-2": {
   "ended_at": "2025-03-15T15:09:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2025-03-09",
   "scraped_at": "2026-12-07T21:43:13+00:00",
   "slug": "09-03-2025-rugby-special-2",
@@ -9710,9 +10703,23 @@
   "title": "Ospreys - Scarlets",
   "url": "https://mws.com/fr/event/09-05-2026-ospreys-scarlets"
  },
+ "09-09-2023-rugby-world-cup-special-event": {
+  "ended_at": "2023-09-16T12:20:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-09-09",
+  "scraped_at": "2026-12-07T23:58:03+00:00",
+  "slug": "09-09-2023-rugby-world-cup-special-event",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/09-09-2023-rugby-world-cup-special-event"
+ },
  "09-11-2024-bath-rugby-bristol-bears": {
   "ended_at": "2024-11-17T15:25:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "match_date": "2024-11-09",
   "owner_team": "Bath Rugby",
   "scraped_at": "2026-12-07T22:06:48+00:00",
@@ -12580,9 +13587,415 @@
   "title": "ASM Clermont Auvergne - Union Bordeaux Bègles",
   "url": "https://mws.com/fr/event/10-10-2026-asm-clermont-auvergne-union-bordeaux-begles-58"
  },
+ "10-11-2023-gloucester-bath-rugby": {
+  "ended_at": "2023-11-18T21:12:00+01:00",
+  "game": {
+   "competitors": [
+    {
+     "home": true,
+     "score": "27",
+     "team": "Gloucester Rugby",
+     "winner": false
+    },
+    {
+     "home": false,
+     "score": "45",
+     "team": "Bath Rugby",
+     "winner": true
+    }
+   ],
+   "date": "2023-11-10T19:45Z",
+   "espn_id": "597065",
+   "league": "Gallagher Prem",
+   "notes": "",
+   "players": {
+    "albert tuisue": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Albert Tuisue",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "alfie barbeary": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Alfie Barbeary",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "ben donnell": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Ben Donnell",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "ben spencer": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Ben Spencer",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "beno obano": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Beno Obano",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 1
+    },
+    "charlie ewels": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Charlie Ewels",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "chris harris": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Chris Harris",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 1
+    },
+    "fergus lee warner": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Fergus Lee-Warner",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "finn russell": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Finn Russell",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "fraser balmain": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Fraser Balmain",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "freddie clarke": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Freddie Clarke",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "freddie thomas": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Freddie Thomas",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "george barton": {
+     "captain": false,
+     "jersey": "10",
+     "name": "George Barton",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "george mcguigan": {
+     "captain": false,
+     "jersey": "2",
+     "name": "George McGuigan",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "jack clement": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Jack Clement",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "jaco coetzee": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Jaco Coetzee",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "jamal ford robinson": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Jamal Ford-Robinson",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "joe cokanasiga": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Joe Cokanasiga",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "jonny may": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Jonny May",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "josh mcnally": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Josh McNally",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "juan schoeman": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Juan Schoeman",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "kirill gotovtsev": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Kirill Gotovtsev",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "lewis ludlow": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Lewis Ludlow",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "louis rees zammit": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Louis Rees-Zammit",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "matias alemanno": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Matias Alemanno",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 1
+    },
+    "matt gallagher": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Matt Gallagher",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "max llewellyn": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Max Llewellyn",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "max ojomoh": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Max Ojomoh",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "mayco vivas": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Mayco Vivas",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "michael young": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Michael Young",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "miles reid": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Miles Reid",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "niall annett": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Niall Annett",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "ollie lawrence": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Ollie Lawrence",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 2
+    },
+    "ollie thorley": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Ollie Thorley",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "sam harris": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Sam Harris",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "sam underhill": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Sam Underhill",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "santiago carreras": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Santiago Carreras",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 1
+    },
+    "santiago socino": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Santiago Socino",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "seb atkinson": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Seb Atkinson",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "stephen varney": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Stephen Varney",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "thomas du toit": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Thomas du Toit",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 1
+    },
+    "tom carr smith": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Tom Carr-Smith",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "tom de glanville": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Tom de Glanville",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "tom dunn": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Tom Dunn",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "will muir": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Will Muir",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 1
+    },
+    "will stuart": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Will Stuart",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    }
+   },
+   "type": "Championnat"
+  },
+  "game_tries": 1,
+  "match_date": "2023-11-10",
+  "owner_team": "Gloucester Rugby",
+  "scraped_at": "2026-12-07T23:54:20+00:00",
+  "slug": "10-11-2023-gloucester-bath-rugby",
+  "status": "ended",
+  "teams": [
+   "Gloucester Rugby",
+   "Bath Rugby"
+  ],
+  "title": "Gloucester Rugby - Bath Rugby",
+  "url": "https://mws.com/fr/event/10-11-2023-gloucester-bath-rugby"
+ },
  "10-11-2024-harlequins-rbl-special": {
   "ended_at": "2024-11-17T14:37:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "match_date": "2024-11-10",
   "owner_team": "Harlequins",
   "scraped_at": "2026-12-07T22:06:52+00:00",
@@ -12597,7 +14010,7 @@
  },
  "10-11-2024-newcastle-falcons-doncaster-knights": {
   "ended_at": "2024-11-24T14:23:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "match_date": "2024-11-10",
   "owner_team": "Newcastle Falcons",
   "scraped_at": "2026-12-07T22:06:29+00:00",
@@ -12609,6 +14022,412 @@
   ],
   "title": "Newcastle Falcons - Doncaster Knights",
   "url": "https://mws.com/fr/event/10-11-2024-newcastle-falcons-doncaster-knights"
+ },
+ "10-12-2023-leicester-tigers-stormers": {
+  "ended_at": "2023-12-17T16:01:00+01:00",
+  "game": {
+   "competitors": [
+    {
+     "home": true,
+     "score": "35",
+     "team": "Leicester Tigers",
+     "winner": true
+    },
+    {
+     "home": false,
+     "score": "26",
+     "team": "Stormers",
+     "winner": false
+    }
+   ],
+   "date": "2023-12-10T15:15Z",
+   "espn_id": "597152",
+   "league": "European Rugby Champions Cup",
+   "notes": "",
+   "players": {
+    "archie vanes": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Archie Vanes",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "ben loader": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Ben Loader",
+     "starter": false,
+     "team": "Stormers",
+     "tries": 0
+    },
+    "ben youngs": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Ben Youngs",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "brok harris": {
+     "captain": true,
+     "jersey": "3",
+     "name": "Brok Harris",
+     "starter": false,
+     "team": "Stormers",
+     "tries": 0
+    },
+    "cameron henderson": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Cameron Henderson",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "clayton blommetjies": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Clayton Blommetjies",
+     "starter": false,
+     "team": "Stormers",
+     "tries": 0
+    },
+    "connor evans": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Connor Evans",
+     "starter": false,
+     "team": "Stormers",
+     "tries": 0
+    },
+    "cornel smit": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Cornel Smit",
+     "starter": false,
+     "team": "Stormers",
+     "tries": 0
+    },
+    "courtnall skosan": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Courtnall Skosan",
+     "starter": false,
+     "team": "Stormers",
+     "tries": 1
+    },
+    "dan cole": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Dan Cole",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "dan kelly": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Dan Kelly",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "dylan sjoblom": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Dylan Sjoblom",
+     "starter": false,
+     "team": "Stormers",
+     "tries": 0
+    },
+    "francois van wyk": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Francois van Wyk",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "freddie steward": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Freddie Steward",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "handre pollard": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Handre Pollard",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 1
+    },
+    "hanro liebenberg": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Hanro Liebenberg",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "harry wells": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Harry Wells",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "hendre stassen": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Hendre Stassen",
+     "starter": false,
+     "team": "Stormers",
+     "tries": 0
+    },
+    "james cronin": {
+     "captain": false,
+     "jersey": "17",
+     "name": "James Cronin",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "jamie shillcock": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Jamie Shillcock",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "jasper wiese": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Jasper Wiese",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "jean luc du plessis": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Jean-Luc du Plessis",
+     "starter": false,
+     "team": "Stormers",
+     "tries": 0
+    },
+    "jj kotze": {
+     "captain": false,
+     "jersey": "16",
+     "name": "JJ Kotze",
+     "starter": false,
+     "team": "Stormers",
+     "tries": 0
+    },
+    "joe heyes": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Joe Heyes",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "josh bassett": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Josh Bassett",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 1
+    },
+    "julian montoya": {
+     "captain": true,
+     "jersey": "2",
+     "name": "Julian Montoya",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "junior pokomela": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Junior Pokomela",
+     "starter": false,
+     "team": "Stormers",
+     "tries": 0
+    },
+    "jurie matthee": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Jurie Matthee",
+     "starter": false,
+     "team": "Stormers",
+     "tries": 0
+    },
+    "keke morabe": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Keke Morabe",
+     "starter": false,
+     "team": "Stormers",
+     "tries": 1
+    },
+    "kwenzo blose": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Kwenzo Blose",
+     "starter": false,
+     "team": "Stormers",
+     "tries": 0
+    },
+    "kyle hatherell": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Kyle Hatherell",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "lee marvin mazibuko": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Lee-Marvin Mazibuko",
+     "starter": false,
+     "team": "Stormers",
+     "tries": 0
+    },
+    "marcel theunissen": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Marcel Theunissen",
+     "starter": false,
+     "team": "Stormers",
+     "tries": 0
+    },
+    "matt scott": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Matt Scott",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "nama xaba": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Nama Xaba",
+     "starter": false,
+     "team": "Stormers",
+     "tries": 0
+    },
+    "ollie chessum": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Ollie Chessum",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "ollie hassell collins": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Ollie Hassell-Collins",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "paul de wet": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Paul de Wet",
+     "starter": false,
+     "team": "Stormers",
+     "tries": 0
+    },
+    "scarra ntubeni": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Scarra Ntubeni",
+     "starter": false,
+     "team": "Stormers",
+     "tries": 0
+    },
+    "solomone kata": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Solomone Kata",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 2
+    },
+    "stefan ungerer": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Stefan Ungerer",
+     "starter": false,
+     "team": "Stormers",
+     "tries": 0
+    },
+    "sti sithole": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Sti Sithole",
+     "starter": false,
+     "team": "Stormers",
+     "tries": 0
+    },
+    "suleiman hartzenberg": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Suleiman Hartzenberg",
+     "starter": false,
+     "team": "Stormers",
+     "tries": 0
+    },
+    "tom whiteley": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Tom Whiteley",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "tommy reffell": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Tommy Reffell",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "willie engelbrecht": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Willie Engelbrecht",
+     "starter": false,
+     "team": "Stormers",
+     "tries": 0
+    }
+   },
+   "type": "Coupe d'Europe"
+  },
+  "game_tries": 1,
+  "match_date": "2023-12-10",
+  "owner_team": "Leicester Tigers",
+  "scraped_at": "2026-12-07T23:53:42+00:00",
+  "slug": "10-12-2023-leicester-tigers-stormers",
+  "status": "ended",
+  "teams": [
+   "Leicester Tigers",
+   "Stormers"
+  ],
+  "title": "Leicester Tigers - Stormers",
+  "url": "https://mws.com/fr/event/10-12-2023-leicester-tigers-stormers"
  },
  "11-01-2026-ospreys-zebre": {
   "ended_at": "2026-01-25T14:10:00+01:00",
@@ -13018,7 +14837,7 @@
  },
  "11-02-2025-hull-kr-york-rlfc-knights-warm-up-special": {
   "ended_at": "2025-02-16T15:02:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2025-02-11",
   "owner_team": "Hull KR",
   "scraped_at": "2026-12-07T21:43:35+00:00",
@@ -13462,6 +15281,818 @@
   ],
   "title": "11-10-2025-bristol-bears-special",
   "url": "https://mws.com/fr/event/11-10-2025-bristol-bears-special"
+ },
+ "11-11-2023-leicester-tigers-harlequins": {
+  "ended_at": "2023-12-02T15:50:00+01:00",
+  "game": {
+   "competitors": [
+    {
+     "home": true,
+     "score": "25",
+     "team": "Leicester Tigers",
+     "winner": false
+    },
+    {
+     "home": false,
+     "score": "29",
+     "team": "Harlequins",
+     "winner": true
+    }
+   ],
+   "date": "2023-11-11T15:05Z",
+   "espn_id": "597067",
+   "league": "Gallagher Prem",
+   "notes": "",
+   "players": {
+    "alex dombrandt": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Alex Dombrandt",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 1
+    },
+    "andre esterhuizen": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Andre Esterhuizen",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "archie vanes": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Archie Vanes",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "ben youngs": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Ben Youngs",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "cameron henderson": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Cameron Henderson",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "charlie atkinson": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Charlie Atkinson",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "charlie clare": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Charlie Clare",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "dan cole": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Dan Cole",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "dan kelly": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Dan Kelly",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "danny care": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Danny Care",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "dillon lewis": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Dillon Lewis",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "dino lamb": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Dino Lamb",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 2
+    },
+    "emeka ilione": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Emeka Ilione",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "fin baxter": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Fin Baxter",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "francois van wyk": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Francois van Wyk",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "freddie steward": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Freddie Steward",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 2
+    },
+    "george hammond": {
+     "captain": false,
+     "jersey": "5",
+     "name": "George Hammond",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "handre pollard": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Handre Pollard",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "hanro liebenberg": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Hanro Liebenberg",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 1
+    },
+    "irne herbst": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Irne Herbst",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "jack walker": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Jack Walker",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "james chisholm": {
+     "captain": false,
+     "jersey": "20",
+     "name": "James Chisholm",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "james cronin": {
+     "captain": false,
+     "jersey": "17",
+     "name": "James Cronin",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "jarrod evans": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Jarrod Evans",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "jasper wiese": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Jasper Wiese",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "joe launchbury": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Joe Launchbury",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "joe marler": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Joe Marler",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "josh bassett": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Josh Bassett",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "lennox anyanwu": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Lennox Anyanwu",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "louis lynagh": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Louis Lynagh",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "marcus smith": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Marcus Smith",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "matt rogerson": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Matt Rogerson",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "matt scott": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Matt Scott",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "mike brown": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Mike Brown",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "nick david": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Nick David",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "ollie chessum": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Ollie Chessum",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "oscar beard": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Oscar Beard",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "sam carter": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Sam Carter",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "sam riley": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Sam Riley",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "solomone kata": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Solomone Kata",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "tom whiteley": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Tom Whiteley",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "tyrone green": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Tyrone Green",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 1
+    },
+    "will collier": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Will Collier",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "will evans": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Will Evans",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "will hurd": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Will Hurd",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "will porter": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Will Porter",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 1
+    }
+   },
+   "type": "Championnat"
+  },
+  "game_tries": 1,
+  "match_date": "2023-11-11",
+  "owner_team": "Leicester Tigers",
+  "scraped_at": "2026-12-07T23:54:00+00:00",
+  "slug": "11-11-2023-leicester-tigers-harlequins",
+  "status": "ended",
+  "teams": [
+   "Leicester Tigers",
+   "Harlequins"
+  ],
+  "title": "Leicester Tigers - Harlequins",
+  "url": "https://mws.com/fr/event/11-11-2023-leicester-tigers-harlequins"
+ },
+ "12-03-2023-leicester-tigers-gloucester": {
+  "ended_at": "2023-03-19T15:29:00+01:00",
+  "game": {
+   "competitors": [
+    {
+     "home": true,
+     "score": "5",
+     "team": "Gloucester Rugby",
+     "winner": false
+    },
+    {
+     "home": false,
+     "score": "26",
+     "team": "Leicester Tigers",
+     "winner": true
+    }
+   ],
+   "date": "2023-03-12T13:00Z",
+   "espn_id": "595771",
+   "league": "Gallagher Prem",
+   "notes": "",
+   "players": {
+    "albert tuisue": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Albert Tuisue",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "alex hearle": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Alex Hearle",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "ben meehan": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Ben Meehan",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "ben youngs": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Ben Youngs",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 1
+    },
+    "billy twelvetrees": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Billy Twelvetrees",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "cam jordan": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Cam Jordan",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "cameron henderson": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Cameron Henderson",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "charlie atkinson": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Charlie Atkinson",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "charlie chapman": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Charlie Chapman",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "charlie clare": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Charlie Clare",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "eli snyman": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Eli Snyman",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "emeka ilione": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Emeka Ilione",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "freddie clarke": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Freddie Clarke",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "george martin": {
+     "captain": false,
+     "jersey": "20",
+     "name": "George Martin",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "guy porter": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Guy Porter",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "handre pollard": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Handre Pollard",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "hanro liebenberg": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Hanro Liebenberg",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "harry elrington": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Harry Elrington",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "harry potter": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Harry Potter",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "harry simmons": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Harry Simmons",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "harry wells": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Harry Wells",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "henry walker": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Henry Walker",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "jamal ford robinson": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Jamal Ford-Robinson",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "james cronin": {
+     "captain": false,
+     "jersey": "17",
+     "name": "James Cronin",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "jasper wiese": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Jasper Wiese",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 1
+    },
+    "joe heyes": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Joe Heyes",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "jonny may": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Jonny May",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 1
+    },
+    "jordy reid": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Jordy Reid",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "julian montoya": {
+     "captain": true,
+     "jersey": "2",
+     "name": "Julian Montoya",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 1
+    },
+    "kirill gotovtsev": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Kirill Gotovtsev",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "lewis ludlow": {
+     "captain": true,
+     "jersey": "7",
+     "name": "Lewis Ludlow",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "lloyd evans": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Lloyd Evans",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "matias alemanno": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Matias Alemanno",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "matt scott": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Matt Scott",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "mike brown": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Mike Brown",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 1
+    },
+    "ollie thorley": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Ollie Thorley",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "olly cracknell": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Olly Cracknell",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "ruan ackermann": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Ruan Ackermann",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "santiago carreras": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Santiago Carreras",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "seb atkinson": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Seb Atkinson",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "seb blake": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Seb Blake",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "tom seabrook": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Tom Seabrook",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "tom west": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Tom West",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "tom whiteley": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Tom Whiteley",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "val rapava ruskin": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Val Rapava-Ruskin",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "will hurd": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Will Hurd",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    }
+   },
+   "type": "Championnat"
+  },
+  "game_tries": 1,
+  "match_date": "2023-03-12",
+  "owner_team": "Leicester Tigers",
+  "scraped_at": "2026-12-07T23:59:04+00:00",
+  "slug": "12-03-2023-leicester-tigers-gloucester",
+  "status": "ended",
+  "teams": [
+   "Leicester Tigers",
+   "Gloucester Rugby"
+  ],
+  "title": "Leicester Tigers - Gloucester Rugby",
+  "url": "https://mws.com/fr/event/12-03-2023-leicester-tigers-gloucester"
  },
  "12-04-2025-ospreys-lyon-ou": {
   "ended_at": "2025-05-03T13:08:00+01:00",
@@ -15087,6 +17718,33 @@
   "title": "Harlequins - Saracens",
   "url": "https://mws.com/fr/event/12-10-2025-harlequins-saracens"
  },
+ "12-12-2023-asm-clermont-auvergne-montpellier-herault-rugby": {
+  "ended_at": "2023-12-23T14:38:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-12-12",
+  "owner_team": "ASM Clermont Auvergne",
+  "scraped_at": "2026-12-07T23:53:38+00:00",
+  "slug": "12-12-2023-asm-clermont-auvergne-montpellier-herault-rugby",
+  "status": "ended",
+  "teams": [
+   "ASM Clermont Auvergne",
+   "Montpellier Hérault Rugby"
+  ],
+  "title": "ASM Clermont Auvergne - Montpellier Hérault Rugby",
+  "url": "https://mws.com/fr/event/12-12-2023-asm-clermont-auvergne-montpellier-herault-rugby"
+ },
+ "12-12-2023-saracens-special-event": {
+  "ended_at": "2023-12-17T15:39:00+01:00",
+  "match_date": "2023-12-12",
+  "scraped_at": "2026-12-07T23:53:47+00:00",
+  "slug": "12-12-2023-saracens-special-event",
+  "status": "ended",
+  "teams": [
+   "12-12-2023-saracens-special-event"
+  ],
+  "title": "12-12-2023-saracens-special-event",
+  "url": "https://mws.com/fr/event/12-12-2023-saracens-special-event"
+ },
  "12-12-2025-six-nations-special": {
   "ended_at": "2025-12-15T15:02:00+01:00",
   "game_tries": 4,
@@ -15914,9 +18572,23 @@
   "title": "RC Toulonnais - ASM Clermont Auvergne",
   "url": "https://mws.com/fr/event/13-02-2026-rc-toulonnais-asm-clermont-auvergne"
  },
+ "13-09-2023-rugby-world-cup-special-event": {
+  "ended_at": "2023-09-23T16:42:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-09-13",
+  "scraped_at": "2026-12-07T23:57:10+00:00",
+  "slug": "13-09-2023-rugby-world-cup-special-event",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/13-09-2023-rugby-world-cup-special-event"
+ },
  "13-09-2024-bath-rugby-dragons": {
   "ended_at": "2024-09-22T16:32:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "match_date": "2024-09-13",
   "owner_team": "Dragons",
   "scraped_at": "2026-12-07T22:07:55+00:00",
@@ -15928,6 +18600,412 @@
   ],
   "title": "Bath Rugby - Dragons",
   "url": "https://mws.com/fr/event/13-09-2024-bath-rugby-dragons"
+ },
+ "13-10-2023-leicester-tigers-bristol-bears": {
+  "ended_at": "2023-10-21T15:23:00+01:00",
+  "game": {
+   "competitors": [
+    {
+     "home": true,
+     "score": "25",
+     "team": "Bristol Rugby",
+     "winner": true
+    },
+    {
+     "home": false,
+     "score": "14",
+     "team": "Leicester Tigers",
+     "winner": false
+    }
+   ],
+   "date": "2023-10-13T18:45Z",
+   "espn_id": "597045",
+   "league": "Gallagher Prem",
+   "notes": "",
+   "players": {
+    "aj macginty": {
+     "captain": false,
+     "jersey": "10",
+     "name": "AJ MacGinty",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "andrew turner": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Andrew Turner",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "benhard janse van rensburg": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Benhard Janse van Rensburg",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "cameron henderson": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Cameron Henderson",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "charlie atkinson": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Charlie Atkinson",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "charlie clare": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Charlie Clare",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "dan kelly": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Dan Kelly",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 1
+    },
+    "dan thomas": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Dan Thomas",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "fitz harding": {
+     "captain": true,
+     "jersey": "6",
+     "name": "Fitz Harding",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "francois van wyk": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Francois van Wyk",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "gabriel ibitoye": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Gabriel Ibitoye",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 2
+    },
+    "george kloska": {
+     "captain": false,
+     "jersey": "18",
+     "name": "George Kloska",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "guy porter": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Guy Porter",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "hanro liebenberg": {
+     "captain": true,
+     "jersey": "6",
+     "name": "Hanro Liebenberg",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 1
+    },
+    "harry randall": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Harry Randall",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "harry thacker": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Harry Thacker",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 1
+    },
+    "harry wells": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Harry Wells",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "jake woolmore": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Jake Woolmore",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "james dun": {
+     "captain": false,
+     "jersey": "4",
+     "name": "James Dun",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "james whitcombe": {
+     "captain": false,
+     "jersey": "17",
+     "name": "James Whitcombe",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "james williams": {
+     "captain": false,
+     "jersey": "12",
+     "name": "James Williams",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "jamie shillcock": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Jamie Shillcock",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "jay tyack": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Jay Tyack",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "joe batley": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Joe Batley",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "joe heyes": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Joe Heyes",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "joe powell": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Joe Powell",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "josh bassett": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Josh Bassett",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "josh caulfield": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Josh Caulfield",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "kieran marmion": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Kieran Marmion",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "kyle hatherell": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Kyle Hatherell",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "magnus bradbury": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Magnus Bradbury",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "matt rogerson": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Matt Rogerson",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "mike brown": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Mike Brown",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "mike williams": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Mike Williams",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "nic dolly": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Nic Dolly",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "noah heward": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Noah Heward",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "ollie hassell collins": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Ollie Hassell-Collins",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "olly cracknell": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Olly Cracknell",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "phil cokanasiga": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Phil Cokanasiga",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "piers oconor": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Piers O'Conor",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "richard lane": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Richard Lane",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "steven luatua": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Steven Luatua",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "tom whiteley": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Tom Whiteley",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "virimi vakatawa": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Virimi Vakatawa",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "will capon": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Will Capon",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "will hurd": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Will Hurd",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    }
+   },
+   "type": "Championnat"
+  },
+  "game_tries": 1,
+  "match_date": "2023-10-13",
+  "owner_team": "Leicester Tigers",
+  "scraped_at": "2026-12-07T23:55:13+00:00",
+  "slug": "13-10-2023-leicester-tigers-bristol-bears",
+  "status": "ended",
+  "teams": [
+   "Leicester Tigers",
+   "Bristol Bears"
+  ],
+  "title": "Leicester Tigers - Bristol Bears",
+  "url": "https://mws.com/fr/event/13-10-2023-leicester-tigers-bristol-bears"
  },
  "13-10-2024-harlequins-saracens": {
   "ended_at": "2024-10-20T15:22:00+01:00",
@@ -17149,7 +20227,7 @@
  },
  "14-03-2024-leicester-tigers-gloucester": {
   "ended_at": "2024-03-30T15:47:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "match_date": "2024-03-14",
   "owner_team": "Leicester Tigers",
   "scraped_at": "2026-12-07T22:09:45+00:00",
@@ -17976,7 +21054,7 @@
  },
  "14-07-2025-waratahs-brumbies-invitational-aunz-the-british-irish-lions": {
   "ended_at": "2025-07-19T11:05:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2025-07-14",
   "owner_team": "The British & Irish Lions",
   "scraped_at": "2026-12-07T21:40:53+00:00",
@@ -17988,6 +21066,20 @@
   ],
   "title": "NSW Waratahs / ACT Brumbies / Invitational AU & NZ - The British & Irish Lions",
   "url": "https://mws.com/fr/event/14-07-2025-waratahs-brumbies-invitational-aunz-the-british-irish-lions"
+ },
+ "14-09-2023-rugby-world-cup-special-event": {
+  "ended_at": "2023-09-23T12:12:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-09-14",
+  "scraped_at": "2026-12-07T23:57:24+00:00",
+  "slug": "14-09-2023-rugby-world-cup-special-event",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/14-09-2023-rugby-world-cup-special-event"
  },
  "14-09-2026-asm-clermont-auvergne-stade-francais": {
   "ended_at": "2026-09-23T18:10:00+01:00",
@@ -18394,6 +21486,440 @@
   ],
   "title": "ASM Clermont Auvergne - Stade Français",
   "url": "https://mws.com/fr/event/14-09-2026-asm-clermont-auvergne-stade-francais"
+ },
+ "14-10-2023-gloucester-harlequins": {
+  "ended_at": "2023-10-21T15:28:00+01:00",
+  "game": {
+   "competitors": [
+    {
+     "home": true,
+     "score": "29",
+     "team": "Gloucester Rugby",
+     "winner": true
+    },
+    {
+     "home": false,
+     "score": "28",
+     "team": "Harlequins",
+     "winner": false
+    }
+   ],
+   "date": "2023-10-14T13:00Z",
+   "espn_id": "597048",
+   "league": "Gallagher Prem",
+   "notes": "",
+   "players": {
+    "alex dombrandt": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Alex Dombrandt",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 1
+    },
+    "arthur clark": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Arthur Clark",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 1
+    },
+    "ben donnell": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Ben Donnell",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "charlie chapman": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Charlie Chapman",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "ciaran knight": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Ciaran Knight",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "fin baxter": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Fin Baxter",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "fraser balmain": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Fraser Balmain",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "freddie clarke": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Freddie Clarke",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "freddie thomas": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Freddie Thomas",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "george barton": {
+     "captain": false,
+     "jersey": "10",
+     "name": "George Barton",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "george hammond": {
+     "captain": false,
+     "jersey": "5",
+     "name": "George Hammond",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "george mcguigan": {
+     "captain": false,
+     "jersey": "2",
+     "name": "George McGuigan",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 1
+    },
+    "harry elrington": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Harry Elrington",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "irne herbst": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Irne Herbst",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "jack clement": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Jack Clement",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "jack kenningham": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Jack Kenningham",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "jack reeves": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Jack Reeves",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "jake morris": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Jake Morris",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "jamal ford robinson": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Jamal Ford-Robinson",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 1
+    },
+    "james chisholm": {
+     "captain": false,
+     "jersey": "20",
+     "name": "James Chisholm",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "jarrod evans": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Jarrod Evans",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "joe launchbury": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Joe Launchbury",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "lewis ludlow": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Lewis Ludlow",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 1
+    },
+    "lloyd evans": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Lloyd Evans",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "louis hillman cooper": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Louis Hillman-Cooper",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "louis lynagh": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Louis Lynagh",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "lovejoy chawatama": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Lovejoy Chawatama",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "luke northmore": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Luke Northmore",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 1
+    },
+    "max green": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Max Green",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "max llewellyn": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Max Llewellyn",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "nathan jibulu": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Nathan Jibulu",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "nick david": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Nick David",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "ollie thorley": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Ollie Thorley",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "oscar beard": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Oscar Beard",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "sam riley": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Sam Riley",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "santiago garcia botta": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Santiago Garcia Botta",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "seb atkinson": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Seb Atkinson",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "seb blake": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Seb Blake",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "stephen varney": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Stephen Varney",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "tyrone green": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Tyrone Green",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "will collier": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Will Collier",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "will edwards": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Will Edwards",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "will evans": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Will Evans",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 1
+    },
+    "will joseph": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Will Joseph",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "will porter": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Will Porter",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "zach mercer": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Zach Mercer",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    }
+   },
+   "type": "Championnat"
+  },
+  "game_tries": 1,
+  "match_date": "2023-10-14",
+  "owner_team": "Gloucester Rugby",
+  "scraped_at": "2026-12-07T23:55:08+00:00",
+  "slug": "14-10-2023-gloucester-harlequins",
+  "status": "ended",
+  "teams": [
+   "Gloucester Rugby",
+   "Harlequins"
+  ],
+  "title": "Gloucester Rugby - Harlequins",
+  "url": "https://mws.com/fr/event/14-10-2023-gloucester-harlequins"
+ },
+ "14-10-2023-ireland-v-new-zealand": {
+  "ended_at": "2023-10-21T13:25:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-10-14",
+  "scraped_at": "2026-12-07T23:55:17+00:00",
+  "slug": "14-10-2023-ireland-v-new-zealand",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/14-10-2023-ireland-v-new-zealand"
+ },
+ "14-10-2023-wales-v-argentina": {
+  "ended_at": "2023-10-21T16:54:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-10-14",
+  "scraped_at": "2026-12-07T23:55:05+00:00",
+  "slug": "14-10-2023-wales-v-argentina",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/14-10-2023-wales-v-argentina"
  },
  "14-11-2026-bath-rugby-gloucester": {
   "ended_at": "2026-11-28T17:13:00+01:00",
@@ -20036,7 +23562,7 @@
  },
  "15-03-2025-france-scotland": {
   "ended_at": "2025-03-22T15:16:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2025-03-15",
   "owner_team": "France Rugby",
   "scraped_at": "2026-12-07T21:42:55+00:00",
@@ -20048,6 +23574,97 @@
   ],
   "title": "France Rugby - Écosse",
   "url": "https://mws.com/fr/event/15-03-2025-france-scotland"
+ },
+ "15-04-2023-ospreys-edinburgh": {
+  "ended_at": "2023-04-22T15:25:00+01:00",
+  "game": {
+   "competitors": [
+    {
+     "home": true,
+     "score": "45",
+     "team": "Edinburgh",
+     "winner": true
+    },
+    {
+     "home": false,
+     "score": "21",
+     "team": "Ospreys",
+     "winner": false
+    }
+   ],
+   "date": "2023-04-15T18:35Z",
+   "espn_id": "599518",
+   "league": "United Rugby Championship",
+   "notes": "",
+   "players": {},
+   "type": "Test-match"
+  },
+  "game_tries": 1,
+  "match_date": "2023-04-15",
+  "owner_team": "Ospreys",
+  "scraped_at": "2026-12-07T23:58:53+00:00",
+  "slug": "15-04-2023-ospreys-edinburgh",
+  "status": "ended",
+  "teams": [
+   "Ospreys",
+   "Edinburgh"
+  ],
+  "title": "Ospreys - Edinburgh",
+  "url": "https://mws.com/fr/event/15-04-2023-ospreys-edinburgh"
+ },
+ "15-09-2023-rugby-world-cup-special-event": {
+  "ended_at": "2023-09-23T12:00:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-09-15",
+  "scraped_at": "2026-12-07T23:57:28+00:00",
+  "slug": "15-09-2023-rugby-world-cup-special-event",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/15-09-2023-rugby-world-cup-special-event"
+ },
+ "15-10-2023-england-v-fiji": {
+  "ended_at": "2023-10-21T12:14:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-10-15",
+  "scraped_at": "2026-12-07T23:55:21+00:00",
+  "slug": "15-10-2023-england-v-fiji",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/15-10-2023-england-v-fiji"
+ },
+ "15-10-2023-france-v-south-africa": {
+  "ended_at": "2023-10-21T17:05:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-10-15",
+  "scraped_at": "2026-12-07T23:55:01+00:00",
+  "slug": "15-10-2023-france-v-south-africa",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/15-10-2023-france-v-south-africa"
+ },
+ "15-11-2023-harlequins-special-event": {
+  "ended_at": "2023-11-25T17:00:00+01:00",
+  "match_date": "2023-11-15",
+  "scraped_at": "2026-12-07T23:54:11+00:00",
+  "slug": "15-11-2023-harlequins-special-event",
+  "status": "ended",
+  "teams": [
+   "15-11-2023-harlequins-special-event"
+  ],
+  "title": "15-11-2023-harlequins-special-event",
+  "url": "https://mws.com/fr/event/15-11-2023-harlequins-special-event"
  },
  "15-11-2025-france-fiji": {
   "ended_at": "2025-11-22T16:06:00+01:00",
@@ -22487,7 +26104,7 @@
  },
  "16-06-2024-leicester-tigers-end-of-season-event": {
   "ended_at": "2024-06-23T15:13:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "match_date": "2024-06-16",
   "owner_team": "Leicester Tigers",
   "scraped_at": "2026-12-07T22:08:13+00:00",
@@ -22500,9 +26117,23 @@
   "title": "Leicester Tigers - End of Season Event",
   "url": "https://mws.com/fr/event/16-06-2024-leicester-tigers-end-of-season-event"
  },
+ "16-09-2023-rugby-world-cup-special-event": {
+  "ended_at": "2023-09-23T16:00:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-09-16",
+  "scraped_at": "2026-12-07T23:57:14+00:00",
+  "slug": "16-09-2023-rugby-world-cup-special-event",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/16-09-2023-rugby-world-cup-special-event"
+ },
  "16-10-2025-rc-vannes-oyonnax-rugby": {
   "ended_at": "2025-10-25T13:15:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2025-10-16",
   "owner_team": "RC Vannes",
   "scraped_at": "2026-12-07T21:39:59+00:00",
@@ -22517,7 +26148,7 @@
  },
  "16-11-2024-france-new-zealand": {
   "ended_at": "2024-11-23T16:39:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "match_date": "2024-11-16",
   "owner_team": "France Rugby",
   "scraped_at": "2026-12-07T22:06:34+00:00",
@@ -24968,7 +28599,7 @@
  },
  "17-06-2025-bristol-bears-bath-rugby-big-day-out": {
   "ended_at": "2025-06-22T16:11:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2025-06-17",
   "owner_team": "Bristol Bears",
   "scraped_at": "2026-12-07T21:41:21+00:00",
@@ -24983,7 +28614,7 @@
  },
  "17-06-2025-montpellier-herault-rugby-asm-clermont-auvergne": {
   "ended_at": "2025-06-22T14:10:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2025-06-17",
   "owner_team": "ASM Clermont Auvergne",
   "scraped_at": "2026-12-07T21:41:29+00:00",
@@ -25414,6 +29045,818 @@
   ],
   "title": "ASM Clermont Auvergne - Leinster Rugby",
   "url": "https://mws.com/fr/event/17-10-2026-asm-clermont-auvergne-leinster-rugby"
+ },
+ "17-11-2023-bath-rugby-bristol-bears": {
+  "ended_at": "2023-12-03T16:08:00+01:00",
+  "game": {
+   "competitors": [
+    {
+     "home": true,
+     "score": "20",
+     "team": "Bath Rugby",
+     "winner": true
+    },
+    {
+     "home": false,
+     "score": "19",
+     "team": "Bristol Rugby",
+     "winner": false
+    }
+   ],
+   "date": "2023-11-17T19:45Z",
+   "espn_id": "597071",
+   "league": "Gallagher Prem",
+   "notes": "",
+   "players": {
+    "alfie barbeary": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Alfie Barbeary",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "ben spencer": {
+     "captain": true,
+     "jersey": "9",
+     "name": "Ben Spencer",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 1
+    },
+    "benhard janse van rensburg": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Benhard Janse van Rensburg",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "beno obano": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Beno Obano",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "callum sheedy": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Callum Sheedy",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "cameron redpath": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Cameron Redpath",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "charlie ewels": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Charlie Ewels",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "dan thomas": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Dan Thomas",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "ed holmes": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Ed Holmes",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "ellis genge": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Ellis Genge",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "fergus lee warner": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Fergus Lee-Warner",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "finn russell": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Finn Russell",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "gabriel ibitoye": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Gabriel Ibitoye",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "gabriel oghre": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Gabriel Oghre",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "gj van velze": {
+     "captain": false,
+     "jersey": "19",
+     "name": "GJ van Velze",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "harry randall": {
+     "captain": true,
+     "jersey": "9",
+     "name": "Harry Randall",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "harry thacker": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Harry Thacker",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "jaco coetzee": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Jaco Coetzee",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "jake heenan": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Jake Heenan",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "jake woolmore": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Jake Woolmore",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "james williams": {
+     "captain": false,
+     "jersey": "22",
+     "name": "James Williams",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "joe batley": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Joe Batley",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "joe cokanasiga": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Joe Cokanasiga",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "johannes jonker": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Johannes Jonker",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "josh caulfield": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Josh Caulfield",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "kieran marmion": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Kieran Marmion",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "kyle sinckler": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Kyle Sinckler",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "louis schreuder": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Louis Schreuder",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "magnus bradbury": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Magnus Bradbury",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 1
+    },
+    "matt gallagher": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Matt Gallagher",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "max lahiff": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Max Lahiff",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "max malins": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Max Malins",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 1
+    },
+    "max ojomoh": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Max Ojomoh",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "miles reid": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Miles Reid",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "niall annett": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Niall Annett",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "ollie lawrence": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Ollie Lawrence",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 1
+    },
+    "orlando bailey": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Orlando Bailey",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "piers oconor": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Piers O'Conor",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "richard lane": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Richard Lane",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 1
+    },
+    "sam underhill": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Sam Underhill",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "thomas du toit": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Thomas du Toit",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "tom dunn": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Tom Dunn",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "virimi vakatawa": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Virimi Vakatawa",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "will capon": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Will Capon",
+     "starter": false,
+     "team": "Bristol Rugby",
+     "tries": 0
+    },
+    "will muir": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Will Muir",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    },
+    "will stuart": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Will Stuart",
+     "starter": false,
+     "team": "Bath Rugby",
+     "tries": 0
+    }
+   },
+   "type": "Championnat"
+  },
+  "game_tries": 1,
+  "match_date": "2023-11-17",
+  "owner_team": "Bath Rugby",
+  "scraped_at": "2026-12-07T23:53:56+00:00",
+  "slug": "17-11-2023-bath-rugby-bristol-bears",
+  "status": "ended",
+  "teams": [
+   "Bath Rugby",
+   "Gloucester Rugby & Bristol Bears"
+  ],
+  "title": "Bath Rugby - Gloucester Rugby & Bristol Bears",
+  "url": "https://mws.com/fr/event/17-11-2023-bath-rugby-bristol-bears"
+ },
+ "17-12-2023-leicester-tigers-stade-francais": {
+  "ended_at": "2023-12-30T18:14:00+01:00",
+  "game": {
+   "competitors": [
+    {
+     "home": true,
+     "score": "24",
+     "team": "Stade Francais Paris",
+     "winner": false
+    },
+    {
+     "home": false,
+     "score": "27",
+     "team": "Leicester Tigers",
+     "winner": true
+    }
+   ],
+   "date": "2023-12-17T17:30Z",
+   "espn_id": "597165",
+   "league": "European Rugby Champions Cup",
+   "notes": "",
+   "players": {
+    "anthony watson": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Anthony Watson",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "archie vanes": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Archie Vanes",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 3
+    },
+    "baptiste pesenti": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Baptiste Pesenti",
+     "starter": false,
+     "team": "Stade Francais Paris",
+     "tries": 0
+    },
+    "charles laloi": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Charles Laloi",
+     "starter": false,
+     "team": "Stade Francais Paris",
+     "tries": 1
+    },
+    "charlie atkinson": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Charlie Atkinson",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "clement castets": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Clement Castets",
+     "starter": false,
+     "team": "Stade Francais Paris",
+     "tries": 0
+    },
+    "dan kelly": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Dan Kelly",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "emeka ilione": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Emeka Ilione",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "finn theobald thomas": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Finn Theobald-Thomas",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "francisco gomez kodela": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Francisco Gomez Kodela",
+     "starter": false,
+     "team": "Stade Francais Paris",
+     "tries": 0
+    },
+    "george martin": {
+     "captain": false,
+     "jersey": "4",
+     "name": "George Martin",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "hanro liebenberg": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Hanro Liebenberg",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "harry wells": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Harry Wells",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "hugo zabalza": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Hugo Zabalza",
+     "starter": false,
+     "team": "Stade Francais Paris",
+     "tries": 0
+    },
+    "james cronin": {
+     "captain": false,
+     "jersey": "1",
+     "name": "James Cronin",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "james whitcombe": {
+     "captain": false,
+     "jersey": "17",
+     "name": "James Whitcombe",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "jamie shillcock": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Jamie Shillcock",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "jeremy ward": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Jeremy Ward",
+     "starter": false,
+     "team": "Stade Francais Paris",
+     "tries": 0
+    },
+    "jj van der mescht": {
+     "captain": false,
+     "jersey": "23",
+     "name": "JJ van der Mescht",
+     "starter": false,
+     "team": "Stade Francais Paris",
+     "tries": 0
+    },
+    "joe heyes": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Joe Heyes",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "joe marchant": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Joe Marchant",
+     "starter": false,
+     "team": "Stade Francais Paris",
+     "tries": 0
+    },
+    "joe powell": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Joe Powell",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "joris segonds": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Joris Segonds",
+     "starter": false,
+     "team": "Stade Francais Paris",
+     "tries": 0
+    },
+    "jules gimbert": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Jules Gimbert",
+     "starter": false,
+     "team": "Stade Francais Paris",
+     "tries": 0
+    },
+    "kieran wilkinson": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Kieran Wilkinson",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "kylan hamdaoui": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Kylan Hamdaoui",
+     "starter": false,
+     "team": "Stade Francais Paris",
+     "tries": 0
+    },
+    "kyle hatherell": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Kyle Hatherell",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "leo barre": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Leo Barre",
+     "starter": false,
+     "team": "Stade Francais Paris",
+     "tries": 1
+    },
+    "lester etien": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Lester Etien",
+     "starter": false,
+     "team": "Stade Francais Paris",
+     "tries": 0
+    },
+    "lucas peyresblanques": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Lucas Peyresblanques",
+     "starter": false,
+     "team": "Stade Francais Paris",
+     "tries": 0
+    },
+    "mathieu hirigoyen": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Mathieu Hirigoyen",
+     "starter": false,
+     "team": "Stade Francais Paris",
+     "tries": 1
+    },
+    "matt rogerson": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Matt Rogerson",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "mickael ivaldi": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Mickael Ivaldi",
+     "starter": false,
+     "team": "Stade Francais Paris",
+     "tries": 0
+    },
+    "mike brown": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Mike Brown",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "moses alo emile": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Moses Alo-Emile",
+     "starter": false,
+     "team": "Stade Francais Paris",
+     "tries": 0
+    },
+    "paul alo emile": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Paul Alo-Emile",
+     "starter": false,
+     "team": "Stade Francais Paris",
+     "tries": 0
+    },
+    "paul gabrillagues": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Paul Gabrillagues",
+     "starter": false,
+     "team": "Stade Francais Paris",
+     "tries": 0
+    },
+    "phil cokanasiga": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Phil Cokanasiga",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "pierre henri azagoh": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Pierre-Henri Azagoh",
+     "starter": false,
+     "team": "Stade Francais Paris",
+     "tries": 0
+    },
+    "ryan chapuis": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Ryan Chapuis",
+     "starter": false,
+     "team": "Stade Francais Paris",
+     "tries": 0
+    },
+    "sam carter": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Sam Carter",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "sekou macalou": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Sekou Macalou",
+     "starter": false,
+     "team": "Stade Francais Paris",
+     "tries": 0
+    },
+    "solomone kata": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Solomone Kata",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "stephane ahmed": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Stephane Ahmed",
+     "starter": false,
+     "team": "Stade Francais Paris",
+     "tries": 0
+    },
+    "tom whiteley": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Tom Whiteley",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    },
+    "will hurd": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Will Hurd",
+     "starter": false,
+     "team": "Leicester Tigers",
+     "tries": 0
+    }
+   },
+   "type": "Coupe d'Europe"
+  },
+  "game_tries": 1,
+  "match_date": "2023-12-17",
+  "owner_team": "Leicester Tigers",
+  "scraped_at": "2026-12-07T23:53:28+00:00",
+  "slug": "17-12-2023-leicester-tigers-stade-francais",
+  "status": "ended",
+  "teams": [
+   "Leicester Tigers",
+   "Stade Français"
+  ],
+  "title": "Leicester Tigers - Stade Français",
+  "url": "https://mws.com/fr/event/17-12-2023-leicester-tigers-stade-francais"
  },
  "18-01-2025-asm-clermont-auvergne-bristol-bears": {
   "ended_at": "2025-01-25T12:12:00+01:00",
@@ -27459,7 +31902,7 @@
  },
  "18-09-2025-stade-rochelais-asm-clermont-auvergne": {
   "ended_at": "2025-10-31T20:05:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2025-09-18",
   "owner_team": "ASM Clermont Auvergne",
   "scraped_at": "2026-12-07T21:39:54+00:00",
@@ -27474,7 +31917,7 @@
  },
  "18-10-2024-leicester-tigers-coventry": {
   "ended_at": "2024-11-23T15:19:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "match_date": "2024-10-18",
   "owner_team": "Leicester Tigers",
   "scraped_at": "2026-12-07T22:06:42+00:00",
@@ -27895,7 +32338,7 @@
  },
  "18-10-2024-valence-romans-drome-rugby-us-montauban": {
   "ended_at": "2024-10-31T19:00:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "match_date": "2024-10-18",
   "owner_team": "Valence Romans Drôme Rugby",
   "scraped_at": "2026-12-07T22:07:11+00:00",
@@ -27907,6 +32350,412 @@
   ],
   "title": "Valence Romans Drôme Rugby - US Montauban",
   "url": "https://mws.com/fr/event/18-10-2024-valence-romans-drome-rugby-us-montauban"
+ },
+ "18-11-2023-ospreys-dragons": {
+  "ended_at": "2023-11-25T15:14:00+01:00",
+  "game": {
+   "competitors": [
+    {
+     "home": true,
+     "score": "20",
+     "team": "Dragons",
+     "winner": true
+    },
+    {
+     "home": false,
+     "score": "5",
+     "team": "Ospreys",
+     "winner": false
+    }
+   ],
+   "date": "2023-11-18T17:15Z",
+   "espn_id": "597962",
+   "league": "United Rugby Championship",
+   "notes": "",
+   "players": {
+    "aaron wainwright": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Aaron Wainwright",
+     "starter": false,
+     "team": "Dragons",
+     "tries": 0
+    },
+    "adam beard": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Adam Beard",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "aki seiuli": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Aki Seiuli",
+     "starter": false,
+     "team": "Dragons",
+     "tries": 0
+    },
+    "aneurin owen": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Aneurin Owen",
+     "starter": false,
+     "team": "Dragons",
+     "tries": 0
+    },
+    "ashton hewitt": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Ashton Hewitt",
+     "starter": false,
+     "team": "Dragons",
+     "tries": 0
+    },
+    "ben carter": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Ben Carter",
+     "starter": false,
+     "team": "Dragons",
+     "tries": 0
+    },
+    "ben warren": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Ben Warren",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "bradley roberts": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Bradley Roberts",
+     "starter": false,
+     "team": "Dragons",
+     "tries": 1
+    },
+    "cai evans": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Cai Evans",
+     "starter": false,
+     "team": "Dragons",
+     "tries": 0
+    },
+    "chris coleman": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Chris Coleman",
+     "starter": false,
+     "team": "Dragons",
+     "tries": 0
+    },
+    "dane blacker": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Dane Blacker",
+     "starter": false,
+     "team": "Dragons",
+     "tries": 0
+    },
+    "daniel kasende": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Daniel Kasende",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "dewi lake": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Dewi Lake",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "elliot dee": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Elliot Dee",
+     "starter": false,
+     "team": "Dragons",
+     "tries": 0
+    },
+    "ewan rosser": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Ewan Rosser",
+     "starter": false,
+     "team": "Dragons",
+     "tries": 0
+    },
+    "george north": {
+     "captain": false,
+     "jersey": "13",
+     "name": "George North",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "george nott": {
+     "captain": false,
+     "jersey": "19",
+     "name": "George Nott",
+     "starter": false,
+     "team": "Dragons",
+     "tries": 0
+    },
+    "jac morgan": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Jac Morgan",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "jack walsh": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Jack Walsh",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "james fender": {
+     "captain": false,
+     "jersey": "19",
+     "name": "James Fender",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "james ratti": {
+     "captain": false,
+     "jersey": "6",
+     "name": "James Ratti",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "justin tipuric": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Justin Tipuric",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "lloyd fairbrother": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Lloyd Fairbrother",
+     "starter": false,
+     "team": "Dragons",
+     "tries": 0
+    },
+    "luke davies": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Luke Davies",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "luke morgan": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Luke Morgan",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "luke scully": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Luke Scully",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "matt protheroe": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Matt Protheroe",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 1
+    },
+    "matthew screech": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Matthew Screech",
+     "starter": false,
+     "team": "Dragons",
+     "tries": 0
+    },
+    "max nagy": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Max Nagy",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "morgan morris": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Morgan Morris",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "nicky smith": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Nicky Smith",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "ollie griffiths": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Ollie Griffiths",
+     "starter": false,
+     "team": "Dragons",
+     "tries": 0
+    },
+    "owen watkin": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Owen Watkin",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "reuben morgan williams": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Reuben Morgan-Williams",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "rhodri jones": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Rhodri Jones",
+     "starter": false,
+     "team": "Dragons",
+     "tries": 0
+    },
+    "rhodri williams": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Rhodri Williams",
+     "starter": false,
+     "team": "Dragons",
+     "tries": 0
+    },
+    "rhys davies": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Rhys Davies",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "rhys henry": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Rhys Henry",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "rio dyer": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Rio Dyer",
+     "starter": false,
+     "team": "Dragons",
+     "tries": 1
+    },
+    "ryan woodman": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Ryan Woodman",
+     "starter": false,
+     "team": "Dragons",
+     "tries": 0
+    },
+    "sam parry": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Sam Parry",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "sean lonsdale": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Sean Lonsdale",
+     "starter": false,
+     "team": "Dragons",
+     "tries": 0
+    },
+    "sio tomkinson": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Sio Tomkinson",
+     "starter": false,
+     "team": "Dragons",
+     "tries": 0
+    },
+    "steffan hughes": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Steffan Hughes",
+     "starter": false,
+     "team": "Dragons",
+     "tries": 0
+    },
+    "tom botha": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Tom Botha",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "will reed": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Will Reed",
+     "starter": false,
+     "team": "Dragons",
+     "tries": 0
+    }
+   },
+   "type": "Test-match"
+  },
+  "game_tries": 1,
+  "match_date": "2023-11-18",
+  "owner_team": "Ospreys",
+  "scraped_at": "2026-12-07T23:54:16+00:00",
+  "slug": "18-11-2023-ospreys-dragons",
+  "status": "ended",
+  "teams": [
+   "Ospreys",
+   "Dragons"
+  ],
+  "title": "Ospreys - Dragons",
+  "url": "https://mws.com/fr/event/18-11-2023-ospreys-dragons"
  },
  "18-11-2026-scotland-all-black-poppy-appeal-special": {
   "ended_at": "2026-11-28T17:05:00+01:00",
@@ -29586,7 +34435,7 @@
  },
  "19-07-2025-wallabies-the-british-irish-lions": {
   "ended_at": "2025-07-25T14:05:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2025-07-19",
   "owner_team": "The British & Irish Lions",
   "scraped_at": "2026-12-07T21:40:49+00:00",
@@ -29598,6 +34447,21 @@
   ],
   "title": "Wallabies - The British & Irish Lions",
   "url": "https://mws.com/fr/event/19-07-2025-wallabies-the-british-irish-lions"
+ },
+ "19-10-2023-rc-vannes-biarritz-olympique": {
+  "ended_at": "2023-10-28T18:48:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-10-19",
+  "owner_team": "RC Vannes",
+  "scraped_at": "2026-12-07T23:54:49+00:00",
+  "slug": "19-10-2023-rc-vannes-biarritz-olympique",
+  "status": "ended",
+  "teams": [
+   "RC Vannes",
+   "Biarritz Olympique"
+  ],
+  "title": "RC Vannes - Biarritz Olympique",
+  "url": "https://mws.com/fr/event/19-10-2023-rc-vannes-biarritz-olympique"
  },
  "20-01-2024-harlequins-ulster": {
   "ended_at": "2024-01-27T15:14:00+01:00",
@@ -30869,6 +35733,20 @@
   "title": "Home Squad Signed Shirt - 3",
   "url": "https://mws.com/fr/event/20-06-2026-end-of-season-special"
  },
+ "20-09-2023-rugby-world-cup-special-event": {
+  "ended_at": "2023-09-30T16:29:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-09-20",
+  "scraped_at": "2026-12-07T23:56:59+00:00",
+  "slug": "20-09-2023-rugby-world-cup-special-event",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/20-09-2023-rugby-world-cup-special-event"
+ },
  "20-09-2025-asm-clermont-auvergne-section-paloise": {
   "ended_at": "2025-09-27T13:11:00+01:00",
   "game": {
@@ -31274,6 +36152,20 @@
   ],
   "title": "ASM Clermont Auvergne - Section Paloise",
   "url": "https://mws.com/fr/event/20-09-2025-asm-clermont-auvergne-section-paloise"
+ },
+ "20-10-2023-semi-final-1": {
+  "ended_at": "2023-10-28T16:12:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-10-20",
+  "scraped_at": "2026-12-07T23:54:56+00:00",
+  "slug": "20-10-2023-semi-final-1",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/20-10-2023-semi-final-1"
  },
  "20-12-2024-gloucester-rugby-harlequins": {
   "ended_at": "2025-01-04T16:02:00+01:00",
@@ -34145,9 +39037,21 @@
   "title": "Harlequins - Gloucester Rugby",
   "url": "https://mws.com/fr/event/21-03-2026-harlequins-gloucester-rugby"
  },
+ "21-05-2023-fuar-special-event": {
+  "ended_at": "2023-05-28T18:00:00+01:00",
+  "match_date": "2023-05-21",
+  "scraped_at": "2026-12-07T23:58:36+00:00",
+  "slug": "21-05-2023-fuar-special-event",
+  "status": "ended",
+  "teams": [
+   "21-05-2023-fuar-special-event"
+  ],
+  "title": "21-05-2023-fuar-special-event",
+  "url": "https://mws.com/fr/event/21-05-2023-fuar-special-event"
+ },
  "21-05-2025-ospreys-dragons": {
   "ended_at": "2025-06-18T21:03:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2025-05-21",
   "owner_team": "Dragons",
   "scraped_at": "2026-12-07T21:41:36+00:00",
@@ -34159,6 +39063,20 @@
   ],
   "title": "Ospreys - Dragons",
   "url": "https://mws.com/fr/event/21-05-2025-ospreys-dragons"
+ },
+ "21-09-2023-rugby-world-cup-special-event": {
+  "ended_at": "2023-10-04T16:08:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-09-21",
+  "scraped_at": "2026-12-07T23:56:42+00:00",
+  "slug": "21-09-2023-rugby-world-cup-special-event",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/21-09-2023-rugby-world-cup-special-event"
  },
  "21-09-2024-dragons-ospreys": {
   "ended_at": "2024-09-29T15:21:00+01:00",
@@ -34971,6 +39889,20 @@
   ],
   "title": "Exeter Chiefs - Leicester Tigers",
   "url": "https://mws.com/fr/event/21-09-2024-exeter-chiefs-leicester-tigers"
+ },
+ "21-10-2023-second-rugby-would-cup-semi-final-2": {
+  "ended_at": "2023-10-28T16:13:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-10-21",
+  "scraped_at": "2026-12-07T23:54:52+00:00",
+  "slug": "21-10-2023-second-rugby-would-cup-semi-final-2",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/21-10-2023-second-rugby-would-cup-semi-final-2"
  },
  "21-11-2026-france-rugby-argentina-rugby": {
   "ended_at": "2026-11-28T16:05:00+01:00",
@@ -36220,9 +41152,886 @@
   "title": "Bath Rugby - Gloucester Rugby",
   "url": "https://mws.com/fr/event/22-03-2025-bath-rugby-gloucester-rugby"
  },
+ "22-04-2023-gloucester-sale-sharks": {
+  "ended_at": "2023-04-29T16:14:00+01:00",
+  "game": {
+   "competitors": [
+    {
+     "home": true,
+     "score": "22",
+     "team": "Gloucester Rugby",
+     "winner": false
+    },
+    {
+     "home": false,
+     "score": "25",
+     "team": "Sale Sharks",
+     "winner": true
+    }
+   ],
+   "date": "2023-04-22T16:30Z",
+   "espn_id": "595788",
+   "league": "Gallagher Prem",
+   "notes": "",
+   "players": {
+    "adam hastings": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Adam Hastings",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "akker van der merwe": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Akker van der Merwe",
+     "starter": false,
+     "team": "Sale Sharks",
+     "tries": 0
+    },
+    "alex hearle": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Alex Hearle",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "arron reed": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Arron Reed",
+     "starter": false,
+     "team": "Sale Sharks",
+     "tries": 0
+    },
+    "ben curry": {
+     "captain": true,
+     "jersey": "7",
+     "name": "Ben Curry",
+     "starter": false,
+     "team": "Sale Sharks",
+     "tries": 0
+    },
+    "ben morgan": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Ben Morgan",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "bevan rodd": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Bevan Rodd",
+     "starter": false,
+     "team": "Sale Sharks",
+     "tries": 0
+    },
+    "billy twelvetrees": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Billy Twelvetrees",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "byron mcguigan": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Byron McGuigan",
+     "starter": false,
+     "team": "Sale Sharks",
+     "tries": 0
+    },
+    "cam jordan": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Cam Jordan",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "charlie chapman": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Charlie Chapman",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "chris harris": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Chris Harris",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "coenie oosthuizen": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Coenie Oosthuizen",
+     "starter": false,
+     "team": "Sale Sharks",
+     "tries": 0
+    },
+    "ewan ashman": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Ewan Ashman",
+     "starter": false,
+     "team": "Sale Sharks",
+     "tries": 0
+    },
+    "freddie clarke": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Freddie Clarke",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "freddie thomas": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Freddie Thomas",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "george ford": {
+     "captain": false,
+     "jersey": "10",
+     "name": "George Ford",
+     "starter": false,
+     "team": "Sale Sharks",
+     "tries": 0
+    },
+    "george mcguigan": {
+     "captain": false,
+     "jersey": "2",
+     "name": "George McGuigan",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "gus warr": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Gus Warr",
+     "starter": false,
+     "team": "Sale Sharks",
+     "tries": 0
+    },
+    "harry elrington": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Harry Elrington",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "jack clement": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Jack Clement",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "jamal ford robinson": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Jamal Ford-Robinson",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "jean luc du preez": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Jean-Luc du Preez",
+     "starter": false,
+     "team": "Sale Sharks",
+     "tries": 1
+    },
+    "joe carpenter": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Joe Carpenter",
+     "starter": false,
+     "team": "Sale Sharks",
+     "tries": 0
+    },
+    "jonny hill": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Jonny Hill",
+     "starter": false,
+     "team": "Sale Sharks",
+     "tries": 0
+    },
+    "jonny may": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Jonny May",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 1
+    },
+    "jono ross": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Jono Ross",
+     "starter": false,
+     "team": "Sale Sharks",
+     "tries": 1
+    },
+    "josh beaumont": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Josh Beaumont",
+     "starter": false,
+     "team": "Sale Sharks",
+     "tries": 0
+    },
+    "kirill gotovtsev": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Kirill Gotovtsev",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "lewis ludlow": {
+     "captain": true,
+     "jersey": "7",
+     "name": "Lewis Ludlow",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 1
+    },
+    "louis rees zammit": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Louis Rees-Zammit",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 1
+    },
+    "manu tuilagi": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Manu Tuilagi",
+     "starter": false,
+     "team": "Sale Sharks",
+     "tries": 0
+    },
+    "matias alemanno": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Matias Alemanno",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "mayco vivas": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Mayco Vivas",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "nick schonert": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Nick Schonert",
+     "starter": false,
+     "team": "Sale Sharks",
+     "tries": 0
+    },
+    "raffi quirke": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Raffi Quirke",
+     "starter": false,
+     "team": "Sale Sharks",
+     "tries": 0
+    },
+    "robert du preez": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Robert du Preez",
+     "starter": false,
+     "team": "Sale Sharks",
+     "tries": 0
+    },
+    "sam dugdale": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Sam Dugdale",
+     "starter": false,
+     "team": "Sale Sharks",
+     "tries": 0
+    },
+    "sam james": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Sam James",
+     "starter": false,
+     "team": "Sale Sharks",
+     "tries": 1
+    },
+    "santiago carreras": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Santiago Carreras",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "seb atkinson": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Seb Atkinson",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "seb blake": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Seb Blake",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "si mcintyre": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Si McIntyre",
+     "starter": false,
+     "team": "Sale Sharks",
+     "tries": 0
+    },
+    "stephen varney": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Stephen Varney",
+     "starter": false,
+     "team": "Gloucester Rugby",
+     "tries": 0
+    },
+    "tom curry": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Tom Curry",
+     "starter": false,
+     "team": "Sale Sharks",
+     "tries": 0
+    },
+    "tom roebuck": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Tom Roebuck",
+     "starter": false,
+     "team": "Sale Sharks",
+     "tries": 0
+    }
+   },
+   "type": "Championnat"
+  },
+  "game_tries": 1,
+  "match_date": "2023-04-22",
+  "owner_team": "Gloucester Rugby",
+  "scraped_at": "2026-12-07T23:58:49+00:00",
+  "slug": "22-04-2023-gloucester-sale-sharks",
+  "status": "ended",
+  "teams": [
+   "Gloucester Rugby",
+   "Sale Sharks"
+  ],
+  "title": "Gloucester Rugby - Sale Sharks",
+  "url": "https://mws.com/fr/event/22-04-2023-gloucester-sale-sharks"
+ },
+ "22-04-2023-ospreys-cardiff-rugby": {
+  "ended_at": "2023-05-06T15:14:00+01:00",
+  "game": {
+   "competitors": [
+    {
+     "home": true,
+     "score": "21",
+     "team": "Ospreys",
+     "winner": false
+    },
+    {
+     "home": false,
+     "score": "38",
+     "team": "Cardiff Blues",
+     "winner": true
+    }
+   ],
+   "date": "2023-04-22T16:15Z",
+   "espn_id": "599524",
+   "league": "United Rugby Championship",
+   "notes": "",
+   "players": {},
+   "type": "Test-match"
+  },
+  "game_tries": 1,
+  "match_date": "2023-04-22",
+  "owner_team": "Ospreys",
+  "scraped_at": "2026-12-07T23:58:44+00:00",
+  "slug": "22-04-2023-ospreys-cardiff-rugby",
+  "status": "ended",
+  "teams": [
+   "Ospreys",
+   "Cardiff Rugby"
+  ],
+  "title": "Ospreys - Cardiff Rugby",
+  "url": "https://mws.com/fr/event/22-04-2023-ospreys-cardiff-rugby"
+ },
+ "22-07-2023-ospreys-special-event": {
+  "ended_at": "2023-07-29T15:07:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-07-22",
+  "scraped_at": "2026-12-07T23:58:12+00:00",
+  "slug": "22-07-2023-ospreys-special-event",
+  "status": "ended",
+  "teams": [
+   "Alex Cuthbert",
+   "1"
+  ],
+  "title": "Alex Cuthbert - 1",
+  "url": "https://mws.com/fr/event/22-07-2023-ospreys-special-event"
+ },
+ "22-09-2023-rugby-world-cup-special-event": {
+  "ended_at": "2023-09-30T22:00:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-09-22",
+  "scraped_at": "2026-12-07T23:56:45+00:00",
+  "slug": "22-09-2023-rugby-world-cup-special-event",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/22-09-2023-rugby-world-cup-special-event"
+ },
+ "22-10-2023-harlequins-exeter-22": {
+  "ended_at": "2023-10-29T15:29:00+01:00",
+  "game": {
+   "competitors": [
+    {
+     "home": true,
+     "score": "22",
+     "team": "Harlequins",
+     "winner": true
+    },
+    {
+     "home": false,
+     "score": "14",
+     "team": "Exeter Chiefs",
+     "winner": false
+    }
+   ],
+   "date": "2023-10-22T14:00Z",
+   "espn_id": "597054",
+   "league": "Gallagher Prem",
+   "notes": "",
+   "players": {
+    "aidon davis": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Aidon Davis",
+     "starter": false,
+     "team": "Exeter Chiefs",
+     "tries": 0
+    },
+    "alex dombrandt": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Alex Dombrandt",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "ben hammersley": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Ben Hammersley",
+     "starter": false,
+     "team": "Exeter Chiefs",
+     "tries": 0
+    },
+    "billy keast": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Billy Keast",
+     "starter": false,
+     "team": "Exeter Chiefs",
+     "tries": 0
+    },
+    "dan frost": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Dan Frost",
+     "starter": false,
+     "team": "Exeter Chiefs",
+     "tries": 1
+    },
+    "dino lamb": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Dino Lamb",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "ehren painter": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Ehren Painter",
+     "starter": false,
+     "team": "Exeter Chiefs",
+     "tries": 1
+    },
+    "ethan roots": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Ethan Roots",
+     "starter": false,
+     "team": "Exeter Chiefs",
+     "tries": 0
+    },
+    "fin baxter": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Fin Baxter",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "george hammond": {
+     "captain": false,
+     "jersey": "5",
+     "name": "George Hammond",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "greg fisilau": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Greg Fisilau",
+     "starter": false,
+     "team": "Exeter Chiefs",
+     "tries": 0
+    },
+    "harvey skinner": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Harvey Skinner",
+     "starter": false,
+     "team": "Exeter Chiefs",
+     "tries": 0
+    },
+    "henry slade": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Henry Slade",
+     "starter": false,
+     "team": "Exeter Chiefs",
+     "tries": 0
+    },
+    "immanuel feyi waboso": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Immanuel Feyi-Waboso",
+     "starter": false,
+     "team": "Exeter Chiefs",
+     "tries": 0
+    },
+    "jack kenningham": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Jack Kenningham",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 1
+    },
+    "jack yeandle": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Jack Yeandle",
+     "starter": false,
+     "team": "Exeter Chiefs",
+     "tries": 0
+    },
+    "jacques vermeulen": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Jacques Vermeulen",
+     "starter": false,
+     "team": "Exeter Chiefs",
+     "tries": 0
+    },
+    "james chisholm": {
+     "captain": false,
+     "jersey": "20",
+     "name": "James Chisholm",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "jarrod evans": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Jarrod Evans",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "joe launchbury": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Joe Launchbury",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "jordan els": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Jordan Els",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "josh hodge": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Josh Hodge",
+     "starter": false,
+     "team": "Exeter Chiefs",
+     "tries": 0
+    },
+    "josh iosefa scott": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Josh Iosefa-Scott",
+     "starter": false,
+     "team": "Exeter Chiefs",
+     "tries": 0
+    },
+    "lewis pearson": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Lewis Pearson",
+     "starter": false,
+     "team": "Exeter Chiefs",
+     "tries": 0
+    },
+    "louis lynagh": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Louis Lynagh",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 1
+    },
+    "luke northmore": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Luke Northmore",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "max green": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Max Green",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "nathan jibulu": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Nathan Jibulu",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "niall armstrong": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Niall Armstrong",
+     "starter": false,
+     "team": "Exeter Chiefs",
+     "tries": 0
+    },
+    "nick david": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Nick David",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "oscar beard": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Oscar Beard",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "ross vintcent": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Ross Vintcent",
+     "starter": false,
+     "team": "Exeter Chiefs",
+     "tries": 0
+    },
+    "rusi tuima": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Rusi Tuima",
+     "starter": false,
+     "team": "Exeter Chiefs",
+     "tries": 0
+    },
+    "sam riley": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Sam Riley",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "scott sio": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Scott Sio",
+     "starter": false,
+     "team": "Exeter Chiefs",
+     "tries": 0
+    },
+    "simon kerrod": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Simon Kerrod",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "tom cairns": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Tom Cairns",
+     "starter": false,
+     "team": "Exeter Chiefs",
+     "tries": 0
+    },
+    "tom hendrickson": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Tom Hendrickson",
+     "starter": false,
+     "team": "Exeter Chiefs",
+     "tries": 0
+    },
+    "tommy wyatt": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Tommy Wyatt",
+     "starter": false,
+     "team": "Exeter Chiefs",
+     "tries": 0
+    },
+    "tyrone green": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Tyrone Green",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "will collier": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Will Collier",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "will edwards": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Will Edwards",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "will evans": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Will Evans",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "will haydon wood": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Will Haydon-Wood",
+     "starter": false,
+     "team": "Exeter Chiefs",
+     "tries": 0
+    },
+    "will joseph": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Will Joseph",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 1
+    },
+    "will porter": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Will Porter",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    }
+   },
+   "type": "Championnat"
+  },
+  "game_tries": 1,
+  "match_date": "2023-10-22",
+  "owner_team": "Harlequins",
+  "scraped_at": "2026-12-07T23:54:44+00:00",
+  "slug": "22-10-2023-harlequins-exeter-22",
+  "status": "ended",
+  "teams": [
+   "Harlequins",
+   "Exeter"
+  ],
+  "title": "Harlequins - Exeter",
+  "url": "https://mws.com/fr/event/22-10-2023-harlequins-exeter-22"
+ },
  "22-11-2024-france-argentina": {
   "ended_at": "2024-11-30T15:07:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "match_date": "2024-11-22",
   "owner_team": "France Rugby",
   "scraped_at": "2026-12-07T22:06:24+00:00",
@@ -36658,7 +42467,7 @@
  },
  "23-02-2025-italy-france": {
   "ended_at": "2025-03-01T15:14:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2025-02-23",
   "owner_team": "France Rugby",
   "scraped_at": "2026-12-07T21:43:31+00:00",
@@ -36673,7 +42482,7 @@
  },
  "23-06-2025-aviron-bayonnais-asm-clermont-auvergne": {
   "ended_at": "2025-07-02T20:13:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2025-06-23",
   "owner_team": "ASM Clermont Auvergne",
   "scraped_at": "2026-12-07T21:41:10+00:00",
@@ -37105,6 +42914,20 @@
   "title": "23-07-2025-harlequins-fc-special-event",
   "url": "https://mws.com/fr/event/23-07-2025-harlequins-fc-special-event"
  },
+ "23-09-2023-rugby-world-cup-special-event": {
+  "ended_at": "2023-09-30T16:00:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-09-23",
+  "scraped_at": "2026-12-07T23:57:03+00:00",
+  "slug": "23-09-2023-rugby-world-cup-special-event",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/23-09-2023-rugby-world-cup-special-event"
+ },
  "23-12-2023-montpellier-herault-rugby-castres-olympique": {
   "ended_at": "2024-01-06T15:35:00+01:00",
   "game": {
@@ -37511,9 +43334,22 @@
   "title": "Montpellier Hérault Rugby - Castres Olympique",
   "url": "https://mws.com/fr/event/23-12-2023-montpellier-herault-rugby-castres-olympique"
  },
+ "24": {
+  "ended_at": "2023-09-16T16:11:00+01:00",
+  "game_tries": 1,
+  "scraped_at": "2026-12-07T23:57:40+00:00",
+  "slug": "24",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/24"
+ },
  "24-04-2025-queensland-reds-women-fijian-drua-women": {
   "ended_at": "2025-05-03T10:02:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2025-04-24",
   "owner_team": "Fijian Drua Women",
   "scraped_at": "2026-12-07T21:42:29+00:00",
@@ -37957,6 +43793,426 @@
   "title": "24-07-2026-gloucester-rugby-eos",
   "url": "https://mws.com/fr/event/24-07-2026-gloucester-rugby-eos"
  },
+ "24-09-2023-rugby-world-cup-special-event": {
+  "ended_at": "2023-09-30T17:02:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-09-24",
+  "scraped_at": "2026-12-07T23:56:52+00:00",
+  "slug": "24-09-2023-rugby-world-cup-special-event",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/24-09-2023-rugby-world-cup-special-event"
+ },
+ "24-11-2023-northampton-saints-harlequins": {
+  "ended_at": "2023-12-02T15:49:00+01:00",
+  "game": {
+   "competitors": [
+    {
+     "home": true,
+     "score": "36",
+     "team": "Northampton Saints",
+     "winner": true
+    },
+    {
+     "home": false,
+     "score": "33",
+     "team": "Harlequins",
+     "winner": false
+    }
+   ],
+   "date": "2023-11-24T19:45Z",
+   "espn_id": "597075",
+   "league": "Gallagher Prem",
+   "notes": "",
+   "players": {
+    "alex coles": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Alex Coles",
+     "starter": false,
+     "team": "Northampton Saints",
+     "tries": 1
+    },
+    "alex dombrandt": {
+     "captain": true,
+     "jersey": "8",
+     "name": "Alex Dombrandt",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "alex mitchell": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Alex Mitchell",
+     "starter": false,
+     "team": "Northampton Saints",
+     "tries": 1
+    },
+    "alex waller": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Alex Waller",
+     "starter": false,
+     "team": "Northampton Saints",
+     "tries": 0
+    },
+    "andre esterhuizen": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Andre Esterhuizen",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "angus scott young": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Angus Scott-Young",
+     "starter": false,
+     "team": "Northampton Saints",
+     "tries": 0
+    },
+    "cadan murley": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Cadan Murley",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 1
+    },
+    "chandler cunningham south": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Chandler Cunningham-South",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "charlie savala": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Charlie Savala",
+     "starter": false,
+     "team": "Northampton Saints",
+     "tries": 0
+    },
+    "chunya munga": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Chunya Munga",
+     "starter": false,
+     "team": "Northampton Saints",
+     "tries": 0
+    },
+    "courtney lawes": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Courtney Lawes",
+     "starter": false,
+     "team": "Northampton Saints",
+     "tries": 0
+    },
+    "danny care": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Danny Care",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "dillon lewis": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Dillon Lewis",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "dino lamb": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Dino Lamb",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "elliot millar mills": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Elliot Millar-Mills",
+     "starter": false,
+     "team": "Northampton Saints",
+     "tries": 0
+    },
+    "ethan waller": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Ethan Waller",
+     "starter": false,
+     "team": "Northampton Saints",
+     "tries": 0
+    },
+    "fin baxter": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Fin Baxter",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "fraser dingwall": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Fraser Dingwall",
+     "starter": false,
+     "team": "Northampton Saints",
+     "tries": 0
+    },
+    "george furbank": {
+     "captain": false,
+     "jersey": "10",
+     "name": "George Furbank",
+     "starter": false,
+     "team": "Northampton Saints",
+     "tries": 0
+    },
+    "george hammond": {
+     "captain": false,
+     "jersey": "5",
+     "name": "George Hammond",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 1
+    },
+    "george hendy": {
+     "captain": false,
+     "jersey": "15",
+     "name": "George Hendy",
+     "starter": false,
+     "team": "Northampton Saints",
+     "tries": 0
+    },
+    "irne herbst": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Irne Herbst",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "jack walker": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Jack Walker",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 1
+    },
+    "james chisholm": {
+     "captain": false,
+     "jersey": "20",
+     "name": "James Chisholm",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "james ramm": {
+     "captain": false,
+     "jersey": "11",
+     "name": "James Ramm",
+     "starter": false,
+     "team": "Northampton Saints",
+     "tries": 0
+    },
+    "jarrod evans": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Jarrod Evans",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "lewis ludlam": {
+     "captain": true,
+     "jersey": "8",
+     "name": "Lewis Ludlam",
+     "starter": false,
+     "team": "Northampton Saints",
+     "tries": 1
+    },
+    "louis lynagh": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Louis Lynagh",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "lovejoy chawatama": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Lovejoy Chawatama",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "marcus smith": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Marcus Smith",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "nathan jibulu": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Nathan Jibulu",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 1
+    },
+    "ollie sleightholme": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Ollie Sleightholme",
+     "starter": false,
+     "team": "Northampton Saints",
+     "tries": 2
+    },
+    "oscar beard": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Oscar Beard",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "sam matavesi": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Sam Matavesi",
+     "starter": false,
+     "team": "Northampton Saints",
+     "tries": 0
+    },
+    "santiago garcia botta": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Santiago Garcia Botta",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "tom cruse": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Tom Cruse",
+     "starter": false,
+     "team": "Northampton Saints",
+     "tries": 0
+    },
+    "tom james": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Tom James",
+     "starter": false,
+     "team": "Northampton Saints",
+     "tries": 0
+    },
+    "tom litchfield": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Tom Litchfield",
+     "starter": false,
+     "team": "Northampton Saints",
+     "tries": 0
+    },
+    "tom lockett": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Tom Lockett",
+     "starter": false,
+     "team": "Northampton Saints",
+     "tries": 0
+    },
+    "tom pearson": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Tom Pearson",
+     "starter": false,
+     "team": "Northampton Saints",
+     "tries": 0
+    },
+    "tommy freeman": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Tommy Freeman",
+     "starter": false,
+     "team": "Northampton Saints",
+     "tries": 0
+    },
+    "trevor davison": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Trevor Davison",
+     "starter": false,
+     "team": "Northampton Saints",
+     "tries": 0
+    },
+    "tyrone green": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Tyrone Green",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "will evans": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Will Evans",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 1
+    },
+    "will joseph": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Will Joseph",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    },
+    "will porter": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Will Porter",
+     "starter": false,
+     "team": "Harlequins",
+     "tries": 0
+    }
+   },
+   "type": "Championnat"
+  },
+  "game_tries": 1,
+  "match_date": "2023-11-24",
+  "owner_team": "Harlequins",
+  "scraped_at": "2026-12-07T23:54:06+00:00",
+  "slug": "24-11-2023-northampton-saints-harlequins",
+  "status": "ended",
+  "teams": [
+   "Northampton Saints",
+   "Harlequins"
+  ],
+  "title": "Northampton Saints - Harlequins",
+  "url": "https://mws.com/fr/event/24-11-2023-northampton-saints-harlequins"
+ },
  "25-01-2025-gloucester-leicester-tigers": {
   "ended_at": "2025-02-02T15:05:00+01:00",
   "game": {
@@ -38362,6 +44618,43 @@
   ],
   "title": "Gloucester - Leicester Tigers",
   "url": "https://mws.com/fr/event/25-01-2025-gloucester-leicester-tigers"
+ },
+ "25-03-2023-ospreys-dragons": {
+  "ended_at": "2023-04-15T15:41:00+01:00",
+  "game": {
+   "competitors": [
+    {
+     "home": true,
+     "score": "37",
+     "team": "Ospreys",
+     "winner": true
+    },
+    {
+     "home": false,
+     "score": "18",
+     "team": "Dragons",
+     "winner": false
+    }
+   ],
+   "date": "2023-03-25T13:00Z",
+   "espn_id": "599506",
+   "league": "United Rugby Championship",
+   "notes": "",
+   "players": {},
+   "type": "Test-match"
+  },
+  "game_tries": 1,
+  "match_date": "2023-03-25",
+  "owner_team": "Ospreys",
+  "scraped_at": "2026-12-07T23:58:58+00:00",
+  "slug": "25-03-2023-ospreys-dragons",
+  "status": "ended",
+  "teams": [
+   "Ospreys",
+   "Dragons"
+  ],
+  "title": "Ospreys - Dragons",
+  "url": "https://mws.com/fr/event/25-03-2023-ospreys-dragons"
  },
  "25-03-2026-six-nations": {
   "ended_at": "2026-03-29T17:10:00+01:00",
@@ -39598,7 +45891,7 @@
  },
  "25-05-2024-harlequins-w-bristol-bears": {
   "ended_at": "2024-06-01T17:34:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "match_date": "2024-05-25",
   "owner_team": "Harlequins W",
   "scraped_at": "2026-12-07T22:08:23+00:00",
@@ -39613,7 +45906,7 @@
  },
  "25-06-2024-ospreys-dragons": {
   "ended_at": "2024-06-30T15:09:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "match_date": "2024-06-25",
   "owner_team": "Ospreys",
   "scraped_at": "2026-12-07T22:08:09+00:00",
@@ -40844,9 +47137,431 @@
   "title": "Gloucester Rugby - Exeter",
   "url": "https://mws.com/fr/event/26-04-2025-gloucester-rugby-exeter"
  },
+ "26-05-2023-highlanders-queensland-reds": {
+  "ended_at": "2023-06-10T10:43:00+01:00",
+  "game": {
+   "competitors": [
+    {
+     "home": true,
+     "score": "35",
+     "team": "Highlanders",
+     "winner": true
+    },
+    {
+     "home": false,
+     "score": "30",
+     "team": "Queensland Reds",
+     "winner": false
+    }
+   ],
+   "date": "2023-05-26T07:05Z",
+   "espn_id": "596292",
+   "league": "Super Rugby Pacific",
+   "notes": "",
+   "players": {
+    "aaron smith": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Aaron Smith",
+     "starter": false,
+     "team": "Highlanders",
+     "tries": 0
+    },
+    "andrew makalio": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Andrew Makalio",
+     "starter": false,
+     "team": "Highlanders",
+     "tries": 0
+    },
+    "angus blyth": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Angus Blyth",
+     "starter": false,
+     "team": "Queensland Reds",
+     "tries": 0
+    },
+    "billy harmon": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Billy Harmon",
+     "starter": false,
+     "team": "Highlanders",
+     "tries": 0
+    },
+    "connor garden bachop": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Connor Garden-Bachop",
+     "starter": false,
+     "team": "Highlanders",
+     "tries": 1
+    },
+    "connor vest": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Connor Vest",
+     "starter": false,
+     "team": "Queensland Reds",
+     "tries": 0
+    },
+    "dane zander": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Dane Zander",
+     "starter": false,
+     "team": "Queensland Reds",
+     "tries": 0
+    },
+    "daniel lienert brown": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Daniel Lienert-Brown",
+     "starter": false,
+     "team": "Highlanders",
+     "tries": 0
+    },
+    "ethan de groot": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Ethan de Groot",
+     "starter": false,
+     "team": "Highlanders",
+     "tries": 0
+    },
+    "folau fakatava": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Folau Fakatava",
+     "starter": false,
+     "team": "Highlanders",
+     "tries": 1
+    },
+    "fraser mcreight": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Fraser McReight",
+     "starter": false,
+     "team": "Queensland Reds",
+     "tries": 0
+    },
+    "freddie burns": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Freddie Burns",
+     "starter": false,
+     "team": "Highlanders",
+     "tries": 0
+    },
+    "harry wilson": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Harry Wilson",
+     "starter": false,
+     "team": "Queensland Reds",
+     "tries": 0
+    },
+    "hugh renton": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Hugh Renton",
+     "starter": false,
+     "team": "Highlanders",
+     "tries": 1
+    },
+    "hunter paisami": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Hunter Paisami",
+     "starter": false,
+     "team": "Queensland Reds",
+     "tries": 0
+    },
+    "jake upfield": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Jake Upfield",
+     "starter": false,
+     "team": "Queensland Reds",
+     "tries": 1
+    },
+    "james oconnor": {
+     "captain": false,
+     "jersey": "12",
+     "name": "James O'Connor",
+     "starter": false,
+     "team": "Queensland Reds",
+     "tries": 0
+    },
+    "jermaine ainsley": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Jermaine Ainsley",
+     "starter": false,
+     "team": "Highlanders",
+     "tries": 0
+    },
+    "jock campbell": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Jock Campbell",
+     "starter": false,
+     "team": "Queensland Reds",
+     "tries": 0
+    },
+    "jona nareki": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Jona Nareki",
+     "starter": false,
+     "team": "Highlanders",
+     "tries": 1
+    },
+    "jonah lowe": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Jonah Lowe",
+     "starter": false,
+     "team": "Highlanders",
+     "tries": 0
+    },
+    "josh flook": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Josh Flook",
+     "starter": false,
+     "team": "Queensland Reds",
+     "tries": 0
+    },
+    "kalani thomas": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Kalani Thomas",
+     "starter": false,
+     "team": "Queensland Reds",
+     "tries": 0
+    },
+    "lawson creighton": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Lawson Creighton",
+     "starter": false,
+     "team": "Queensland Reds",
+     "tries": 0
+    },
+    "liam wright": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Liam Wright",
+     "starter": false,
+     "team": "Queensland Reds",
+     "tries": 1
+    },
+    "lopeti faifua": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Lopeti Faifua",
+     "starter": false,
+     "team": "Queensland Reds",
+     "tries": 0
+    },
+    "mac grealy": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Mac Grealy",
+     "starter": false,
+     "team": "Queensland Reds",
+     "tries": 0
+    },
+    "marino mikaele tuu": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Marino Mikaele-Tu'u",
+     "starter": false,
+     "team": "Highlanders",
+     "tries": 0
+    },
+    "matt faessler": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Matt Faessler",
+     "starter": false,
+     "team": "Queensland Reds",
+     "tries": 0
+    },
+    "matt whaanga": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Matt Whaanga",
+     "starter": false,
+     "team": "Highlanders",
+     "tries": 0
+    },
+    "max hicks": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Max Hicks",
+     "starter": false,
+     "team": "Highlanders",
+     "tries": 0
+    },
+    "mitchell hunt": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Mitchell Hunt",
+     "starter": false,
+     "team": "Highlanders",
+     "tries": 0
+    },
+    "pari pari parkinson": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Pari Pari Parkinson",
+     "starter": false,
+     "team": "Highlanders",
+     "tries": 0
+    },
+    "peni ravai": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Peni Ravai",
+     "starter": false,
+     "team": "Queensland Reds",
+     "tries": 0
+    },
+    "rhys marshall": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Rhys Marshall",
+     "starter": false,
+     "team": "Highlanders",
+     "tries": 0
+    },
+    "richie asiata": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Richie Asiata",
+     "starter": false,
+     "team": "Queensland Reds",
+     "tries": 0
+    },
+    "sam gilbert": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Sam Gilbert",
+     "starter": false,
+     "team": "Highlanders",
+     "tries": 0
+    },
+    "saula mau": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Saula Ma'u",
+     "starter": false,
+     "team": "Highlanders",
+     "tries": 1
+    },
+    "scott gregory": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Scott Gregory",
+     "starter": false,
+     "team": "Highlanders",
+     "tries": 0
+    },
+    "sean withy": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Sean Withy",
+     "starter": false,
+     "team": "Highlanders",
+     "tries": 0
+    },
+    "sef faagase": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Sef Fa'agase",
+     "starter": false,
+     "team": "Queensland Reds",
+     "tries": 0
+    },
+    "seru uru": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Seru Uru",
+     "starter": false,
+     "team": "Queensland Reds",
+     "tries": 0
+    },
+    "shannon frizell": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Shannon Frizell",
+     "starter": false,
+     "team": "Highlanders",
+     "tries": 0
+    },
+    "suliasi vunivalu": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Suliasi Vunivalu",
+     "starter": false,
+     "team": "Queensland Reds",
+     "tries": 1
+    },
+    "tate mcdermott": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Tate McDermott",
+     "starter": false,
+     "team": "Queensland Reds",
+     "tries": 0
+    },
+    "thomas umaga jensen": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Thomas Umaga-Jensen",
+     "starter": false,
+     "team": "Highlanders",
+     "tries": 0
+    },
+    "tom lynagh": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Tom Lynagh",
+     "starter": false,
+     "team": "Queensland Reds",
+     "tries": 0
+    },
+    "zane nonggorr": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Zane Nonggorr",
+     "starter": false,
+     "team": "Queensland Reds",
+     "tries": 0
+    }
+   },
+   "type": "Championnat"
+  },
+  "game_tries": 1,
+  "match_date": "2023-05-26",
+  "owner_team": "Highlanders",
+  "scraped_at": "2026-12-07T23:58:18+00:00",
+  "slug": "26-05-2023-highlanders-queensland-reds",
+  "status": "ended",
+  "teams": [
+   "Highlanders",
+   "Queensland Reds"
+  ],
+  "title": "Highlanders - Queensland Reds",
+  "url": "https://mws.com/fr/event/26-05-2023-highlanders-queensland-reds"
+ },
  "26-06-2024-yokohama-canon-eagles-blues": {
   "ended_at": "2024-07-06T09:25:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "match_date": "2024-06-26",
   "owner_team": "Blues",
   "scraped_at": "2026-12-07T22:08:04+00:00",
@@ -40861,7 +47576,7 @@
  },
  "26-07-2025-wallabies-the-british-irish-lions": {
   "ended_at": "2025-08-02T11:09:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2025-07-26",
   "owner_team": "The British & Irish Lions",
   "scraped_at": "2026-12-07T21:40:39+00:00",
@@ -40876,7 +47591,7 @@
  },
  "26-09-2025-asm-clermont-auvergne-section-paloise-match-balls": {
   "ended_at": "2025-10-04T13:10:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2025-09-26",
   "owner_team": "ASM Clermont Auvergne",
   "scraped_at": "2026-12-07T21:40:19+00:00",
@@ -41297,7 +48012,7 @@
  },
  "26-12-2024-ospreys-scarlets": {
   "ended_at": "2025-01-19T15:04:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2024-12-26",
   "owner_team": "Ospreys",
   "scraped_at": "2026-12-07T21:44:03+00:00",
@@ -42124,7 +48839,7 @@
  },
  "27-02-2025-asm-clermont-auvergne-leinster-rugby": {
   "ended_at": "2025-03-15T14:11:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2025-02-27",
   "owner_team": "ASM Clermont Auvergne",
   "scraped_at": "2026-12-07T21:43:18+00:00",
@@ -42136,6 +48851,36 @@
   ],
   "title": "ASM Clermont Auvergne - Leinster Rugby",
   "url": "https://mws.com/fr/event/27-02-2025-asm-clermont-auvergne-leinster-rugby"
+ },
+ "27-05-2023-ospreys-montpellier-herault-rugby": {
+  "ended_at": "2023-06-03T15:14:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-05-27",
+  "owner_team": "Ospreys",
+  "scraped_at": "2026-12-07T23:58:28+00:00",
+  "slug": "27-05-2023-ospreys-montpellier-herault-rugby",
+  "status": "ended",
+  "teams": [
+   "Ospreys",
+   "Montpellier Hérault Rugby"
+  ],
+  "title": "Ospreys - Montpellier Hérault Rugby",
+  "url": "https://mws.com/fr/event/27-05-2023-ospreys-montpellier-herault-rugby"
+ },
+ "27-05-2023-oyonnax-rugby-fc-grenoble-rugby": {
+  "ended_at": "2023-06-04T15:22:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-05-27",
+  "owner_team": "Oyonnax Rugby",
+  "scraped_at": "2026-12-07T23:58:23+00:00",
+  "slug": "27-05-2023-oyonnax-rugby-fc-grenoble-rugby",
+  "status": "ended",
+  "teams": [
+   "Oyonnax Rugby",
+   "FC Grenoble Rugby"
+  ],
+  "title": "Oyonnax Rugby - FC Grenoble Rugby",
+  "url": "https://mws.com/fr/event/27-05-2023-oyonnax-rugby-fc-grenoble-rugby"
  },
  "27-05-2026-ospreys-sharks": {
   "ended_at": "2026-05-31T13:07:00+01:00",
@@ -42166,6 +48911,34 @@
   ],
   "title": "Western Force Women - NSW Waratahs Women",
   "url": "https://mws.com/fr/event/27-06-2026-western-force-women-nsw-waratahs-women"
+ },
+ "27-09-2023-rugby-world-cup-special-event": {
+  "ended_at": "2023-10-07T16:04:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-09-27",
+  "scraped_at": "2026-12-07T23:56:14+00:00",
+  "slug": "27-09-2023-rugby-world-cup-special-event",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/27-09-2023-rugby-world-cup-special-event"
+ },
+ "27-10-2023-rugby-world-cup-special-event": {
+  "ended_at": "2023-11-04T16:14:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-10-27",
+  "scraped_at": "2026-12-07T23:54:39+00:00",
+  "slug": "27-10-2023-rugby-world-cup-special-event",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/27-10-2023-rugby-world-cup-special-event"
  },
  "27-12-2025-asm-clermont-auvergne-union-bordeaux-begles": {
   "ended_at": "2026-01-11T15:08:00+01:00",
@@ -45415,6 +52188,19 @@
   "title": "Racing 92 - US Montauban",
   "url": "https://mws.com/fr/event/27-12-2025-racing-92-us-montauban-94"
  },
+ "28": {
+  "ended_at": "2023-09-30T18:14:00+01:00",
+  "game_tries": 1,
+  "scraped_at": "2026-12-07T23:56:48+00:00",
+  "slug": "28",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/28"
+ },
  "28-03-2025-leicester-tigers-saracens": {
   "ended_at": "2025-04-06T13:07:00+01:00",
   "game": {
@@ -46648,6 +53434,20 @@
   "title": "Squad Signed Shirt - 1",
   "url": "https://mws.com/fr/event/28-03-2026-ospreys-vs-connacht-rugby"
  },
+ "28-09-2023-rugby-world-cup-special-event": {
+  "ended_at": "2023-10-07T12:40:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-09-28",
+  "scraped_at": "2026-12-07T23:56:26+00:00",
+  "slug": "28-09-2023-rugby-world-cup-special-event",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/28-09-2023-rugby-world-cup-special-event"
+ },
  "28-09-2024-harlequins-newcastle-falcons": {
   "ended_at": "2024-10-05T15:37:00+01:00",
   "game": {
@@ -47056,7 +53856,7 @@
  },
  "28-09-2024-stade-francais-rc-toulonnais": {
   "ended_at": "2024-10-05T15:35:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "match_date": "2024-09-28",
   "owner_team": "Stade Français",
   "scraped_at": "2026-12-07T22:07:38+00:00",
@@ -47068,6 +53868,426 @@
   ],
   "title": "Stade Français - RC Toulonnais",
   "url": "https://mws.com/fr/event/28-09-2024-stade-francais-rc-toulonnais"
+ },
+ "28-10-2023-ospreys-zebre": {
+  "ended_at": "2023-11-09T15:14:00+01:00",
+  "game": {
+   "competitors": [
+    {
+     "home": true,
+     "score": "34",
+     "team": "Ospreys",
+     "winner": true
+    },
+    {
+     "home": false,
+     "score": "31",
+     "team": "Zebre",
+     "winner": false
+    }
+   ],
+   "date": "2023-10-28T12:00Z",
+   "espn_id": "597934",
+   "league": "United Rugby Championship",
+   "notes": "",
+   "players": {
+    "alessandro fusco": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Alessandro Fusco",
+     "starter": false,
+     "team": "Zebre",
+     "tries": 0
+    },
+    "andrea zambonin": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Andrea Zambonin",
+     "starter": false,
+     "team": "Zebre",
+     "tries": 0
+    },
+    "bautista stavile": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Bautista Stavile",
+     "starter": false,
+     "team": "Zebre",
+     "tries": 0
+    },
+    "david sisi": {
+     "captain": false,
+     "jersey": "4",
+     "name": "David Sisi",
+     "starter": false,
+     "team": "Zebre",
+     "tries": 0
+    },
+    "dom morris": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Dom Morris",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "dylan de leeuw": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Dylan De Leeuw",
+     "starter": false,
+     "team": "Zebre",
+     "tries": 0
+    },
+    "enrico lucchin": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Enrico Lucchin",
+     "starter": false,
+     "team": "Zebre",
+     "tries": 0
+    },
+    "ethan lewis": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Ethan Lewis",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "franco smith": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Franco Smith",
+     "starter": false,
+     "team": "Zebre",
+     "tries": 0
+    },
+    "garyn phillips": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Garyn Phillips",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "geronimo prisciantelli": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Geronimo Prisciantelli",
+     "starter": false,
+     "team": "Zebre",
+     "tries": 0
+    },
+    "giacomo ferrari": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Giacomo Ferrari",
+     "starter": false,
+     "team": "Zebre",
+     "tries": 0
+    },
+    "giovanni licata": {
+     "captain": true,
+     "jersey": "8",
+     "name": "Giovanni Licata",
+     "starter": false,
+     "team": "Zebre",
+     "tries": 0
+    },
+    "giovanni montemauri": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Giovanni Montemauri",
+     "starter": false,
+     "team": "Zebre",
+     "tries": 0
+    },
+    "gonzalo garcia": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Gonzalo Garcia",
+     "starter": false,
+     "team": "Zebre",
+     "tries": 0
+    },
+    "guido volpi": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Guido Volpi",
+     "starter": false,
+     "team": "Zebre",
+     "tries": 0
+    },
+    "harri deaves": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Harri Deaves",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "huw sutton": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Huw Sutton",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "ion neculai": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Ion Neculai",
+     "starter": false,
+     "team": "Zebre",
+     "tries": 0
+    },
+    "jack walsh": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Jack Walsh",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "james fender": {
+     "captain": false,
+     "jersey": "19",
+     "name": "James Fender",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "james ratti": {
+     "captain": false,
+     "jersey": "6",
+     "name": "James Ratti",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "juan pitinari": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Juan Pitinari",
+     "starter": false,
+     "team": "Zebre",
+     "tries": 0
+    },
+    "justin tipuric": {
+     "captain": true,
+     "jersey": "7",
+     "name": "Justin Tipuric",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "keiran williams": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Keiran Williams",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "lewis lloyd": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Lewis Lloyd",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "lorenzo pani": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Lorenzo Pani",
+     "starter": false,
+     "team": "Zebre",
+     "tries": 0
+    },
+    "luca bigi": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Luca Bigi",
+     "starter": false,
+     "team": "Zebre",
+     "tries": 1
+    },
+    "luca rizzoli": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Luca Rizzoli",
+     "starter": false,
+     "team": "Zebre",
+     "tries": 0
+    },
+    "luke davies": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Luke Davies",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "luke morgan": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Luke Morgan",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "marco manfredi": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Marco Manfredi",
+     "starter": false,
+     "team": "Zebre",
+     "tries": 0
+    },
+    "matt protheroe": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Matt Protheroe",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 1
+    },
+    "max nagy": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Max Nagy",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 1
+    },
+    "morgan morris": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Morgan Morris",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "nicky smith": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Nicky Smith",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 1
+    },
+    "owen watkin": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Owen Watkin",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "owen williams": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Owen Williams",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "paolo buonfiglio": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Paolo Buonfiglio",
+     "starter": false,
+     "team": "Zebre",
+     "tries": 0
+    },
+    "pierre bruno": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Pierre Bruno",
+     "starter": false,
+     "team": "Zebre",
+     "tries": 0
+    },
+    "reuben morgan williams": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Reuben Morgan-Williams",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 1
+    },
+    "rhys davies": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Rhys Davies",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "rhys henry": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Rhys Henry",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    },
+    "scott gregory": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Scott Gregory",
+     "starter": false,
+     "team": "Zebre",
+     "tries": 2
+    },
+    "simone gesi": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Simone Gesi",
+     "starter": false,
+     "team": "Zebre",
+     "tries": 2
+    },
+    "tom botha": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Tom Botha",
+     "starter": false,
+     "team": "Ospreys",
+     "tries": 0
+    }
+   },
+   "type": "Test-match"
+  },
+  "game_tries": 1,
+  "match_date": "2023-10-28",
+  "owner_team": "Ospreys",
+  "scraped_at": "2026-12-07T23:54:31+00:00",
+  "slug": "28-10-2023-ospreys-zebre",
+  "status": "ended",
+  "teams": [
+   "Ospreys",
+   "Zebre"
+  ],
+  "title": "Ospreys - Zebre",
+  "url": "https://mws.com/fr/event/28-10-2023-ospreys-zebre"
+ },
+ "28-10-2023-rugby-world-cup-special-event": {
+  "ended_at": "2023-11-05T14:43:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-10-28",
+  "scraped_at": "2026-12-07T23:54:35+00:00",
+  "slug": "28-10-2023-rugby-world-cup-special-event",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/28-10-2023-rugby-world-cup-special-event"
  },
  "28-11-2025-asm-clermont-auvergne-stade-francais": {
   "ended_at": "2025-12-11T20:09:00+01:00",
@@ -47476,7 +54696,7 @@
   "url": "https://mws.com/fr/event/28-11-2025-asm-clermont-auvergne-stade-francais"
  },
  "28-11-2026-asm-clermont-auvergne-rc-toulonnais": {
-  "end_estimate": "2026-12-09T17:05:00+00:00",
+  "end_estimate": "2026-12-09T17:53:00+00:00",
   "game": {
    "competitors": [
     {
@@ -47871,7 +55091,7 @@
   "game_tries": 1,
   "match_date": "2026-11-28",
   "owner_team": "ASM Clermont Auvergne",
-  "scraped_at": "2026-12-07T22:05:12+00:00",
+  "scraped_at": "2026-12-07T23:53:17+00:00",
   "slug": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "status": "live",
   "teams": [
@@ -55191,7 +62411,7 @@
  },
  "29-04-2025-northampton-saints-asm-clermont-auvergne": {
   "ended_at": "2025-05-07T19:42:00+01:00",
-  "game_tries": 2,
+  "game_tries": 3,
   "match_date": "2025-04-29",
   "owner_team": "ASM Clermont Auvergne",
   "scraped_at": "2026-12-07T21:42:12+00:00",
@@ -55609,6 +62829,20 @@
   ],
   "title": "Queensland Reds - Fijian Drua",
   "url": "https://mws.com/fr/event/29-05-2026-queensland-reds-fijian-drua"
+ },
+ "29-09-2023-rugby-world-cup-special-event": {
+  "ended_at": "2023-10-07T13:47:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-09-29",
+  "scraped_at": "2026-12-07T23:56:18+00:00",
+  "slug": "29-09-2023-rugby-world-cup-special-event",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/29-09-2023-rugby-world-cup-special-event"
  },
  "29-11-2026-france-rugby-south-african-rugby-62": {
   "end_estimate": "2026-12-06T14:20:00+00:00",
@@ -61294,9 +68528,38 @@
   "title": "Western Force - The British & Irish Lions",
   "url": "https://mws.com/fr/event/30-06-2025-western-force-the-british-irish-lions"
  },
+ "30-09-2023-gloucester-barbarian-fc": {
+  "ended_at": "2023-10-07T16:53:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-09-30",
+  "owner_team": "Gloucester Rugby",
+  "scraped_at": "2026-12-07T23:56:07+00:00",
+  "slug": "30-09-2023-gloucester-barbarian-fc",
+  "status": "ended",
+  "teams": [
+   "Gloucester Rugby",
+   "Barbarian FC"
+  ],
+  "title": "Gloucester Rugby - Barbarian FC",
+  "url": "https://mws.com/fr/event/30-09-2023-gloucester-barbarian-fc"
+ },
+ "30-09-2023-rugby-world-cup-special-event": {
+  "ended_at": "2023-10-07T11:57:00+01:00",
+  "game_tries": 1,
+  "match_date": "2023-09-30",
+  "scraped_at": "2026-12-07T23:56:37+00:00",
+  "slug": "30-09-2023-rugby-world-cup-special-event",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/30-09-2023-rugby-world-cup-special-event"
+ },
  "30-11-2024-france-japan": {
   "ended_at": "2024-12-07T15:11:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "match_date": "2024-11-30",
   "owner_team": "France Rugby",
   "scraped_at": "2026-12-07T22:06:18+00:00",
@@ -65775,6 +73038,19 @@
   "title": "Stade Toulousain - Stade Rochelais",
   "url": "https://mws.com/fr/event/30-12-2023-stade-toulousain-stade-rochelais"
  },
+ "31": {
+  "ended_at": "2023-10-07T16:13:00+01:00",
+  "game_tries": 1,
+  "scraped_at": "2026-12-07T23:56:11+00:00",
+  "slug": "31",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/31"
+ },
  "31-01-2025-france-wales": {
   "ended_at": "2025-02-08T13:05:00+01:00",
   "game": {
@@ -67006,9 +74282,189 @@
   "title": "Northampton Saints - Gloucester Rugby",
   "url": "https://mws.com/fr/event/31-10-2026-northampton-saints-gloucester-rugby"
  },
+ "35-53": {
+  "ended_at": "2023-09-16T12:45:00+01:00",
+  "game_tries": 1,
+  "scraped_at": "2026-12-07T23:57:55+00:00",
+  "slug": "35-53",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/35-53"
+ },
+ "38": {
+  "ended_at": "2023-10-07T12:19:00+01:00",
+  "game_tries": 1,
+  "scraped_at": "2026-12-07T23:56:30+00:00",
+  "slug": "38",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/38"
+ },
+ "46": {
+  "ended_at": "2023-09-30T12:19:00+01:00",
+  "game_tries": 1,
+  "scraped_at": "2026-12-07T23:57:07+00:00",
+  "slug": "46",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/46"
+ },
+ "50": {
+  "ended_at": "2023-09-30T16:39:00+01:00",
+  "game_tries": 1,
+  "scraped_at": "2026-12-07T23:56:55+00:00",
+  "slug": "50",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/50"
+ },
+ "52": {
+  "ended_at": "2023-09-23T13:18:00+01:00",
+  "game_tries": 1,
+  "scraped_at": "2026-12-07T23:57:21+00:00",
+  "slug": "52",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/52"
+ },
+ "63": {
+  "ended_at": "2023-09-16T12:27:00+01:00",
+  "game_tries": 1,
+  "scraped_at": "2026-12-07T23:57:59+00:00",
+  "slug": "63",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/63"
+ },
+ "64": {
+  "ended_at": "2023-09-16T16:00:00+01:00",
+  "game_tries": 1,
+  "scraped_at": "2026-12-07T23:57:48+00:00",
+  "slug": "64",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/64"
+ },
+ "66": {
+  "ended_at": "2023-09-16T16:00:00+01:00",
+  "game_tries": 1,
+  "scraped_at": "2026-12-07T23:57:51+00:00",
+  "slug": "66",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/66"
+ },
+ "68": {
+  "ended_at": "2023-09-23T12:00:00+01:00",
+  "game_tries": 1,
+  "scraped_at": "2026-12-07T23:57:32+00:00",
+  "slug": "68",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/68"
+ },
+ "79": {
+  "ended_at": "2023-10-07T12:12:00+01:00",
+  "game_tries": 1,
+  "scraped_at": "2026-12-07T23:56:34+00:00",
+  "slug": "79",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/79"
+ },
+ "australia-v-fiji": {
+  "ended_at": "2023-09-23T12:00:00+01:00",
+  "game_tries": 1,
+  "scraped_at": "2026-12-07T23:57:36+00:00",
+  "slug": "australia-v-fiji",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "1"
+  ],
+  "title": "Official Match Ball - 1",
+  "url": "https://mws.com/fr/event/australia-v-fiji"
+ },
+ "blues-shirts-of-20222023": {
+  "ended_at": "2023-10-21T09:20:00+01:00",
+  "scraped_at": "2026-12-07T23:55:25+00:00",
+  "slug": "blues-shirts-of-20222023",
+  "status": "ended",
+  "teams": [
+   "blues-shirts-of-20222023"
+  ],
+  "title": "blues-shirts-of-20222023",
+  "url": "https://mws.com/fr/event/blues-shirts-of-20222023"
+ },
+ "england-v-japan": {
+  "ended_at": "2023-09-23T16:00:00+01:00",
+  "game_tries": 1,
+  "scraped_at": "2026-12-07T23:57:17+00:00",
+  "slug": "england-v-japan",
+  "status": "ended",
+  "teams": [
+   "Official Match Ball",
+   "2"
+  ],
+  "title": "Official Match Ball - 2",
+  "url": "https://mws.com/fr/event/england-v-japan"
+ },
+ "hurricanes-moana-pasifika": {
+  "ended_at": "2023-06-02T10:33:00+01:00",
+  "game_tries": 1,
+  "scraped_at": "2026-12-07T23:58:32+00:00",
+  "slug": "hurricanes-moana-pasifika",
+  "status": "ended",
+  "teams": [
+   "Hurricanes",
+   "Moana Pasifika"
+  ],
+  "title": "Hurricanes - Moana Pasifika",
+  "url": "https://mws.com/fr/event/hurricanes-moana-pasifika"
+ },
  "queensland-reds-anzac": {
   "ended_at": "2024-05-04T12:10:00+01:00",
-  "game_tries": 1,
+  "game_tries": 2,
   "owner_team": "Queensland Reds",
   "scraped_at": "2026-12-07T22:08:56+00:00",
   "slug": "queensland-reds-anzac",
