@@ -470,7 +470,7 @@ function priceChart(el, sales) {
 function viewPlayer(pid) {
   if (!D.byPlayer[pid]) { $("#app").innerHTML = `<div class="card empty">Joueur introuvable. <a href="#/joueurs">Retour à la liste</a></div>`; return; }
   const sum = playerSummary(pid), p = sum.p, sc = score(pid), src = p.sources || {};
-  const srcLinks = Object.entries({wikipedia_en:"Wikipedia (en)", wikipedia_fr:"Wikipedia (fr)", wikidata:"Wikidata", rugbypass:"RugbyPass"})
+  const srcLinks = Object.entries({wikipedia_en:"Wikipedia (en)", wikipedia_fr:"Wikipedia (fr)", wikidata:"Wikidata", allrugby:"allrugby", rugbypass:"RugbyPass"})
     .filter(([k]) => src[k]).map(([k, l]) => `<a href="${esc(src[k])}" target="_blank" rel="noopener">${l}</a>`).join(" · ") || '<span class="faint">aucune source trouvée</span>';
   const yn = v => v == null ? '<span class="faint">?</span>' : v ? "Oui" : "Non";
   const sales = (D.byPlayer[pid] || []).slice().reverse();
@@ -492,6 +492,8 @@ function viewPlayer(pid) {
     <div class="two">
       <section class="card pad"><h2>Évolution du prix</h2><div class="chart" id="ch"></div></section>
       <section class="card pad"><h2>Profil</h2><div class="kv">
+        ${p.position ? `<div class="k">Poste</div><div>${esc(p.position)}${p.age ? ` <span class="faint">· ${p.age} ans</span>` : ""}</div>` : ""}
+        ${p.nationality ? `<div class="k">Nationalité</div><div>${esc(p.nationality)}</div>` : ""}
         <div class="k">Sélections</div><div>${p.caps ?? '<span class="faint">?</span>'}</div>
         <div class="k">Palmarès</div><div>${p.honours != null ? plural(p.honours, "titre") : '<span class="faint">?</span>'}</div>
         <div class="k">Saisons au club</div><div>${p.years_at_club ?? '<span class="faint">?</span>'}${p.club_since ? ` <span class="faint">depuis ${p.club_since}</span>` : ""}</div>
