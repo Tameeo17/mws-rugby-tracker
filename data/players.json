@@ -20,6 +20,52 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "1-james-cronin": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "1. James Cronin",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Leicester Tigers",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:34:59+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "10-handre-pollard": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "10. Handré Pollard",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Leicester Tigers",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:35:02+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "100e-apparition": {
   "caps": null,
   "caps_by_source": {},
@@ -41,6 +87,144 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "11-ollie-hassell-collins": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "11. Ollie Hassell-Collins",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Leicester Tigers",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:35:32+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "12-dan-kelly": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "12. Dan Kelly",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Leicester Tigers",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:35:04+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "13-matt-scott": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "13. Matt Scott",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Leicester Tigers",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:35:07+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "14-harry-simmons": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "14. Harry Simmons",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Leicester Tigers",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:35:09+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "15-freddie-steward": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "15. Freddie Steward",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Leicester Tigers",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:35:12+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "2-julian-montoya": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "2. Julián Montoya",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Leicester Tigers",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:35:14+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "200th-appearance": {
   "caps": null,
   "caps_by_source": {},
@@ -59,6 +243,144 @@
   "team": "Harlequins",
   "trained_at_club": null,
   "updated_at": "2026-12-07T21:01:50+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "3-joe-heyes": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "3. Joe Heyes",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Leicester Tigers",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:35:17+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "4-harry-wells": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "4. Harry Wells",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Leicester Tigers",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:35:19+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "5-ollie-chessom": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "5. Ollie Chessom",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Leicester Tigers",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:35:22+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "6-handro-liebenberg": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "6. Handro Liebenberg",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Leicester Tigers",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:35:24+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "8-jasper-wiese": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "8. Jasper Wiese",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Leicester Tigers",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:35:27+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "9-tom-whiteley": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "9. Tom Whiteley",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Leicester Tigers",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:35:29+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -1287,6 +1609,156 @@
    }
   }
  },
+ "akira-ioane": {
+  "age": 31,
+  "caps": 37,
+  "caps_by_source": {
+   "allrugby": 23,
+   "wikipedia_en": 37
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2014,
+  "clubs": [
+   {
+    "club": "Blues",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2014
+   },
+   {
+    "club": "Auckland",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Blues",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Auckland",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Blues",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Auckland",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Blues",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Auckland",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Blues",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Auckland",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Blues",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Auckland",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Blues",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Auckland",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Blues",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Auckland",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Hanazono Kintetsu Liners",
+    "end": null,
+    "source": "allrugby",
+    "start": 2024
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 7,
+  "honours_by_source": {
+   "wikipedia_fr": 7
+  },
+  "name": "Akira Ioane",
+  "national_team": "Māori All Blacks",
+  "nationality": "Nouvelle-Zélande",
+  "overridden": [],
+  "position": "3ème ligne",
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/akira-ioane-6035.html",
+   "rugbypass": "https://www.rugbypass.com/players/akira-ioane/",
+   "wikidata": "https://www.wikidata.org/wiki/Q19665314",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Akira_Ioane",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Akira_Ioane"
+  },
+  "team": "Blues",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:41:49+00:00",
+  "years_at_club": 12.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2014,
+    "years": 12.0
+   },
+   "wikipedia_en": {
+    "since": 2015,
+    "years": 9.0
+   }
+  }
+ },
  "alapeta-nguamo-western-force-women": {
   "caps": null,
   "caps_by_source": {},
@@ -1307,6 +1779,72 @@
   "updated_at": "2026-12-07T21:00:01+00:00",
   "years_at_club": null,
   "years_by_source": {}
+ },
+ "alban-placines": {
+  "age": null,
+  "caps": 0,
+  "caps_by_source": {
+   "allrugby": 0
+  },
+  "captain": true,
+  "captain_matches": 0,
+  "captain_text": true,
+  "club_since": 2018,
+  "clubs": [
+   {
+    "club": "Section Paloise Béarn Pyrénées",
+    "end": 2010,
+    "source": "allrugby",
+    "start": 2003
+   },
+   {
+    "club": "Biarritz Olympique Pays Basque",
+    "end": 2018,
+    "source": "allrugby",
+    "start": 2010
+   },
+   {
+    "club": "Stade Toulousain",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2018
+   },
+   {
+    "club": "Biarritz Olympique Pays Basque",
+    "end": null,
+    "source": "allrugby",
+    "start": 2025
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 1,
+  "honours_by_source": {
+   "wikipedia_fr": 1
+  },
+  "name": "Alban Placines",
+  "national_team": null,
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/alban-placines-1405.html",
+   "rugbypass": "https://www.rugbypass.com/players/alban-placines/",
+   "wikidata": "https://www.wikidata.org/wiki/Q39072880",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Alban_Placines"
+  },
+  "team": "Stade Toulousain",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:31:36+00:00",
+  "years_at_club": 7.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2018,
+    "years": 7.0
+   }
+  }
  },
  "alban-roussel": {
   "caps": null,
@@ -1994,6 +2532,54 @@
    "wikipedia_en": {
     "since": 2022,
     "years": 5.0
+   }
+  }
+ },
+ "alexsandre-kuntelia": {
+  "caps": 2,
+  "caps_by_source": {
+   "wikipedia_en": 2
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2021,
+  "clubs": [
+   {
+    "apps": 2,
+    "club": "Lelo Saracens",
+    "end": 2021,
+    "source": "wikipedia-en",
+    "start": 2020
+   },
+   {
+    "apps": 7,
+    "club": "La Rochelle",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2021
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Alexsandre Kuntelia",
+  "national_team": "Georgia",
+  "overridden": [],
+  "schema": 3,
+  "sources": {
+   "wikidata": "https://www.wikidata.org/wiki/Q116984568",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Alexsandre_Kuntelia"
+  },
+  "team": "Stade Rochelais",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:31:44+00:00",
+  "years_at_club": 6.0,
+  "years_by_source": {
+   "wikipedia_en": {
+    "since": 2021,
+    "years": 6.0
    }
   }
  },
@@ -3719,6 +4305,158 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "anton-segner": {
+  "age": 25,
+  "caps": 7,
+  "caps_by_source": {
+   "allrugby": 7,
+   "wikipedia_en": 7
+  },
+  "captain": true,
+  "captain_matches": 0,
+  "captain_text": true,
+  "club_since": 2021,
+  "clubs": [
+   {
+    "club": "Tasman Mako",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Blues",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Tasman Mako",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Blues",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Tasman Mako",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Blues",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Tasman Mako",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Blues",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Tasman Mako",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Blues",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Auckland",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Blues",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Auckland",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Blues",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Auckland",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Blues",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Auckland",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Blues",
+    "end": null,
+    "source": "allrugby",
+    "start": 2025
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 6,
+  "honours_by_source": {
+   "wikipedia_fr": 6
+  },
+  "name": "Anton Segner",
+  "national_team": "New Zealand",
+  "nationality": "Nouvelle-Zélande",
+  "overridden": [],
+  "position": "3ème ligne",
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/anton-segner-12460.html",
+   "rugbypass": "https://www.rugbypass.com/players/anton-segner/",
+   "wikidata": "https://www.wikidata.org/wiki/Q98926214",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Anton_Segner",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Anton_Segner"
+  },
+  "team": "Blues",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:42:25+00:00",
+  "years_at_club": 10.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2021,
+    "years": 10.0
+   }
+  }
+ },
  "aoife-wafer": {
   "caps": null,
   "caps_by_source": {},
@@ -4982,6 +5720,303 @@
    }
   }
  },
+ "babalwa-latsha": {
+  "caps": 40,
+  "caps_by_source": {
+   "wikipedia_en": 40
+  },
+  "captain": true,
+  "captain_matches": 0,
+  "captain_text": true,
+  "club_since": 2023,
+  "clubs": [
+   {
+    "apps": null,
+    "club": "Western Province",
+    "end": 2019,
+    "source": "wikipedia-en",
+    "start": 2016
+   },
+   {
+    "apps": null,
+    "club": "Eibar RT",
+    "end": 2020,
+    "source": "wikipedia-en",
+    "start": 2020
+   },
+   {
+    "apps": null,
+    "club": "Western Province",
+    "end": 2022,
+    "source": "wikipedia-en",
+    "start": 2021
+   },
+   {
+    "apps": 29,
+    "club": "Harlequins",
+    "end": 2025,
+    "source": "wikipedia-en",
+    "start": 2023
+   },
+   {
+    "apps": null,
+    "club": "Western Province",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2026
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 4,
+  "honours_by_source": {
+   "wikipedia_fr": 4
+  },
+  "name": "Babalwa Latsha",
+  "national_team": "",
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/babalwa-latsha/",
+   "wikidata": "https://www.wikidata.org/wiki/Q94939430",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Babalwa_Latsha",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Babalwa_Latsha"
+  },
+  "team": "Harlequins W",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:41:00+00:00",
+  "years_at_club": 2.0,
+  "years_by_source": {
+   "wikidata": {
+    "since": 2023,
+    "years": 2.0
+   },
+   "wikipedia_en": {
+    "since": 2023,
+    "years": 2.0
+   }
+  }
+ },
+ "bailyn-sullivan": {
+  "age": null,
+  "caps": 7,
+  "caps_by_source": {
+   "allrugby": 0,
+   "wikipedia_en": 7
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2021,
+  "clubs": [
+   {
+    "club": "Chiefs",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2017
+   },
+   {
+    "club": "Waikato Mooloos",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Chiefs",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Waikato Mooloos",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Chiefs",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Waikato Mooloos",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Chiefs",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Waikato Mooloos",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Waikato Mooloos",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Waikato Mooloos",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Waikato Mooloos",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Waikato Mooloos",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Waikato Mooloos",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Waikato Mooloos",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Waikato Mooloos",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Waikato Mooloos",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Hawke's Bay Magpies",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Hurricanes",
+    "end": null,
+    "source": "allrugby",
+    "start": 2026
+   },
+   {
+    "club": "Hawke's Bay Magpies",
+    "end": null,
+    "source": "allrugby",
+    "start": 2026
+   },
+   {
+    "club": "Kubota Spears Funabashi Tokyo-Bay",
+    "end": null,
+    "source": "allrugby",
+    "start": 2026
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Bailyn Sullivan",
+  "national_team": "Māori All Blacks",
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/bailyn-sullivan-6842.html",
+   "rugbypass": "https://www.rugbypass.com/players/bailyn-sullivan/",
+   "wikidata": "https://www.wikidata.org/wiki/Q51128813",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Bailyn_Sullivan"
+  },
+  "team": "Hurricanes",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:39:00+00:00",
+  "years_at_club": 10.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2021,
+    "years": 10.0
+   },
+   "wikipedia_en": {
+    "since": 2022,
+    "years": 4.0
+   }
+  }
+ },
  "baptiste-cope": {
   "caps": null,
   "caps_by_source": {},
@@ -5668,6 +6703,85 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "bastien-vergnes-taillefer": {
+  "age": 29,
+  "caps": 1,
+  "caps_by_source": {
+   "allrugby": 1,
+   "wikipedia_en": 1
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2021,
+  "clubs": [
+   {
+    "club": "Roques Olympique Club",
+    "end": 2005,
+    "source": "allrugby",
+    "start": 2004
+   },
+   {
+    "club": "Sport Athlétique Auterivain XV",
+    "end": 2012,
+    "source": "allrugby",
+    "start": 2007
+   },
+   {
+    "club": "US Colomiers",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2012
+   },
+   {
+    "club": "Union Bordeaux-Bègles",
+    "end": null,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Section Paloise Béarn Pyrénées",
+    "end": null,
+    "source": "allrugby",
+    "start": 2026
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 2,
+  "honours_by_source": {
+   "wikipedia_en": 1,
+   "wikipedia_fr": 2
+  },
+  "name": "Bastien Vergnes Taillefer",
+  "national_team": "France",
+  "nationality": "France",
+  "overridden": [],
+  "position": "3ème ligne",
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/bastien-vergnes-taillefer-7192.html",
+   "rugbypass": "https://www.rugbypass.com/players/bastien-vergnes-taillefer/",
+   "wikidata": "https://www.wikidata.org/wiki/Q108587038",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Bastien_Vergnes-Taillefer",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bastien_Vergnes-Taillefer"
+  },
+  "team": "Union Bordeaux Bègles",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:30:13+00:00",
+  "years_at_club": 6.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2021,
+    "years": 6.0
+   },
+   "wikipedia_en": {
+    "since": 2021,
+    "years": 6.0
+   }
+  }
+ },
  "bautista-delguy": {
   "caps": null,
   "caps_by_source": {},
@@ -5769,6 +6883,32 @@
   "team": "Western Force",
   "trained_at_club": false,
   "updated_at": "2026-12-07T20:58:45+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "beard": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Beard",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {
+   "wikidata": "https://www.wikidata.org/wiki/Q410155",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Beard"
+  },
+  "team": "Harlequins",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:37:48+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -6059,6 +7199,124 @@
    "wikipedia_en": {
     "since": 2023,
     "years": 1.0
+   }
+  }
+ },
+ "ben-grant": {
+  "age": null,
+  "caps": 0,
+  "caps_by_source": {
+   "allrugby": 0
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2023,
+  "clubs": [
+   {
+    "club": "Perth Spirit",
+    "end": 2017,
+    "source": "allrugby",
+    "start": 2016
+   },
+   {
+    "club": "Western Force",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2018
+   },
+   {
+    "club": "Queensland Reds",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "San Diego Legion",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "North Harbour",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "San Diego Legion",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "North Harbour",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "North Harbour",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "North Harbour",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "New South Wales Waratahs",
+    "end": null,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "sans club",
+    "end": null,
+    "source": "allrugby",
+    "start": 2026
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Ben Grant",
+  "national_team": "",
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/ben-grant-11150.html",
+   "rugbypass": "https://www.rugbypass.com/players/ben-grant/",
+   "wikidata": "https://www.wikidata.org/wiki/Q96314607",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Ben_Grant_(rugby_union)"
+  },
+  "team": "Hurricanes",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:39:09+00:00",
+  "years_at_club": 2.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2023,
+    "years": 2.0
    }
   }
  },
@@ -6435,6 +7693,29 @@
    }
   }
  },
+ "ben-warren-ospreys": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Ben Warren | Ospreys",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-uk-premiership-championship",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:36:28+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "ben-white": {
   "caps": null,
   "caps_by_source": {},
@@ -6702,6 +7983,32 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "benjamin-nouata-lupe-tapuai": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Benjamin Nouata Lupe Tapuai",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {
+   "wikidata": "https://www.wikidata.org/wiki/Q4886543",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Ben_Tapuai"
+  },
+  "team": "Union Bordeaux Bègles",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:30:26+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "benjamin-tameifuna": {
   "caps": null,
   "caps_by_source": {},
@@ -6802,6 +8109,32 @@
     "years": 2.0
    }
   }
+ },
+ "benjamin-white": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Benjamin White",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {
+   "wikidata": "https://www.wikidata.org/wiki/Q4889379",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Benjamin_White"
+  },
+  "team": "RC Toulonnais",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:31:47+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
  },
  "beno-obano": {
   "caps": 5,
@@ -7388,6 +8721,29 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "boris-palu-racing-92": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Boris Palu | Racing 92",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-french-top-14",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:36:31+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "brad-shields": {
   "age": 35,
   "caps": 9,
@@ -7825,6 +9181,204 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "brett-cameron": {
+  "age": 30,
+  "caps": 1,
+  "caps_by_source": {
+   "allrugby": 1,
+   "wikipedia_en": 1
+  },
+  "captain": true,
+  "captain_matches": 0,
+  "captain_text": true,
+  "club_since": 2022,
+  "clubs": [
+   {
+    "club": "Crusaders",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2017
+   },
+   {
+    "club": "Canterbury",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Crusaders",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Canterbury",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Crusaders",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Manawatu Turbos",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Crusaders",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Manawatu Turbos",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Kamaishi Seawaves",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Manawatu Turbos",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Kamaishi Seawaves",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Manawatu Turbos",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Manawatu Turbos",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Manawatu Turbos",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Manawatu Turbos",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Manawatu Turbos",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Manawatu Turbos",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Manawatu Turbos",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Hurricanes",
+    "end": null,
+    "source": "allrugby",
+    "start": 2025
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 3,
+  "honours_by_source": {
+   "wikipedia_fr": 3
+  },
+  "name": "Brett Cameron",
+  "national_team": "New Zealand",
+  "nationality": "Nouvelle-Zélande",
+  "overridden": [],
+  "position": "ouverture",
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/brett-cameron-6819.html",
+   "rugbypass": "https://www.rugbypass.com/players/brett-cameron/",
+   "wikidata": "https://www.wikidata.org/wiki/Q51129066",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Brett_Cameron",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Brett_Cameron"
+  },
+  "team": "Hurricanes",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:39:17+00:00",
+  "years_at_club": 8.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2022,
+    "years": 8.0
+   },
+   "wikipedia_en": {
+    "since": 2023,
+    "years": 4.0
+   }
+  }
+ },
  "brian-alainuuese": {
   "caps": null,
   "caps_by_source": {},
@@ -8079,6 +9633,101 @@
     "years": 3.0
    }
   }
+ },
+ "bryce-heem": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [
+   {
+    "apps": 3,
+    "club": "",
+    "end": 2010,
+    "source": "wikipedia-en",
+    "start": 2010
+   },
+   {
+    "apps": 15,
+    "club": "",
+    "end": 2011,
+    "source": "wikipedia-en",
+    "start": 2010
+   },
+   {
+    "apps": 25,
+    "club": "",
+    "end": 2014,
+    "source": "wikipedia-en",
+    "start": 2012
+   },
+   {
+    "apps": 16,
+    "club": "",
+    "end": 2015,
+    "source": "wikipedia-en",
+    "start": 2015
+   },
+   {
+    "apps": 10,
+    "club": "",
+    "end": 2015,
+    "source": "wikipedia-en",
+    "start": 2015
+   },
+   {
+    "apps": 70,
+    "club": "Worcester Warriors",
+    "end": 2019,
+    "source": "wikipedia-en",
+    "start": 2015
+   },
+   {
+    "apps": 26,
+    "club": "Toulon",
+    "end": 2020,
+    "source": "wikipedia-en",
+    "start": 2019
+   },
+   {
+    "apps": 41,
+    "club": "",
+    "end": 2024,
+    "source": "wikipedia-en",
+    "start": 2021
+   },
+   {
+    "apps": 18,
+    "club": "",
+    "end": 2024,
+    "source": "wikipedia-en",
+    "start": 2021
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 1,
+  "honours_by_source": {
+   "wikipedia_fr": 1
+  },
+  "name": "Bryce Heem",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/bryce-heem/",
+   "wikidata": "https://www.wikidata.org/wiki/Q18379237",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Bryce_Heem",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Bryce_Heem"
+  },
+  "team": "Blues",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:41:58+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
  },
  "bryn-bradley": {
   "caps": null,
@@ -8452,6 +10101,29 @@
    }
   }
  },
+ "caleb-tanigtau": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Caleb Tanigtau",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Blues",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:42:34+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "cam-jordan": {
   "caps": null,
   "caps_by_source": {},
@@ -8568,6 +10240,147 @@
   "updated_at": "2026-12-08T09:00:14+00:00",
   "years_at_club": null,
   "years_by_source": {}
+ },
+ "cameron-suafoa": {
+  "age": null,
+  "caps": 1,
+  "caps_by_source": {
+   "allrugby": 0,
+   "wikipedia_en": 1
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2021,
+  "clubs": [
+   {
+    "club": "Auckland",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2018
+   },
+   {
+    "club": "Tasman Mako",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "North Harbour",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Blues",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "North Harbour",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Blues",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "North Harbour",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Blues",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "North Harbour",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Blues",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "North Harbour",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Blues",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "North Harbour",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Blues",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "North Harbour",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Blues",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2024
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Cameron Suafoa",
+  "national_team": "Māori All Blacks",
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/cameron-suafoa-12547.html",
+   "rugbypass": "https://www.rugbypass.com/players/cameron-suafoa/",
+   "wikidata": "https://www.wikidata.org/wiki/Q108241961",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Cameron_Suafoa"
+  },
+  "team": "Blues",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:42:36+00:00",
+  "years_at_club": 7.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2021,
+    "years": 7.0
+   },
+   "wikipedia_en": {
+    "since": 2022,
+    "years": 5.0
+   }
+  }
  },
  "cameron-woki": {
   "caps": null,
@@ -8744,6 +10557,52 @@
   "team": "Gloucester Rugby",
   "trained_at_club": null,
   "updated_at": "2026-12-07T22:21:30+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "caolan-englefield-gloucester": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Caolan Englefield | Gloucester",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-uk-premiership-championship",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:36:34+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "care": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Care",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Harlequins",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:37:51+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -9626,6 +11485,62 @@
   "team": "Gloucester Rugby",
   "trained_at_club": null,
   "updated_at": "2026-12-07T21:53:23+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "chris-hollis": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [
+   {
+    "apps": 8,
+    "club": "",
+    "end": 2020,
+    "source": "wikipedia-en",
+    "start": 2019
+   },
+   {
+    "apps": 15,
+    "club": "",
+    "end": 2022,
+    "source": "wikipedia-en",
+    "start": 2021
+   },
+   {
+    "apps": 0,
+    "club": "",
+    "end": 2022,
+    "source": "wikipedia-en",
+    "start": 2021
+   },
+   {
+    "apps": null,
+    "club": "",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2022
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Chris Hollis",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/chris-hollis/",
+   "wikidata": "https://www.wikidata.org/wiki/Q80633902",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Chris_Hollis"
+  },
+  "team": "Dragons",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:40:36+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -10529,6 +12444,66 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "clement-maynadier": {
+  "age": 38,
+  "caps": 8,
+  "caps_by_source": {
+   "allrugby": 8,
+   "wikipedia_en": 8
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2013,
+  "clubs": [
+   {
+    "club": "Sporting Club Albigeois",
+    "end": 2013,
+    "source": "allrugby",
+    "start": 2004
+   },
+   {
+    "club": "Union Bordeaux-Bègles",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2013
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 1,
+  "honours_by_source": {
+   "wikipedia_fr": 1
+  },
+  "name": "Clement Maynadier",
+  "national_team": "France",
+  "nationality": "France",
+  "overridden": [],
+  "position": "talonneur",
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/clement-maynadier-1189.html",
+   "rugbypass": "https://www.rugbypass.com/players/clement-maynadier/",
+   "wikidata": "https://www.wikidata.org/wiki/Q2980645",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Clément_Maynadier",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Clément_Maynadier"
+  },
+  "team": "Union Bordeaux Bègles",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:30:30+00:00",
+  "years_at_club": 11.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2013,
+    "years": 11.0
+   },
+   "wikipedia_en": {
+    "since": 2013,
+    "years": 11.0
+   }
+  }
+ },
  "clement-mondinat": {
   "caps": null,
   "caps_by_source": {},
@@ -10819,6 +12794,29 @@
     "years": 6.0
    }
   }
+ },
+ "collier": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Collier",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Harlequins",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:37:54+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
  },
  "connor-garden-bachop": {
   "age": null,
@@ -11221,6 +13219,86 @@
    }
   }
  },
+ "corey-baldwin": {
+  "age": null,
+  "caps": 0,
+  "caps_by_source": {
+   "allrugby": 0
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2023,
+  "clubs": [
+   {
+    "club": "Scarlets",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2017
+   },
+   {
+    "club": "Exeter Chiefs",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Scarlets",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Exeter Chiefs",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Scarlets",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Dragons RFC",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2023
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Corey Baldwin",
+  "national_team": null,
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/corey-baldwin-6369.html",
+   "rugbypass": "https://www.rugbypass.com/players/corey-baldwin/",
+   "wikidata": "https://www.wikidata.org/wiki/Q50321982",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Corey_Baldwin"
+  },
+  "team": "Dragons",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:38:33+00:00",
+  "years_at_club": 1.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2023,
+    "years": 1.0
+   },
+   "wikipedia_en": {
+    "since": 2023,
+    "years": 1.0
+   }
+  }
+ },
  "corey-evans": {
   "age": null,
   "caps": 1,
@@ -11460,6 +13538,71 @@
     "since": 2021,
     "years": 3.0
    },
+   "wikipedia_en": {
+    "since": 2021,
+    "years": 3.0
+   }
+  }
+ },
+ "cornell-gerhard-du-preez": {
+  "caps": 9,
+  "caps_by_source": {
+   "wikipedia_en": 9
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2021,
+  "clubs": [
+   {
+    "apps": 105,
+    "club": "Edinburgh",
+    "end": 2018,
+    "source": "wikipedia-en",
+    "start": 2013
+   },
+   {
+    "apps": 31,
+    "club": "Worcester Warriors",
+    "end": 2021,
+    "source": "wikipedia-en",
+    "start": 2018
+   },
+   {
+    "apps": 49,
+    "club": "Toulon",
+    "end": 2024,
+    "source": "wikipedia-en",
+    "start": 2021
+   },
+   {
+    "apps": null,
+    "club": "Biarritz",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2024
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 4,
+  "honours_by_source": {
+   "wikipedia_fr": 4
+  },
+  "name": "Cornell Gerhard Du Preez",
+  "national_team": "Scotland",
+  "overridden": [],
+  "schema": 3,
+  "sources": {
+   "wikidata": "https://www.wikidata.org/wiki/Q5171577",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Cornell_du_Preez",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Cornell_du_Preez"
+  },
+  "team": "RC Toulonnais",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:31:50+00:00",
+  "years_at_club": 3.0,
+  "years_by_source": {
    "wikipedia_en": {
     "since": 2021,
     "years": 3.0
@@ -12109,6 +14252,141 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "dane-blacker": {
+  "age": null,
+  "caps": 1,
+  "caps_by_source": {
+   "allrugby": 1
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2017,
+  "clubs": [
+   {
+    "club": "Dragons RFC",
+    "end": 2017,
+    "source": "allrugby",
+    "start": 2017
+   },
+   {
+    "club": "Cardiff Rugby",
+    "end": 2017,
+    "source": "allrugby",
+    "start": 2017
+   },
+   {
+    "club": "Dragons RFC",
+    "end": 2018,
+    "source": "allrugby",
+    "start": 2018
+   },
+   {
+    "club": "Cardiff Rugby",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2018
+   },
+   {
+    "club": "Scarlets",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Dragons RFC",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Scarlets",
+    "end": null,
+    "source": "allrugby",
+    "start": 2025
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Dane Blacker",
+  "national_team": null,
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/dane-blacker-6273.html",
+   "rugbypass": "https://www.rugbypass.com/players/dane-blacker/",
+   "wikidata": "https://www.wikidata.org/wiki/Q44711039",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Dane_Blacker"
+  },
+  "team": "Dragons",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:40:44+00:00",
+  "years_at_club": 4.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2017,
+    "years": 4.0
+   },
+   "wikipedia_en": {
+    "since": 2017,
+    "years": 3.0
+   }
+  }
+ },
+ "danelle-lochner": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2023,
+  "clubs": [
+   {
+    "apps": null,
+    "club": "South Africa national netball team",
+    "end": 2019,
+    "source": "wikidata",
+    "start": 2017
+   },
+   {
+    "apps": null,
+    "club": "Harlequins Women",
+    "end": null,
+    "source": "wikidata",
+    "start": 2023
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Danelle Lochner",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/danelle-lochner/",
+   "wikidata": "https://www.wikidata.org/wiki/Q123235912",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Danelle_Lochner",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Danelle_Lochner"
+  },
+  "team": "Harlequins W",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:41:08+00:00",
+  "years_at_club": 4.0,
+  "years_by_source": {
+   "wikidata": {
+    "since": 2023,
+    "years": 4.0
+   }
+  }
+ },
  "daniel-babos": {
   "caps": null,
   "caps_by_source": {},
@@ -12207,6 +14485,108 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "daniel-ikpefan": {
+  "age": null,
+  "caps": 0,
+  "caps_by_source": {
+   "allrugby": 0
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2011,
+  "clubs": [
+   {
+    "club": "RC le Môle",
+    "end": 2006,
+    "source": "allrugby",
+    "start": 2004
+   },
+   {
+    "club": "RC Annemasse",
+    "end": 2010,
+    "source": "allrugby",
+    "start": 2006
+   },
+   {
+    "club": "US Annecy",
+    "end": 2011,
+    "source": "allrugby",
+    "start": 2010
+   },
+   {
+    "club": "Oyonnax Rugby",
+    "end": 2018,
+    "source": "allrugby",
+    "start": 2011
+   },
+   {
+    "club": "Rugby Club Toulonnais",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2018
+   },
+   {
+    "club": "Section Paloise Béarn Pyrénées",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Oyonnax Rugby",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Racing Club Narbonnais",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Oyonnax Rugby",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Racing Club Narbonnais",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 1,
+  "honours_by_source": {
+   "wikipedia_fr": 1
+  },
+  "name": "Daniel Ikpefan",
+  "national_team": null,
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/daniel-ikpefan-3991.html",
+   "rugbypass": "https://www.rugbypass.com/players/daniel-ikpefan/",
+   "wikidata": "https://www.wikidata.org/wiki/Q85363419",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Daniel_Ikpefan"
+  },
+  "team": "Oyonnax Rugby",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:30:39+00:00",
+  "years_at_club": 9.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2011,
+    "years": 9.0
+   }
+  }
+ },
  "daniel-kasende": {
   "caps": null,
   "caps_by_source": {},
@@ -12281,6 +14661,68 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "daniel-rhys-biggar": {
+  "caps": 115,
+  "caps_by_source": {
+   "wikipedia_en": 115
+  },
+  "captain": true,
+  "captain_matches": 0,
+  "captain_text": true,
+  "club_since": 2022,
+  "clubs": [
+   {
+    "apps": 221,
+    "club": "Ospreys",
+    "end": 2018,
+    "source": "wikipedia-en",
+    "start": 2007
+   },
+   {
+    "apps": 69,
+    "club": "Northampton Saints",
+    "end": 2022,
+    "source": "wikipedia-en",
+    "start": 2018
+   },
+   {
+    "apps": 41,
+    "club": "Toulon",
+    "end": 2025,
+    "source": "wikipedia-en",
+    "start": 2022
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 7,
+  "honours_by_source": {
+   "wikipedia_fr": 7
+  },
+  "name": "Daniel Rhys Biggar",
+  "national_team": "Wales",
+  "overridden": [],
+  "schema": 3,
+  "sources": {
+   "wikidata": "https://www.wikidata.org/wiki/Q1158997",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Dan_Biggar",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Dan_Biggar"
+  },
+  "team": "RC Toulonnais",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:31:54+00:00",
+  "years_at_club": 3.0,
+  "years_by_source": {
+   "wikidata": {
+    "since": 2022,
+    "years": 5.0
+   },
+   "wikipedia_en": {
+    "since": 2022,
+    "years": 3.0
+   }
+  }
+ },
  "danny-care": {
   "caps": null,
   "caps_by_source": {},
@@ -12326,6 +14768,29 @@
   "team": "RC Toulonnais",
   "trained_at_club": null,
   "updated_at": "2026-12-06T19:36:45+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "dany-priso-mouange": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Dany Priso Mouange",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "RC Toulonnais",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:31:58+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -12449,6 +14914,29 @@
   "team": "ASM Clermont Auvergne",
   "trained_at_club": null,
   "updated_at": "2026-12-05T11:33:26+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "darren-anthony-sweetnam": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Darren Anthony Sweetnam",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Oyonnax Rugby",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:30:48+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -12709,6 +15197,29 @@
     "years": 4.0
    }
   }
+ },
+ "david-patrick-jackson": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "David Patrick Jackson",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Lyon OU",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:32:01+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
  },
  "david-ribbans": {
   "caps": null,
@@ -13750,6 +16261,29 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "dombrandt": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Dombrandt",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Harlequins",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:37:56+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "donovan-taofifenua": {
   "caps": null,
   "caps_by_source": {},
@@ -14020,6 +16554,65 @@
   "updated_at": "2026-12-08T10:48:10+00:00",
   "years_at_club": null,
   "years_by_source": {}
+ },
+ "eddy-ben-arous": {
+  "age": 36,
+  "caps": 20,
+  "caps_by_source": {
+   "allrugby": 19,
+   "wikipedia_en": 20
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2008,
+  "clubs": [
+   {
+    "club": "Racing 92",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2008
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 5,
+  "honours_by_source": {
+   "wikipedia_en": 1,
+   "wikipedia_fr": 5
+  },
+  "name": "Eddy Ben Arous",
+  "national_team": "France",
+  "nationality": "France",
+  "overridden": [],
+  "position": "pilier",
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/eddy-ben-arous-1207.html",
+   "rugbypass": "https://www.rugbypass.com/players/eddy-ben-arous/",
+   "wikidata": "https://www.wikidata.org/wiki/Q4474828",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Eddy_Ben_Arous",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Eddy_Ben_Arous"
+  },
+  "team": "Racing 92",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:32:03+00:00",
+  "years_at_club": 17.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2008,
+    "years": 17.0
+   },
+   "wikidata": {
+    "since": 2010,
+    "years": 17.0
+   },
+   "wikipedia_en": {
+    "since": 2010,
+    "years": 17.0
+   }
+  }
  },
  "edouard-junior-jabea-njocke": {
   "caps": null,
@@ -14787,6 +17380,95 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "emily-robinson": {
+  "caps": 19,
+  "caps_by_source": {
+   "wikipedia_en": 19
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Emily Robinson",
+  "national_team": "",
+  "overridden": [],
+  "rugbypass_confirms_club": false,
+  "schema": 3,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/emily-robinson/",
+   "wikidata": "https://www.wikidata.org/wiki/Q113560482",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Emily_Robinson_(rugby_union,_born_1993)",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Emily_Robinson"
+  },
+  "team": "Harlequins W",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:41:16+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "emily-scott": {
+  "caps": 38,
+  "caps_by_source": {
+   "wikidata": 38,
+   "wikipedia_en": 38
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2018,
+  "clubs": [
+   {
+    "apps": 60,
+    "club": "Harlequins Women",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2018
+   },
+   {
+    "apps": 18,
+    "club": "Saracens",
+    "end": 2016,
+    "source": "wikipedia-en",
+    "start": 2016
+   },
+   {
+    "apps": null,
+    "club": "Thurrock",
+    "end": 2014,
+    "source": "wikipedia-en",
+    "start": 2014
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Emily Scott",
+  "national_team": "England",
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/emily-scott/",
+   "wikidata": "https://www.wikidata.org/wiki/Q26260209",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Emily_Scott_(rugby_union)"
+  },
+  "team": "Harlequins W",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:41:24+00:00",
+  "years_at_club": 9.0,
+  "years_by_source": {
+   "wikipedia_en": {
+    "since": 2018,
+    "years": 9.0
+   }
+  }
+ },
  "emily-tuttosi": {
   "caps": 41,
   "caps_by_source": {
@@ -15387,6 +18069,32 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "esterhuizen": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Esterhuizen",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {
+   "wikidata": "https://www.wikidata.org/wiki/Q56538322",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Esterhuizen"
+  },
+  "team": "Harlequins",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:37:58+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "ethan-de-groot": {
   "age": 28,
   "caps": 49,
@@ -15763,6 +18471,29 @@
     "years": 4.0
    }
   }
+ },
+ "ethan-lewis-ospreys": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Ethan Lewis | Ospreys",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-uk-premiership-championship",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:36:36+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
  },
  "ethan-roots": {
   "age": 29,
@@ -16920,6 +19651,85 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "finn-carnduff": {
+  "age": null,
+  "caps": 26,
+  "caps_by_source": {
+   "allrugby": 0,
+   "wikipedia_en": 26
+  },
+  "captain": true,
+  "captain_matches": 0,
+  "captain_text": true,
+  "club_since": 2021,
+  "clubs": [
+   {
+    "club": "Leicester Tigers",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Nottingham Rugby",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Leicester Tigers",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Nottingham Rugby",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Leicester Tigers",
+    "end": null,
+    "source": "allrugby",
+    "start": 2025
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 4,
+  "honours_by_source": {
+   "wikipedia_en": 4,
+   "wikipedia_fr": 2
+  },
+  "name": "Finn Carnduff",
+  "national_team": "",
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/finn-carnduff-13528.html",
+   "rugbypass": "https://www.rugbypass.com/players/finn-carnduff/",
+   "wikidata": "https://www.wikidata.org/wiki/Q124883619",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Finn_Carnduff",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Finn_Carnduff"
+  },
+  "team": "Leicester Tigers",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:38:45+00:00",
+  "years_at_club": 6.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2021,
+    "years": 6.0
+   },
+   "wikipedia_en": {
+    "since": 2022,
+    "years": 5.0
+   }
+  }
+ },
  "finn-russell": {
   "caps": null,
   "caps_by_source": {},
@@ -17181,6 +19991,29 @@
     "years": 3.0
    }
   }
+ },
+ "floren-vanverberghe": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Floren Vanverberghe",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Castres Olympique",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:32:13+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
  },
  "florent-campeggia": {
   "caps": null,
@@ -18068,6 +20901,29 @@
   "team": "Gloucester Rugby",
   "trained_at_club": null,
   "updated_at": "2026-12-07T22:20:54+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "freddie-clarke-gloucester": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Freddie Clarke | Gloucester",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-uk-premiership-championship",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:36:39+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -19672,6 +22528,29 @@
    }
   }
  },
+ "georges-henri-colombe-reazel": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Georges Henri Colombe Reazel",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Stade Rochelais",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:32:15+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "geronimo-prisciantelli": {
   "caps": null,
   "caps_by_source": {},
@@ -19765,6 +22644,66 @@
    "wikipedia_en": {
     "since": 2019,
     "years": 8.0
+   }
+  }
+ },
+ "gia-kharaishvili": {
+  "caps": 5,
+  "caps_by_source": {
+   "wikipedia_en": 5
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2018,
+  "clubs": [
+   {
+    "apps": 1,
+    "club": "RC Armazi",
+    "end": 2018,
+    "source": "wikipedia-en",
+    "start": 2017
+   },
+   {
+    "apps": 55,
+    "club": "Racing 92",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2018
+   },
+   {
+    "apps": 11,
+    "club": "→ USON Nevers (loan)",
+    "end": 2022,
+    "source": "wikipedia-en",
+    "start": 2022
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 4,
+  "honours_by_source": {
+   "wikipedia_en": 4
+  },
+  "name": "Gia Kharaishvili",
+  "national_team": "Georgia",
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/gia-kharaishvili/",
+   "wikidata": "https://www.wikidata.org/wiki/Q53673514",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Giorgi_Kharaishvili_(rugby_union)",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Gia_Kharaishvili"
+  },
+  "team": "Racing 92",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:32:18+00:00",
+  "years_at_club": 9.0,
+  "years_by_source": {
+   "wikipedia_en": {
+    "since": 2018,
+    "years": 9.0
    }
   }
  },
@@ -20282,6 +23221,32 @@
   "team": "Western Force Women",
   "trained_at_club": null,
   "updated_at": "2026-12-07T21:00:18+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "green": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Green",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {
+   "wikidata": "https://www.wikidata.org/wiki/Q223932",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Green"
+  },
+  "team": "Harlequins",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:38:02+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -20803,6 +23768,29 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "guillaume-rouet-aviron-bayonnais": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Guillaume Rouet | Aviron Bayonnais",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-french-top-14",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:36:41+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "guram-gogichashvili": {
   "age": 28,
   "caps": 454,
@@ -20949,6 +23937,29 @@
   "team": "Leicester Tigers",
   "trained_at_club": null,
   "updated_at": "2026-12-08T00:09:51+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "guy-porter-leicester-tigers": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Guy Porter | Leicester Tigers",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-uk-premiership-championship",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:36:44+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -21233,6 +24244,29 @@
   "team": "Leicester Tigers",
   "trained_at_club": null,
   "updated_at": "2026-12-07T09:55:27+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "hammond": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Hammond",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Harlequins",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:38:05+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -24370,6 +27404,32 @@
    }
   }
  },
+ "izzy-mayhew": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Izzy Mayhew",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/izzy-mayhew/"
+  },
+  "team": "Harlequins W",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:41:31+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "jac-morgan": {
   "age": null,
   "caps": 34,
@@ -24672,6 +27732,79 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "jack-howard-singleton": {
+  "caps": 4,
+  "caps_by_source": {
+   "wikipedia_en": 4
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2023,
+  "clubs": [
+   {
+    "apps": 65,
+    "club": "Worcester Warriors",
+    "end": 2019,
+    "source": "wikipedia-en",
+    "start": 2014
+   },
+   {
+    "apps": 15,
+    "club": "Saracens",
+    "end": 2020,
+    "source": "wikipedia-en",
+    "start": 2019
+   },
+   {
+    "apps": 75,
+    "club": "Gloucester",
+    "end": 2026,
+    "source": "wikipedia-en",
+    "start": 2020
+   },
+   {
+    "apps": 21,
+    "club": "Toulon (loan)",
+    "end": 2024,
+    "source": "wikipedia-en",
+    "start": 2023
+   },
+   {
+    "apps": 1,
+    "club": "Glasgow Warriors",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2026
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 2,
+  "honours_by_source": {
+   "wikipedia_en": 2,
+   "wikipedia_fr": 2
+  },
+  "name": "Jack Howard Singleton",
+  "national_team": "England",
+  "overridden": [],
+  "schema": 3,
+  "sources": {
+   "wikidata": "https://www.wikidata.org/wiki/Q55092450",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Jack_Singleton",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Jack_Singleton"
+  },
+  "team": "RC Toulonnais",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:32:27+00:00",
+  "years_at_club": 1.0,
+  "years_by_source": {
+   "wikipedia_en": {
+    "since": 2023,
+    "years": 1.0
+   }
+  }
+ },
  "jack-innard": {
   "caps": null,
   "caps_by_source": {},
@@ -24933,6 +28066,29 @@
   "team": "Ospreys",
   "trained_at_club": null,
   "updated_at": "2026-12-05T11:32:29+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "jack-walsh-ospreys": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Jack Walsh | Ospreys",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-uk-premiership-championship",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:36:47+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -25283,6 +28439,122 @@
   "updated_at": "2026-12-05T19:37:49+00:00",
   "years_at_club": null,
   "years_by_source": {}
+ },
+ "jade-mullen": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Jade Mullen",
+  "national_team": null,
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/jade-mullen/"
+  },
+  "team": "Harlequins W",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:41:38+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "jake-mcintyre": {
+  "age": null,
+  "caps": 6,
+  "caps_by_source": {
+   "allrugby": 0,
+   "wikipedia_en": 6
+  },
+  "captain": true,
+  "captain_matches": 0,
+  "captain_text": true,
+  "club_since": 2022,
+  "clubs": [
+   {
+    "club": "Queensland Reds",
+    "end": 2017,
+    "source": "allrugby",
+    "start": 2014
+   },
+   {
+    "club": "Sporting Union Agenais",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2017
+   },
+   {
+    "club": "ASM Clermont Auvergne",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Western Force",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "ASM Clermont Auvergne",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Western Force",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Union Sportive Arlequins Perpignanais",
+    "end": null,
+    "source": "allrugby",
+    "start": 2022
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 1,
+  "honours_by_source": {
+   "wikipedia_fr": 1
+  },
+  "name": "Jake McIntyre",
+  "national_team": "Australian Schoolboys",
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/jake-mcintyre-5475.html",
+   "rugbypass": "https://www.rugbypass.com/players/jake-mcintyre/",
+   "wikidata": "https://www.wikidata.org/wiki/Q20981716",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Jake_McIntyre",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Jake_McIntyre"
+  },
+  "team": "USA Perpignan",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:35:34+00:00",
+  "years_at_club": 5.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2022,
+    "years": 5.0
+   },
+   "wikipedia_en": {
+    "since": 2022,
+    "years": 5.0
+   }
+  }
  },
  "jake-morris": {
   "caps": null,
@@ -25704,6 +28976,29 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "james-chrisholm": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "James Chrisholm",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Harlequins",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:34:57+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "james-cronin": {
   "caps": null,
   "caps_by_source": {},
@@ -25773,6 +29068,29 @@
   "team": "Ospreys",
   "trained_at_club": null,
   "updated_at": "2026-12-05T13:12:44+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "james-fender-ospreys": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "James Fender | Ospreys",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-uk-premiership-championship",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:36:49+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -26175,6 +29493,82 @@
    "wikipedia_en": {
     "since": 2013,
     "years": 10.0
+   }
+  }
+ },
+ "janick-tarrit": {
+  "age": null,
+  "caps": 0,
+  "caps_by_source": {
+   "allrugby": 0
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2022,
+  "clubs": [
+   {
+    "club": "Belleville RC",
+    "end": 2013,
+    "source": "allrugby",
+    "start": 2004
+   },
+   {
+    "club": "U.S. Tours",
+    "end": 2014,
+    "source": "allrugby",
+    "start": 2013
+   },
+   {
+    "club": "Belleville RC",
+    "end": 2016,
+    "source": "allrugby",
+    "start": 2014
+   },
+   {
+    "club": "USON Nevers Rugby",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2016
+   },
+   {
+    "club": "Racing 92",
+    "end": null,
+    "source": "allrugby",
+    "start": 2022
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 0,
+  "honours_by_source": {
+   "wikipedia_fr": 0
+  },
+  "name": "Janick Tarrit",
+  "national_team": null,
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/janick-tarrit-6997.html",
+   "rugbypass": "https://www.rugbypass.com/players/janick-tarrit/",
+   "wikidata": "https://www.wikidata.org/wiki/Q116454443",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Janick_Tarrit"
+  },
+  "team": "Racing 92",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:32:31+00:00",
+  "years_at_club": 5.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2022,
+    "years": 5.0
+   },
+   "wikidata": {
+    "since": 2022,
+    "years": 5.0
    }
   }
  },
@@ -26657,6 +30051,112 @@
    "wikipedia_en": {
     "since": 2020,
     "years": 7.0
+   }
+  }
+ },
+ "jeandre-rudolph": {
+  "age": null,
+  "caps": 0,
+  "caps_by_source": {
+   "allrugby": 0
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2023,
+  "clubs": [
+   {
+    "club": "Pumas",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2018
+   },
+   {
+    "club": "Bulls",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Pumas",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Bulls",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Free State Cheetahs",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Central Cheetahs",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Ospreys",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Central Cheetahs",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Ospreys",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Central Cheetahs",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Bulls",
+    "end": null,
+    "source": "allrugby",
+    "start": 2025
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Jeandre Rudolph",
+  "national_team": null,
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/jeandre-rudolph-9144.html",
+   "rugbypass": "https://www.rugbypass.com/players/jeandre-rudolph/",
+   "wikidata": "https://www.wikidata.org/wiki/Q56250254",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Jeandré_Rudolph"
+  },
+  "team": "Ospreys",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:38:07+00:00",
+  "years_at_club": 2.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2023,
+    "years": 2.0
    }
   }
  },
@@ -28257,6 +31757,126 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "joel-kpoku": {
+  "age": null,
+  "caps": 15,
+  "caps_by_source": {
+   "allrugby": 0,
+   "wikipedia_en": 15
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2021,
+  "clubs": [
+   {
+    "club": "Saracens",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2015
+   },
+   {
+    "club": "Lyon Olympique Universitaire Rugby",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Saracens",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Lyon Olympique Universitaire Rugby",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Section Paloise Béarn Pyrénées",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Nissa Rugby",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Section Paloise Béarn Pyrénées",
+    "end": null,
+    "source": "allrugby",
+    "start": 2026
+   },
+   {
+    "club": "Nissa Rugby",
+    "end": null,
+    "source": "allrugby",
+    "start": 2026
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 2,
+  "honours_by_source": {
+   "wikipedia_en": 2,
+   "wikipedia_fr": 2
+  },
+  "name": "Joel Kpoku",
+  "national_team": "England U20s",
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/joel-kpoku-7138.html",
+   "rugbypass": "https://www.rugbypass.com/players/joel-kpoku/",
+   "wikidata": "https://www.wikidata.org/wiki/Q64009391",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Joel_Kpoku",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Joel_Kpoku"
+  },
+  "team": "Lyon OU",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:32:41+00:00",
+  "years_at_club": 3.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2021,
+    "years": 3.0
+   },
+   "wikipedia_en": {
+    "since": 2021,
+    "years": 3.0
+   }
+  }
+ },
+ "joel-merkler-perez": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Joel Merkler Perez",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Stade Toulousain",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:32:50+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "joel-sclavi": {
   "age": null,
   "caps": 37,
@@ -29138,6 +32758,114 @@
    }
   }
  },
+ "jonathan-ruru": {
+  "age": null,
+  "caps": 3,
+  "caps_by_source": {
+   "allrugby": 0,
+   "wikipedia_en": 3
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2023,
+  "clubs": [
+   {
+    "club": "Blues",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2017
+   },
+   {
+    "club": "Auckland",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Blues",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Auckland",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Blues",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Auckland",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Blues",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Auckland",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Provence Rugby",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Oyonnax Rugby",
+    "end": null,
+    "source": "allrugby",
+    "start": 2023
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 2,
+  "honours_by_source": {
+   "wikipedia_fr": 2
+  },
+  "name": "Jonathan Ruru",
+  "national_team": "New Zealand Māori All Blacks",
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/jonathan-ruru-6648.html",
+   "rugbypass": "https://www.rugbypass.com/players/jonathan-ruru/",
+   "wikidata": "https://www.wikidata.org/wiki/Q45293551",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Jonathan_Ruru",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Jonathan_Ruru"
+  },
+  "team": "Oyonnax Rugby",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:30:50+00:00",
+  "years_at_club": 4.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2023,
+    "years": 4.0
+   },
+   "wikipedia_en": {
+    "since": 2023,
+    "years": 4.0
+   }
+  }
+ },
  "jonny-gray": {
   "caps": null,
   "caps_by_source": {},
@@ -29438,6 +33166,210 @@
   "updated_at": "2026-12-08T09:01:35+00:00",
   "years_at_club": null,
   "years_by_source": {}
+ },
+ "jordan-lay": {
+  "age": 34,
+  "caps": 26,
+  "caps_by_source": {
+   "allrugby": 26,
+   "wikipedia_en": 26
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2021,
+  "clubs": [
+   {
+    "club": "Edimbourg Rugby",
+    "end": 2018,
+    "source": "allrugby",
+    "start": 2017
+   },
+   {
+    "club": "Bristol Bears",
+    "end": 2018,
+    "source": "allrugby",
+    "start": 2018
+   },
+   {
+    "club": "Ospreys",
+    "end": 2018,
+    "source": "allrugby",
+    "start": 2018
+   },
+   {
+    "club": "Bristol Bears",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Ospreys",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Bristol Bears",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Bay of Plenty Steamers",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Bristol Bears",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Bay of Plenty Steamers",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Ospreys",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Auckland",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Ospreys",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Auckland",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Blues",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Auckland",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Blues",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Auckland",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Blues",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Auckland",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Blues",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Auckland",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Blues",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Northland Taniwha",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Blues",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Northland Taniwha",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Blues",
+    "end": null,
+    "source": "allrugby",
+    "start": 2025
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 3,
+  "honours_by_source": {
+   "wikipedia_fr": 3
+  },
+  "name": "Jordan Lay",
+  "national_team": "Samoa",
+  "nationality": "Samoa",
+  "overridden": [],
+  "position": "pilier",
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/jordan-lay-5819.html",
+   "rugbypass": "https://www.rugbypass.com/players/jordan-lay/",
+   "wikidata": "https://www.wikidata.org/wiki/Q50875012",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Jordan_Lay",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Jordan_Lay"
+  },
+  "team": "Blues",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:42:44+00:00",
+  "years_at_club": 8.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2021,
+    "years": 8.0
+   },
+   "wikipedia_en": {
+    "since": 2022,
+    "years": 5.0
+   }
+  }
  },
  "jordan-olowofela": {
   "age": null,
@@ -30881,6 +34813,67 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "juan-cruz-mallia": {
+  "age": 30,
+  "caps": 53,
+  "caps_by_source": {
+   "allrugby": 53,
+   "wikipedia_en": 47
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2020,
+  "clubs": [
+   {
+    "club": "Jaguares",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2017
+   },
+   {
+    "club": "Stade Toulousain",
+    "end": null,
+    "source": "allrugby",
+    "start": 2020
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 5,
+  "honours_by_source": {
+   "wikipedia_en": 4,
+   "wikipedia_fr": 5
+  },
+  "name": "Juan Cruz Mallia",
+  "national_team": "Argentina",
+  "nationality": "Argentine",
+  "overridden": [],
+  "position": "arrière",
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/juan-cruz-mallia-6408.html",
+   "rugbypass": "https://www.rugbypass.com/players/juan-cruz-mallia/",
+   "wikidata": "https://www.wikidata.org/wiki/Q60881604",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Juan_Cruz_Mallía",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Juan_Cruz_Mallía"
+  },
+  "team": "Stade Toulousain",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:32:52+00:00",
+  "years_at_club": 7.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2020,
+    "years": 7.0
+   },
+   "wikipedia_en": {
+    "since": 2020,
+    "years": 1.0
+   }
+  }
+ },
  "juan-imhoff": {
   "age": 38,
   "caps": 51,
@@ -31191,6 +35184,29 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "jules-gimbert-stade-francais": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Jules Gimbert | Stade Francais",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-french-top-14",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:36:52+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "jules-le-bail": {
   "age": null,
   "caps": 0,
@@ -31260,6 +35276,29 @@
     "years": 7.0
    }
   }
+ },
+ "jules-le-bail-rc-vannes": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Jules Le Bail | RC Vannes",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-french-top-14",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:36:54+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
  },
  "jules-plisson": {
   "caps": null,
@@ -31907,6 +35946,130 @@
    "wikidata": {
     "since": 2026,
     "years": 1.0
+   }
+  }
+ },
+ "justin-sangster": {
+  "age": null,
+  "caps": 0,
+  "caps_by_source": {
+   "allrugby": 0
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2021,
+  "clubs": [
+   {
+    "club": "Bay of Plenty Steamers",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Bay of Plenty Steamers",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Bay of Plenty Steamers",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Bay of Plenty Steamers",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Bay of Plenty Steamers",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Bay of Plenty Steamers",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Bay of Plenty Steamers",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Shizuoka Blue Revs",
+    "end": null,
+    "source": "allrugby",
+    "start": 2024
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Justin Sangster",
+  "national_team": "",
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/justin-sangster-12584.html",
+   "rugbypass": "https://www.rugbypass.com/players/justin-sangster/",
+   "wikidata": "https://www.wikidata.org/wiki/Q109670969",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Justin_Sangster"
+  },
+  "team": "Hurricanes",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:39:26+00:00",
+  "years_at_club": 6.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2021,
+    "years": 6.0
    }
   }
  },
@@ -32565,6 +36728,141 @@
   "updated_at": "2026-12-05T15:31:41+00:00",
   "years_at_club": null,
   "years_by_source": {}
+ },
+ "kianu-kereru-symes": {
+  "age": null,
+  "caps": 0,
+  "caps_by_source": {
+   "allrugby": 0
+  },
+  "captain": true,
+  "captain_matches": 0,
+  "captain_text": true,
+  "club_since": 2021,
+  "clubs": [
+   {
+    "club": "Hawke's Bay Magpies",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2017
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Hawke's Bay Magpies",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Hawke's Bay Magpies",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "New England Free Jacks",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Hawke's Bay Magpies",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "New England Free Jacks",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Hawke's Bay Magpies",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Hawke's Bay Magpies",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Urayasu D-Rocks",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Hawke's Bay Magpies",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Urayasu D-Rocks",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Hawke's Bay Magpies",
+    "end": null,
+    "source": "allrugby",
+    "start": 2025
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Kianu Kereru - Symes",
+  "national_team": "",
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/kianu-kereru-symes-8092.html",
+   "rugbypass": "https://www.rugbypass.com/players/kianu-kereru-symes/",
+   "wikidata": "https://www.wikidata.org/wiki/Q111539279",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Kianu_Kereru-Symes"
+  },
+  "team": "Hurricanes",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:39:36+00:00",
+  "years_at_club": 4.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2021,
+    "years": 4.0
+   }
+  }
  },
  "kieran-brookes": {
   "caps": null,
@@ -33798,6 +38096,52 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "latu-silatolu-latu": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Latu Silatolu Latu",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Stade Rochelais",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:33:01+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "launchbury": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Launchbury",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Harlequins",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:38:16+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "lauren-torley": {
   "caps": null,
   "caps_by_source": {},
@@ -34844,6 +39188,29 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "lewies": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Lewies",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Harlequins",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:38:18+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "lewis-jones": {
   "caps": null,
   "caps_by_source": {},
@@ -34889,6 +39256,29 @@
   "team": "Ospreys",
   "trained_at_club": null,
   "updated_at": "2026-12-05T15:31:51+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "lewis-lloyd-ospreys": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Lewis Lloyd | Ospreys",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-uk-premiership-championship",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:36:59+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -35897,6 +40287,84 @@
    }
   }
  },
+ "louis-hillman-cooper": {
+  "age": null,
+  "caps": 0,
+  "caps_by_source": {
+   "allrugby": 0
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2020,
+  "clubs": [
+   {
+    "club": "Gloucester Rugby",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Hartpury RFC",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Gloucester Rugby",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Hartpury RFC",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Gloucester Rugby",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Rennes Etudiants Club",
+    "end": null,
+    "source": "allrugby",
+    "start": 2025
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Louis Hillman-Cooper",
+  "national_team": "England U18s",
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/louis-hillman-cooper-11799.html",
+   "wikidata": "https://www.wikidata.org/wiki/Q127822374",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Louis_Hillman-Cooper"
+  },
+  "team": "Gloucester Rugby",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:38:53+00:00",
+  "years_at_club": 5.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2020,
+    "years": 5.0
+   },
+   "wikipedia_en": {
+    "since": 2021,
+    "years": 6.0
+   }
+  }
+ },
  "louis-le-brun": {
   "age": null,
   "caps": 0,
@@ -36668,6 +41136,29 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "lucas-peyreblanques-stade-francais": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Lucas Peyreblanques | Stade Francais",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-french-top-14",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:37:02+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "lucas-peyresblanques": {
   "caps": null,
   "caps_by_source": {},
@@ -37015,6 +41506,29 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "luke-davies-ospreys": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Luke Davies | Ospreys",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-uk-premiership-championship",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:36:57+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "luke-morgan": {
   "caps": null,
   "caps_by_source": {},
@@ -37128,6 +41642,29 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "luke-scully-ospreys": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Luke Scully | Ospreys",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-uk-premiership-championship",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:37:04+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "luke-tagi": {
   "caps": null,
   "caps_by_source": {},
@@ -37152,6 +41689,69 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "luke-whitelock": {
+  "caps": 8,
+  "caps_by_source": {
+   "wikidata": 2,
+   "wikipedia_en": 8
+  },
+  "captain": true,
+  "captain_matches": 0,
+  "captain_text": true,
+  "club_since": null,
+  "clubs": [
+   {
+    "apps": 66,
+    "club": "",
+    "end": 2018,
+    "source": "wikipedia-en",
+    "start": 2011
+   },
+   {
+    "apps": 51,
+    "club": "",
+    "end": 2015,
+    "source": "wikipedia-en",
+    "start": 2012
+   },
+   {
+    "apps": 44,
+    "club": "",
+    "end": 2019,
+    "source": "wikipedia-en",
+    "start": 2016
+   },
+   {
+    "apps": 92,
+    "club": "",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2019
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 2,
+  "honours_by_source": {
+   "wikipedia_fr": 2
+  },
+  "name": "Luke Whitelock",
+  "national_team": "New Zealand",
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/luke-whitelock/",
+   "wikidata": "https://www.wikidata.org/wiki/Q1877063",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Luke_Whitelock",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Luke_Whitelock"
+  },
+  "team": "Section Paloise",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:35:44+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "lukhan-salakaia-loto": {
   "caps": null,
   "caps_by_source": {},
@@ -37172,6 +41772,54 @@
   "updated_at": "2026-12-05T13:15:57+00:00",
   "years_at_club": null,
   "years_by_source": {}
+ },
+ "lynagh": {
+  "caps": 16,
+  "caps_by_source": {
+   "wikipedia_en": 16
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2019,
+  "clubs": [
+   {
+    "apps": 67,
+    "club": "Harlequins",
+    "end": 2024,
+    "source": "wikipedia-en",
+    "start": 2019
+   },
+   {
+    "apps": 21,
+    "club": "Benetton",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2024
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Lynagh",
+  "national_team": "Italy",
+  "overridden": [],
+  "schema": 3,
+  "sources": {
+   "wikidata": "https://www.wikidata.org/wiki/Q106177637",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Louis_Lynagh"
+  },
+  "team": "Harlequins",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:38:21+00:00",
+  "years_at_club": 5.0,
+  "years_by_source": {
+   "wikipedia_en": {
+    "since": 2019,
+    "years": 5.0
+   }
+  }
  },
  "mac-grealy": {
   "caps": null,
@@ -38206,6 +42854,183 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "mark-telea": {
+  "age": 30,
+  "caps": 19,
+  "caps_by_source": {
+   "allrugby": 19,
+   "wikipedia_en": 19
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2019,
+  "clubs": [
+   {
+    "club": "North Harbour",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2018
+   },
+   {
+    "club": "Blues",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Tasman Mako",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Blues",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Tasman Mako",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Blues",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Tasman Mako",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Blues",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Tasman Mako",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Blues",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "North Harbour",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Blues",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "North Harbour",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Blues",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "North Harbour",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Blues",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "North Harbour",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Blues",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "North Harbour",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Blues",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "North Harbour",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Toyota Verblitz",
+    "end": null,
+    "source": "allrugby",
+    "start": 2025
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Mark Tele'a",
+  "national_team": "New Zealand",
+  "nationality": "Nouvelle-Zélande",
+  "overridden": [],
+  "position": "ailier",
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/mark-telea-9174.html",
+   "rugbypass": "https://www.rugbypass.com/players/mark-telea/",
+   "wikidata": "https://www.wikidata.org/wiki/Q74691300",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Mark_Tele'a"
+  },
+  "team": "Blues",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:42:06+00:00",
+  "years_at_club": 10.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2019,
+    "years": 10.0
+   },
+   "wikipedia_en": {
+    "since": 2020,
+    "years": 5.0
+   }
+  }
+ },
  "marko-gazzotti": {
   "age": 22,
   "caps": 4,
@@ -38795,6 +43620,126 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "marvin-orie": {
+  "age": 33,
+  "caps": 17,
+  "caps_by_source": {
+   "allrugby": 17,
+   "wikipedia_en": 16
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2023,
+  "clubs": [
+   {
+    "club": "Bulls",
+    "end": 2016,
+    "source": "allrugby",
+    "start": 2013
+   },
+   {
+    "club": "Lions Rugby",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2016
+   },
+   {
+    "club": "Ospreys",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Lions Rugby",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Ospreys",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Lions Rugby",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Stormers",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Union Sportive Arlequins Perpignanais",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Blue Bulls",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Union Sportive Arlequins Perpignanais",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Blue Bulls",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Sharks Rugby Club",
+    "end": null,
+    "source": "allrugby",
+    "start": 2025
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 4,
+  "honours_by_source": {
+   "wikipedia_fr": 4
+  },
+  "name": "Marvin Orie",
+  "national_team": "",
+  "nationality": "Afrique du sud",
+  "overridden": [],
+  "position": "2ème ligne",
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/marvin-orie-6118.html",
+   "rugbypass": "https://www.rugbypass.com/players/marvin-orie/",
+   "wikidata": "https://www.wikidata.org/wiki/Q16853397",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Marvin_Orie",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Marvin_Orie"
+  },
+  "team": "USA Perpignan",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:35:53+00:00",
+  "years_at_club": 2.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2023,
+    "years": 2.0
+   },
+   "wikipedia_en": {
+    "since": 2023,
+    "years": 2.0
+   }
+  }
+ },
  "marvin-saint-gys-okuya": {
   "caps": null,
   "caps_by_source": {},
@@ -38904,6 +43849,29 @@
     "years": 4.0
    }
   }
+ },
+ "mat-protheroe-ospreys": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Mat Protheroe | Ospreys",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-uk-premiership-championship",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:37:07+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
  },
  "mateo-carreras": {
   "caps": null,
@@ -39438,6 +44406,58 @@
   "updated_at": "2026-12-07T01:30:33+00:00",
   "years_at_club": null,
   "years_by_source": {}
+ },
+ "mathis-castro-ferreira": {
+  "age": null,
+  "caps": 0,
+  "caps_by_source": {
+   "allrugby": 0
+  },
+  "captain": true,
+  "captain_matches": 0,
+  "captain_text": true,
+  "club_since": 2018,
+  "clubs": [
+   {
+    "club": "SO Maubourguet",
+    "end": 2018,
+    "source": "allrugby",
+    "start": 2008
+   },
+   {
+    "club": "Stade Toulousain",
+    "end": null,
+    "source": "allrugby",
+    "start": 2018
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 4,
+  "honours_by_source": {
+   "wikipedia_fr": 4
+  },
+  "name": "Mathis Castro Ferreira",
+  "national_team": null,
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/mathis-castro-ferreira-14784.html",
+   "wikidata": "https://www.wikidata.org/wiki/Q124738058",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Mathis_Castro-Ferreira"
+  },
+  "team": "Stade Toulousain",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:33:04+00:00",
+  "years_at_club": 9.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2018,
+    "years": 9.0
+   }
+  }
  },
  "mathis-ferte": {
   "caps": null,
@@ -41057,6 +46077,29 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "max-llewellyn-gloucester": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Max Llewellyn | Gloucester",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-uk-premiership-championship",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:37:09+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "max-llewelyn": {
   "caps": null,
   "caps_by_source": {},
@@ -41124,6 +46167,29 @@
    }
   }
  },
+ "max-nagy-ospreys": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Max Nagy | Ospreys",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-uk-premiership-championship",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:37:12+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "max-pearce": {
   "caps": null,
   "caps_by_source": {},
@@ -41189,6 +46255,29 @@
     "years": 7.0
    }
   }
+ },
+ "max-spring-racing-92": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Max Spring | Racing 92",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-french-top-14",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:37:14+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
  },
  "maxim-granell": {
   "caps": null,
@@ -41425,6 +46514,29 @@
   "team": "Union Bordeaux Bègles",
   "trained_at_club": null,
   "updated_at": "2026-12-06T10:27:16+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "maxime-lucu-union-bordeaux": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Maxime Lucu | Union Bordeaux",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-french-top-14",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:37:17+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -42868,6 +47980,29 @@
    }
   }
  },
+ "murley": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Murley",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Harlequins",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:38:24+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "myles-edwards": {
   "age": null,
   "caps": 0,
@@ -43023,6 +48158,50 @@
   "updated_at": "2026-12-07T21:00:28+00:00",
   "years_at_club": null,
   "years_by_source": {}
+ },
+ "nathan-bollengier": {
+  "age": null,
+  "caps": 0,
+  "caps_by_source": {
+   "allrugby": 0
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2010,
+  "clubs": [
+   {
+    "club": "Stade Rochelais",
+    "end": null,
+    "source": "allrugby",
+    "start": 2010
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Nathan Bollengier",
+  "national_team": null,
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/nathan-bollengier-16338.html",
+   "rugbypass": "https://www.rugbypass.com/players/nathan-bollengier/"
+  },
+  "team": "Stade Rochelais",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:33:08+00:00",
+  "years_at_club": 17.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2010,
+    "years": 17.0
+   }
+  }
  },
  "nathan-decron": {
   "caps": null,
@@ -43858,6 +49037,29 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "nick-smith-ospreys": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Nick Smith | Ospreys",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-uk-premiership-championship",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:37:20+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "nicky-smith": {
   "caps": null,
   "caps_by_source": {},
@@ -44402,6 +49604,64 @@
   "updated_at": "2026-12-06T10:27:44+00:00",
   "years_at_club": null,
   "years_by_source": {}
+ },
+ "noah-tisie-nene": {
+  "caps": 1,
+  "caps_by_source": {
+   "wikipedia_en": 1
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2023,
+  "clubs": [
+   {
+    "apps": 25,
+    "club": "Stade Français Paris",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2023
+   },
+   {
+    "apps": 14,
+    "club": "→ Dax (loan)",
+    "end": 2025,
+    "source": "wikipedia-en",
+    "start": 2024
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 1,
+  "honours_by_source": {
+   "wikipedia_en": 1,
+   "wikipedia_fr": 1
+  },
+  "name": "Noah Tisie Nene",
+  "national_team": "France",
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/noah-tisie-nene/",
+   "wikidata": "https://www.wikidata.org/wiki/Q127653314",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Noah_Nene",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Noah_Nene"
+  },
+  "team": "Stade Français",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:33:15+00:00",
+  "years_at_club": 4.0,
+  "years_by_source": {
+   "wikidata": {
+    "since": 2022,
+    "years": 5.0
+   },
+   "wikipedia_en": {
+    "since": 2023,
+    "years": 4.0
+   }
+  }
  },
  "nohem-ez-zahouany": {
   "caps": null,
@@ -45321,6 +50581,29 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "owen-watkin-ospreys": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Owen Watkin | Ospreys",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-uk-premiership-championship",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:37:22+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "owen-williams": {
   "caps": null,
   "caps_by_source": {},
@@ -45966,6 +51249,224 @@
    }
   }
  },
+ "patrick-sobela": {
+  "age": null,
+  "caps": 0,
+  "caps_by_source": {
+   "allrugby": 0
+  },
+  "captain": true,
+  "captain_matches": 0,
+  "captain_text": true,
+  "club_since": 2023,
+  "clubs": [
+   {
+    "club": "Oyonnax Rugby",
+    "end": 2018,
+    "source": "allrugby",
+    "start": 2011
+   },
+   {
+    "club": "Lyon Olympique Universitaire Rugby",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2018
+   },
+   {
+    "club": "Union Sportive Arlequins Perpignanais",
+    "end": null,
+    "source": "allrugby",
+    "start": 2023
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 2,
+  "honours_by_source": {
+   "wikipedia_fr": 2
+  },
+  "name": "Patrick Sobela",
+  "national_team": null,
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/patrick-sobela-2547.html",
+   "rugbypass": "https://www.rugbypass.com/players/patrick-sobela/",
+   "wikidata": "https://www.wikidata.org/wiki/Q84139508",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Patrick_Sobela"
+  },
+  "team": "USA Perpignan",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:36:02+00:00",
+  "years_at_club": 4.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2023,
+    "years": 4.0
+   }
+  }
+ },
+ "patrick-tuipulotu": {
+  "age": 33,
+  "caps": 60,
+  "caps_by_source": {
+   "allrugby": 60,
+   "wikidata": 7,
+   "wikipedia_en": 56
+  },
+  "captain": true,
+  "captain_matches": 0,
+  "captain_text": true,
+  "club_since": 2013,
+  "clubs": [
+   {
+    "club": "Blues",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2013
+   },
+   {
+    "club": "Auckland",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Blues",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Auckland",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Blues",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Toyota Verblitz",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Auckland",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Toyota Verblitz",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Auckland",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Blues",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Auckland",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Blues",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Auckland",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Blues",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Auckland",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Blues",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Auckland",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Blues",
+    "end": null,
+    "source": "allrugby",
+    "start": 2024
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 5,
+  "honours_by_source": {
+   "wikipedia_en": 3,
+   "wikipedia_fr": 5
+  },
+  "name": "Patrick Tuipulotu",
+  "national_team": "New Zealand",
+  "nationality": "Nouvelle-Zélande",
+  "overridden": [],
+  "position": "2ème ligne",
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/patrick-tuipulotu-4996.html",
+   "rugbypass": "https://www.rugbypass.com/players/patrick-tuipulotu/",
+   "wikidata": "https://www.wikidata.org/wiki/Q16235918",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Patrick_Tuipulotu",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Patrick_Tuipulotu"
+  },
+  "team": "Blues",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:42:16+00:00",
+  "years_at_club": 15.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2013,
+    "years": 15.0
+   },
+   "wikipedia_en": {
+    "since": 2014,
+    "years": 13.0
+   }
+  }
+ },
  "paul-alo-emile": {
   "caps": null,
   "caps_by_source": {},
@@ -46473,6 +51974,84 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "pedro-bettencourt": {
+  "age": null,
+  "caps": 36,
+  "caps_by_source": {
+   "allrugby": 19,
+   "wikipedia_en": 36
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2019,
+  "clubs": [
+   {
+    "club": "Lusitanos XV",
+    "end": 2014,
+    "source": "allrugby",
+    "start": 2013
+   },
+   {
+    "club": "ASM Clermont Auvergne",
+    "end": 2016,
+    "source": "allrugby",
+    "start": 2014
+   },
+   {
+    "club": "US Carcassonne",
+    "end": 2018,
+    "source": "allrugby",
+    "start": 2016
+   },
+   {
+    "club": "Newcastle",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2018
+   },
+   {
+    "club": "Oyonnax Rugby",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2019
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 3,
+  "honours_by_source": {
+   "wikipedia_fr": 3
+  },
+  "name": "Pedro Bettencourt",
+  "national_team": "Portugal",
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/pedro-bettencourt-3398.html",
+   "rugbypass": "https://www.rugbypass.com/players/pedro-bettencourt/",
+   "wikidata": "https://www.wikidata.org/wiki/Q56543999",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Pedro_Bettencourt",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Pedro_Bettencourt"
+  },
+  "team": "Oyonnax Rugby",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:30:59+00:00",
+  "years_at_club": 5.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2019,
+    "years": 5.0
+   },
+   "wikipedia_en": {
+    "since": 2019,
+    "years": 5.0
+   }
+  }
+ },
  "pedro-delgado": {
   "caps": null,
   "caps_by_source": {},
@@ -46585,6 +52164,215 @@
    "wikipedia_en": {
     "since": 2022,
     "years": 5.0
+   }
+  }
+ },
+ "peter-lakai": {
+  "age": 23,
+  "caps": 20,
+  "caps_by_source": {
+   "allrugby": 20,
+   "wikipedia_en": 20
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2022,
+  "clubs": [
+   {
+    "club": "Wellington Lions",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Hurricanes",
+    "end": null,
+    "source": "allrugby",
+    "start": 2025
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 5,
+  "honours_by_source": {
+   "wikipedia_fr": 5
+  },
+  "name": "Peter Lakai",
+  "national_team": "New Zealand",
+  "nationality": "Nouvelle-Zélande",
+  "overridden": [],
+  "position": "3ème ligne",
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/peter-lakai-14619.html",
+   "rugbypass": "https://www.rugbypass.com/players/peter-lakai/",
+   "wikidata": "https://www.wikidata.org/wiki/Q114905044",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Peter_Lakai",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Peter_Lakai"
+  },
+  "team": "Hurricanes",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:39:44+00:00",
+  "years_at_club": 8.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2022,
+    "years": 8.0
+   }
+  }
+ },
+ "peter-samu": {
+  "caps": 33,
+  "caps_by_source": {
+   "wikipedia_en": 33
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2023,
+  "clubs": [
+   {
+    "apps": 40,
+    "club": "",
+    "end": 2017,
+    "source": "wikipedia-en",
+    "start": 2014
+   },
+   {
+    "apps": 33,
+    "club": "",
+    "end": 2018,
+    "source": "wikipedia-en",
+    "start": 2016
+   },
+   {
+    "apps": 10,
+    "club": "Canberra Vikings",
+    "end": 2019,
+    "source": "wikipedia-en",
+    "start": 2018
+   },
+   {
+    "apps": 69,
+    "club": "",
+    "end": 2023,
+    "source": "wikipedia-en",
+    "start": 2019
+   },
+   {
+    "apps": 44,
+    "club": "Bordeaux Bègles",
+    "end": 2026,
+    "source": "wikipedia-en",
+    "start": 2023
+   },
+   {
+    "apps": 12,
+    "club": "Waratahs",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2026
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 5,
+  "honours_by_source": {
+   "wikipedia_en": 1,
+   "wikipedia_fr": 5
+  },
+  "name": "Peter Samu",
+  "national_team": "Australia",
+  "overridden": [],
+  "schema": 3,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/peter-samu/",
+   "wikidata": "https://www.wikidata.org/wiki/Q21622689",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Pete_Samu",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Peter_Samu"
+  },
+  "team": "Union Bordeaux Bègles",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:31:07+00:00",
+  "years_at_club": 3.0,
+  "years_by_source": {
+   "wikipedia_en": {
+    "since": 2023,
+    "years": 3.0
    }
   }
  },
@@ -47001,6 +52789,29 @@
     "years": 10.0
    }
   }
+ },
+ "phoenix-damon-battye": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Phoenix Damon Battye",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Oyonnax Rugby",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:31:16+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
  },
  "pia-tapsell": {
   "caps": null,
@@ -47538,6 +53349,62 @@
    "allrugby": {
     "since": 2012,
     "years": 7.0
+   }
+  }
+ },
+ "pierre-pacheco": {
+  "age": null,
+  "caps": 0,
+  "caps_by_source": {
+   "allrugby": 0
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2023,
+  "clubs": [
+   {
+    "club": "US Colomiers",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2014
+   },
+   {
+    "club": "Lyon Olympique Universitaire Rugby",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Oyonnax Rugby",
+    "end": null,
+    "source": "allrugby",
+    "start": 2025
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Pierre Pacheco",
+  "national_team": null,
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/pierre-pacheco-6586.html",
+   "wikidata": "https://www.wikidata.org/wiki/Q95721094",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Pierre-Samuel_Pacheco"
+  },
+  "team": "Lyon OU",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:33:24+00:00",
+  "years_at_club": 2.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2023,
+    "years": 2.0
    }
   }
  },
@@ -48107,6 +53974,96 @@
    }
   }
  },
+ "piula-faasalele": {
+  "age": 38,
+  "caps": 18,
+  "caps_by_source": {
+   "allrugby": 18,
+   "wikipedia_en": 18
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2016,
+  "clubs": [
+   {
+    "club": "Niort RC",
+    "end": 2009,
+    "source": "allrugby",
+    "start": 2008
+   },
+   {
+    "club": "Stade Rochelais",
+    "end": 2012,
+    "source": "allrugby",
+    "start": 2009
+   },
+   {
+    "club": "Castres Olympique",
+    "end": 2016,
+    "source": "allrugby",
+    "start": 2012
+   },
+   {
+    "club": "Stade Toulousain",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2016
+   },
+   {
+    "club": "Union Sportive Arlequins Perpignanais",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Stade Toulousain",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Biarritz Olympique Pays Basque",
+    "end": null,
+    "source": "allrugby",
+    "start": 2024
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 4,
+  "honours_by_source": {
+   "wikipedia_en": 1,
+   "wikipedia_fr": 4
+  },
+  "name": "Piula Faasalele",
+  "national_team": "Samoa",
+  "nationality": "Samoa",
+  "overridden": [],
+  "position": "2ème ligne",
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/piula-faasalele-1337.html",
+   "rugbypass": "https://www.rugbypass.com/players/piula-faasalele/",
+   "wikidata": "https://www.wikidata.org/wiki/Q19518957",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Piula_Faʻasalele",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Piula_Faasalele"
+  },
+  "team": "Stade Toulousain",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:33:28+00:00",
+  "years_at_club": 4.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2016,
+    "years": 4.0
+   },
+   "wikipedia_en": {
+    "since": 2016,
+    "years": 3.0
+   }
+  }
+ },
  "ponipate-loganimasi": {
   "caps": null,
   "caps_by_source": {},
@@ -48491,6 +54448,142 @@
    }
   }
  },
+ "raymond-tuputupu": {
+  "age": null,
+  "caps": 0,
+  "caps_by_source": {
+   "allrugby": 0
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2020,
+  "clubs": [
+   {
+    "club": "Manawatu Turbos",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Manawatu Turbos",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Manawatu Turbos",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Manawatu Turbos",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Manawatu Turbos",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Manawatu Turbos",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Manawatu Turbos",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Hurricanes",
+    "end": null,
+    "source": "allrugby",
+    "start": 2026
+   },
+   {
+    "club": "Manawatu Turbos",
+    "end": null,
+    "source": "allrugby",
+    "start": 2026
+   },
+   {
+    "club": "Hurricanes",
+    "end": null,
+    "source": "allrugby",
+    "start": 2026
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Raymond Tuputupu",
+  "national_team": "",
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/raymond-tuputupu-13458.html",
+   "rugbypass": "https://www.rugbypass.com/players/raymond-tuputupu/",
+   "wikidata": "https://www.wikidata.org/wiki/Q111129196",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Raymond_Tuputupu"
+  },
+  "team": "Hurricanes",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:39:52+00:00",
+  "years_at_club": 9.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2020,
+    "years": 9.0
+   }
+  }
+ },
  "reda-wardi": {
   "caps": null,
   "caps_by_source": {},
@@ -48695,6 +54788,29 @@
   "team": "Aviron Bayonnais",
   "trained_at_club": null,
   "updated_at": "2026-12-07T22:23:49+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "remi-bourdeau-aviron-bayonnais": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Remi Bourdeau | Aviron Bayonnais",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-french-top-14",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:37:24+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -49044,6 +55160,29 @@
    }
   }
  },
+ "reuben-morgan-william": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Reuben Morgan-William",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Ospreys",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:40:34+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "reuben-morgan-williams": {
   "caps": null,
   "caps_by_source": {},
@@ -49065,6 +55204,29 @@
   "team": "Ospreys",
   "trained_at_club": null,
   "updated_at": "2026-12-05T11:34:37+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "reuben-morgan-williams-ospreys": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Reuben Morgan-Williams | Ospreys",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-uk-premiership-championship",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:37:27+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -49204,6 +55366,29 @@
    }
   }
  },
+ "rhys-davies-ospreys": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Rhys Davies | Ospreys",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-uk-premiership-championship",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:37:30+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "rhys-henry": {
   "caps": null,
   "caps_by_source": {},
@@ -49225,6 +55410,29 @@
   "team": "Ospreys",
   "trained_at_club": null,
   "updated_at": "2026-12-05T13:14:16+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "rhys-henry-ospreys": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Rhys Henry | Ospreys",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-uk-premiership-championship",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:37:32+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -49477,6 +55685,206 @@
    }
   }
  },
+ "richard-judd": {
+  "age": null,
+  "caps": 0,
+  "caps_by_source": {
+   "allrugby": 0
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2017,
+  "clubs": [
+   {
+    "club": "Hurricanes",
+    "end": 2018,
+    "source": "allrugby",
+    "start": 2017
+   },
+   {
+    "club": "Bay of Plenty Steamers",
+    "end": 2018,
+    "source": "allrugby",
+    "start": 2018
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Bay of Plenty Steamers",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Tokyo Sungoliath",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Tokyo Sungoliath",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "San Diego Legion",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Bay of Plenty Steamers",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "San Diego Legion",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Bay of Plenty Steamers",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "San Diego Legion",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Bay of Plenty Steamers",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "San Diego Legion",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Bay of Plenty Steamers",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Rugby Club Vannes",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Bay of Plenty Steamers",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Rugby Club Vannes",
+    "end": null,
+    "source": "allrugby",
+    "start": 2026
+   },
+   {
+    "club": "Bay of Plenty Steamers",
+    "end": null,
+    "source": "allrugby",
+    "start": 2026
+   },
+   {
+    "club": "Chiefs",
+    "end": null,
+    "source": "allrugby",
+    "start": 2026
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Richard Judd",
+  "national_team": null,
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/richard-judd-6805.html",
+   "rugbypass": "https://www.rugbypass.com/players/richard-judd/",
+   "wikidata": "https://www.wikidata.org/wiki/Q51530476",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Richard_Judd"
+  },
+  "team": "Hurricanes",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:40:00+00:00",
+  "years_at_club": 5.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2017,
+    "years": 5.0
+   },
+   "wikipedia_en": {
+    "since": 2018,
+    "years": 6.0
+   }
+  }
+ },
  "richie-arnold": {
   "age": 36,
   "caps": 9,
@@ -49692,6 +56100,130 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "riley-higgins": {
+  "age": null,
+  "caps": 0,
+  "caps_by_source": {
+   "allrugby": 0
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2021,
+  "clubs": [
+   {
+    "club": "Hurricanes",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Hurricanes",
+    "end": null,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Edimbourg Rugby",
+    "end": null,
+    "source": "allrugby",
+    "start": 2026
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Riley Higgins",
+  "national_team": null,
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/riley-higgins-13673.html",
+   "rugbypass": "https://www.rugbypass.com/players/riley-higgins/",
+   "wikidata": "https://www.wikidata.org/wiki/Q111904619",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Riley_Higgins"
+  },
+  "team": "Hurricanes",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:40:08+00:00",
+  "years_at_club": 9.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2021,
+    "years": 9.0
+   }
+  }
+ },
  "rio-dyer": {
   "caps": null,
   "caps_by_source": {},
@@ -49713,6 +56245,29 @@
   "team": "Dragons",
   "trained_at_club": null,
   "updated_at": "2026-12-07T22:22:29+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "ro-masivesi-dakuwaqa": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Ro Masivesi Dakuwaqa",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Montpellier Hérault Rugby",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:33:38+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -50075,6 +56630,29 @@
     "years": 6.0
    }
   }
+ },
+ "romain-briatte-stade-francais": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Romain Briatte | Stade Francais",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-french-top-14",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:37:35+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
  },
  "romain-buros": {
   "caps": null,
@@ -50643,6 +57221,29 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "ruan-ackerman": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Ruan Ackerman",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Gloucester Rugby",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:31:33+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "ruan-ackermann": {
   "caps": null,
   "caps_by_source": {},
@@ -50666,6 +57267,186 @@
   "updated_at": "2026-12-07T21:53:28+00:00",
   "years_at_club": null,
   "years_by_source": {}
+ },
+ "ruben-love": {
+  "age": null,
+  "caps": 13,
+  "caps_by_source": {
+   "allrugby": 11,
+   "wikipedia_en": 13
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2020,
+  "clubs": [
+   {
+    "club": "Wellington Lions",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Hurricanes",
+    "end": null,
+    "source": "allrugby",
+    "start": 2025
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 3,
+  "honours_by_source": {
+   "wikipedia_fr": 3
+  },
+  "name": "Ruben Love",
+  "national_team": "Māori All Blacks",
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/ruben-love-11038.html",
+   "rugbypass": "https://www.rugbypass.com/players/ruben-love/",
+   "wikidata": "https://www.wikidata.org/wiki/Q99937592",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Ruben_Love",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Ruben_Love"
+  },
+  "team": "Hurricanes",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:40:17+00:00",
+  "years_at_club": 12.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2020,
+    "years": 12.0
+   },
+   "wikipedia_en": {
+    "since": 2021,
+    "years": 6.0
+   }
+  }
  },
  "rueben-morgan-williams": {
   "caps": null,
@@ -51812,6 +58593,55 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "sam-parry-ospreys": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Sam Parry | Ospreys",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-uk-premiership-championship",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:37:37+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "sam-perry": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Sam Perry",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {
+   "wikidata": "https://www.wikidata.org/wiki/Q16882581",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Samuel_Perry"
+  },
+  "team": "Ospreys",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:38:42+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "sam-riley": {
   "caps": null,
   "caps_by_source": {},
@@ -52242,6 +59072,78 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "samuel-whitelock": {
+  "caps": 153,
+  "caps_by_source": {
+   "wikidata": 153,
+   "wikipedia_en": 153
+  },
+  "captain": true,
+  "captain_matches": 0,
+  "captain_text": true,
+  "club_since": 2024,
+  "clubs": [
+   {
+    "apps": 22,
+    "club": "Canterbury",
+    "end": 2023,
+    "source": "wikipedia-en",
+    "start": 2008
+   },
+   {
+    "apps": 180,
+    "club": "Crusaders",
+    "end": 2023,
+    "source": "wikipedia-en",
+    "start": 2010
+   },
+   {
+    "apps": 5,
+    "club": "Panasonic Wild Knights",
+    "end": 2020,
+    "source": "wikipedia-en",
+    "start": 2020
+   },
+   {
+    "apps": 13,
+    "club": "Pau",
+    "end": 2024,
+    "source": "wikipedia-en",
+    "start": 2024
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 22,
+  "honours_by_source": {
+   "wikipedia_en": 22,
+   "wikipedia_fr": 21
+  },
+  "name": "Samuel Whitelock",
+  "national_team": "New Zealand",
+  "overridden": [],
+  "schema": 3,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/samuel-whitelock/",
+   "wikidata": "https://www.wikidata.org/wiki/Q151533",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Sam_Whitelock",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Sam_Whitelock"
+  },
+  "team": "Section Paloise",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:36:11+00:00",
+  "years_at_club": 1.0,
+  "years_by_source": {
+   "wikidata": {
+    "since": 2023,
+    "years": 1.0
+   },
+   "wikipedia_en": {
+    "since": 2024,
+    "years": 1.0
+   }
+  }
+ },
  "samuel-williams": {
   "caps": null,
   "caps_by_source": {},
@@ -52350,6 +59252,78 @@
   "updated_at": "2026-12-07T21:55:32+00:00",
   "years_at_club": null,
   "years_by_source": {}
+ },
+ "santi-socino": {
+  "age": 34,
+  "caps": 7,
+  "caps_by_source": {
+   "allrugby": 7
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2020,
+  "clubs": [
+   {
+    "club": "Newcastle",
+    "end": 2018,
+    "source": "allrugby",
+    "start": 2017
+   },
+   {
+    "club": "Jaguares",
+    "end": 2018,
+    "source": "allrugby",
+    "start": 2018
+   },
+   {
+    "club": "Newcastle",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Jaguares",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Gloucester Rugby",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Sporting Union Agenais",
+    "end": null,
+    "source": "allrugby",
+    "start": 2024
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Santi Socino",
+  "national_team": null,
+  "nationality": "Argentine",
+  "overridden": [],
+  "position": "talonneur",
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/santi-socino-5724.html"
+  },
+  "team": "Gloucester Rugby",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:38:57+00:00",
+  "years_at_club": 4.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2020,
+    "years": 4.0
+   }
+  }
  },
  "santiago-arata-perrone": {
   "caps": null,
@@ -53247,6 +60221,29 @@
    }
   }
  },
+ "sean-lonsdale-dragons": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Sean Lonsdale | Dragons",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Dragons",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:40:53+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "sean-withy": {
   "age": null,
   "caps": 0,
@@ -53534,6 +60531,29 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "seb-blake-gloucester": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Seb Blake | Gloucester",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-uk-premiership-championship",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:37:40+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "seb-davies": {
   "age": 30,
   "caps": 18,
@@ -53793,6 +60813,79 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "sefanaia-naivalu": {
+  "caps": 9,
+  "caps_by_source": {
+   "wikipedia_en": 9
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2019,
+  "clubs": [
+   {
+    "apps": 9,
+    "club": "Melbourne Rising",
+    "end": 2018,
+    "source": "wikipedia-en",
+    "start": 2014
+   },
+   {
+    "apps": 46,
+    "club": "",
+    "end": 2018,
+    "source": "wikipedia-en",
+    "start": 2015
+   },
+   {
+    "apps": 13,
+    "club": "",
+    "end": 2019,
+    "source": "wikipedia-en",
+    "start": 2019
+   },
+   {
+    "apps": 50,
+    "club": "Stade Français Paris",
+    "end": 2024,
+    "source": "wikipedia-en",
+    "start": 2019
+   },
+   {
+    "apps": 9,
+    "club": "US Carcassonne",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2024
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 1,
+  "honours_by_source": {
+   "wikipedia_fr": 1
+  },
+  "name": "Sefanaia Naivalu",
+  "national_team": "Australia",
+  "overridden": [],
+  "schema": 3,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/sefanaia-naivalu/",
+   "wikidata": "https://www.wikidata.org/wiki/Q18637778",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Sefa_Naivalu",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Sefanaia_Naivalu"
+  },
+  "team": "Stade Français",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:33:40+00:00",
+  "years_at_club": 5.0,
+  "years_by_source": {
+   "wikipedia_en": {
+    "since": 2019,
+    "years": 5.0
+   }
+  }
+ },
  "seilala-lam": {
   "caps": null,
   "caps_by_source": {},
@@ -54037,6 +61130,78 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "setareki-bituniyata": {
+  "age": null,
+  "caps": 2,
+  "caps_by_source": {
+   "allrugby": 2
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2023,
+  "clubs": [
+   {
+    "club": "FIDJI 7's",
+    "end": 2017,
+    "source": "allrugby",
+    "start": 2016
+   },
+   {
+    "club": "Rugby Club Massy Essonne",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2017
+   },
+   {
+    "club": "CA Brive Corrèze Limousin",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Stade Toulousain",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Provence Rugby",
+    "end": null,
+    "source": "allrugby",
+    "start": 2025
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 3,
+  "honours_by_source": {
+   "wikipedia_fr": 3
+  },
+  "name": "Setareki Bituniyata",
+  "national_team": null,
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/setareki-bituniyata-5258.html",
+   "rugbypass": "https://www.rugbypass.com/players/setareki-bituniyata/",
+   "wikidata": "https://www.wikidata.org/wiki/Q101083959",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Setareki_Bituniyata"
+  },
+  "team": "Stade Toulousain",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:33:48+00:00",
+  "years_at_club": 2.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2023,
+    "years": 2.0
+   }
+  }
+ },
  "setariki-tuicuvu": {
   "caps": null,
   "caps_by_source": {},
@@ -54251,6 +61416,59 @@
    "wikipedia_en": {
     "since": 2018,
     "years": 9.0
+   }
+  }
+ },
+ "shaunagh-brown": {
+  "caps": 30,
+  "caps_by_source": {
+   "wikipedia_en": 30
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2017,
+  "clubs": [
+   {
+    "apps": null,
+    "club": "Aylesford Bulls",
+    "end": 2017,
+    "source": "wikipedia-en",
+    "start": 2016
+   },
+   {
+    "apps": 44,
+    "club": "Harlequins",
+    "end": 2023,
+    "source": "wikipedia-en",
+    "start": 2017
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Shaunagh Brown",
+  "national_team": "England",
+  "overridden": [],
+  "schema": 3,
+  "sources": {
+   "wikidata": "https://www.wikidata.org/wiki/Q84435031",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Shaunagh_Brown",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Shaunagh_Brown"
+  },
+  "team": "Harlequins W",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:41:45+00:00",
+  "years_at_club": 6.0,
+  "years_by_source": {
+   "wikidata": {
+    "since": 2016,
+    "years": 11.0
+   },
+   "wikipedia_en": {
+    "since": 2017,
+    "years": 6.0
    }
   }
  },
@@ -54693,6 +61911,121 @@
    }
   }
  },
+ "sio-tomkinson": {
+  "age": null,
+  "caps": 0,
+  "caps_by_source": {
+   "allrugby": 0,
+   "wikipedia_en": 0
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2022,
+  "clubs": [
+   {
+    "club": "Highlanders",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2016
+   },
+   {
+    "club": "Otago",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Highlanders",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Otago",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Highlanders",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Otago",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Highlanders",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Otago",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Highlanders",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Dragons RFC",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Western Force",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Sporting Union Agenais",
+    "end": null,
+    "source": "allrugby",
+    "start": 2025
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Sio Tomkinson",
+  "national_team": "South Island",
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/sio-tomkinson-6848.html",
+   "wikidata": "https://www.wikidata.org/wiki/Q21623138",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Sio_Tomkinson"
+  },
+  "team": "Dragons",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:40:56+00:00",
+  "years_at_club": 2.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2022,
+    "years": 2.0
+   },
+   "wikipedia_en": {
+    "since": 2022,
+    "years": 2.0
+   }
+  }
+ },
  "sione-kalamafoni": {
   "caps": null,
   "caps_by_source": {},
@@ -54851,6 +62184,79 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "sitiveni-mafi": {
+  "caps": 41,
+  "caps_by_source": {
+   "wikipedia_en": 41
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [
+   {
+    "apps": 81,
+    "club": "",
+    "end": 2014,
+    "source": "wikipedia-en",
+    "start": 2010
+   },
+   {
+    "apps": 8,
+    "club": "",
+    "end": 2014,
+    "source": "wikipedia-en",
+    "start": 2014
+   },
+   {
+    "apps": 26,
+    "club": "",
+    "end": 2016,
+    "source": "wikipedia-en",
+    "start": 2015
+   },
+   {
+    "apps": 56,
+    "club": "",
+    "end": 2019,
+    "source": "wikipedia-en",
+    "start": 2016
+   },
+   {
+    "apps": 45,
+    "club": "",
+    "end": 2022,
+    "source": "wikipedia-en",
+    "start": 2019
+   },
+   {
+    "apps": 16,
+    "club": "",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2022
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 2,
+  "honours_by_source": {
+   "wikipedia_en": 2
+  },
+  "name": "Sitiveni Mafi",
+  "national_team": "Tonga",
+  "overridden": [],
+  "schema": 3,
+  "sources": {
+   "wikidata": "https://www.wikidata.org/wiki/Q7613228",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Steve_Mafi"
+  },
+  "team": "Oyonnax Rugby",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:31:18+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "siva-naulago": {
   "caps": null,
   "caps_by_source": {},
@@ -54946,6 +62352,116 @@
   "team": "03-04-2023-proyecto-social-deportivo-barrio-31-special-event",
   "trained_at_club": true,
   "updated_at": "2026-12-08T11:39:10+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "siyamthanda-kolisi": {
+  "caps": 111,
+  "caps_by_source": {
+   "wikipedia_en": 111
+  },
+  "captain": true,
+  "captain_matches": 0,
+  "captain_text": true,
+  "club_since": 2023,
+  "clubs": [
+   {
+    "apps": 34,
+    "club": "",
+    "end": 2021,
+    "source": "wikipedia-en",
+    "start": 2011
+   },
+   {
+    "apps": 118,
+    "club": "",
+    "end": 2020,
+    "source": "wikipedia-en",
+    "start": 2012
+   },
+   {
+    "apps": 31,
+    "club": "",
+    "end": 2023,
+    "source": "wikipedia-en",
+    "start": 2021
+   },
+   {
+    "apps": 18,
+    "club": "Racing 92",
+    "end": 2024,
+    "source": "wikipedia-en",
+    "start": 2023
+   },
+   {
+    "apps": 26,
+    "club": "",
+    "end": 2026,
+    "source": "wikipedia-en",
+    "start": 2024
+   },
+   {
+    "apps": 3,
+    "club": "",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2026
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 24,
+  "honours_by_source": {
+   "wikipedia_en": 24,
+   "wikipedia_fr": 3
+  },
+  "name": "Siyamthanda Kolisi",
+  "national_team": "",
+  "overridden": [],
+  "schema": 3,
+  "sources": {
+   "wikidata": "https://www.wikidata.org/wiki/Q7533339",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Siya_Kolisi",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Siya_Kolisi"
+  },
+  "team": "Racing 92",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:33:57+00:00",
+  "years_at_club": 1.0,
+  "years_by_source": {
+   "wikidata": {
+    "since": 2023,
+    "years": 1.0
+   },
+   "wikipedia_en": {
+    "since": 2023,
+    "years": 1.0
+   }
+  }
+ },
+ "smith": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Smith",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {
+   "wikidata": "https://www.wikidata.org/wiki/Q217465",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Smith"
+  },
+  "team": "Harlequins",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:38:27+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -56714,6 +64230,29 @@
    }
   }
  },
+ "tevita-malaefoou-tatafu": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Tevita Malaefoou Tatafu",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Union Bordeaux Bègles",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:31:22+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "tevita-ratuva": {
   "caps": null,
   "caps_by_source": {},
@@ -56784,6 +64323,120 @@
   "updated_at": "2026-12-08T11:47:40+00:00",
   "years_at_club": null,
   "years_by_source": {}
+ },
+ "thaakir-abrahams": {
+  "age": null,
+  "caps": 0,
+  "caps_by_source": {
+   "allrugby": 0
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2023,
+  "clubs": [
+   {
+    "club": "Sharks Rugby Club",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Lyon Olympique Universitaire Rugby",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Munster Rugby",
+    "end": null,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Bulls",
+    "end": null,
+    "source": "allrugby",
+    "start": 2026
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 1,
+  "honours_by_source": {
+   "wikipedia_fr": 1
+  },
+  "name": "Thaakir Abrahams",
+  "national_team": null,
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/thaakir-abrahams-8050.html",
+   "rugbypass": "https://www.rugbypass.com/players/thaakir-abrahams/",
+   "wikidata": "https://www.wikidata.org/wiki/Q100251660",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Thaakir_Abrahams",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Thaakir_Abrahams"
+  },
+  "team": "Lyon OU",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:34:01+00:00",
+  "years_at_club": 1.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2023,
+    "years": 1.0
+   }
+  }
+ },
+ "theo-attissogbe": {
+  "caps": 20,
+  "caps_by_source": {
+   "wikipedia_en": 20
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2023,
+  "clubs": [
+   {
+    "apps": 65,
+    "club": "Pau",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2023
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 4,
+  "honours_by_source": {
+   "wikipedia_en": 2,
+   "wikipedia_fr": 4
+  },
+  "name": "Theo Attissogbe",
+  "national_team": "France",
+  "overridden": [],
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "rugbypass": "https://www.rugbypass.com/players/theo-attissogbe/",
+   "wikidata": "https://www.wikidata.org/wiki/Q116305126",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Théo_Attissogbe",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Théo_Attissogbe"
+  },
+  "team": "Section Paloise",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:36:20+00:00",
+  "years_at_club": 4.0,
+  "years_by_source": {
+   "wikipedia_en": {
+    "since": 2023,
+    "years": 4.0
+   }
+  }
  },
  "theo-bastardie": {
   "age": 26,
@@ -56988,6 +64641,29 @@
   "team": "Lyon Olympique Universitaire",
   "trained_at_club": null,
   "updated_at": "2026-12-06T10:29:36+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "theo-ntamack-muyenga": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Theo Ntamack Muyenga",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Stade Toulousain",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:34:10+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -58273,6 +65949,71 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "thomas-staniforth": {
+  "age": 32,
+  "caps": 5,
+  "caps_by_source": {
+   "allrugby": 5,
+   "wikipedia_en": 5
+  },
+  "captain": true,
+  "captain_matches": 0,
+  "captain_text": true,
+  "club_since": 2020,
+  "clubs": [
+   {
+    "club": "Brumbies",
+    "end": 2017,
+    "source": "allrugby",
+    "start": 2013
+   },
+   {
+    "club": "New South Wales Waratahs",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2017
+   },
+   {
+    "club": "Castres Olympique",
+    "end": null,
+    "source": "allrugby",
+    "start": 2020
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 4,
+  "honours_by_source": {
+   "wikipedia_en": 1,
+   "wikipedia_fr": 4
+  },
+  "name": "Thomas Staniforth",
+  "national_team": "France",
+  "nationality": "France",
+  "overridden": [],
+  "position": "2ème ligne",
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/thomas-staniforth-6723.html",
+   "wikidata": "https://www.wikidata.org/wiki/Q16971726",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Tom_Staniforth",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Tom_Staniforth"
+  },
+  "team": "Castres Olympique",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:34:12+00:00",
+  "years_at_club": 7.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2020,
+    "years": 7.0
+   },
+   "wikipedia_en": {
+    "since": 2021,
+    "years": 1.0
+   }
+  }
+ },
  "tiaan-jacobs": {
   "caps": null,
   "caps_by_source": {},
@@ -58439,6 +66180,29 @@
     "years": 3.0
    }
   }
+ },
+ "titi-lamositele-montpellier-herault-rugby": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Titi Lamositele | Montpellier Herault Rugby",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-french-top-14",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:37:42+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
  },
  "toby-fricker": {
   "age": 31,
@@ -58718,6 +66482,29 @@
   "team": "Ospreys",
   "trained_at_club": false,
   "updated_at": "2026-12-05T13:15:02+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "tom-botha-ospreys": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Tom Botha | Ospreys",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "20-02-2024-uk-premiership-championship",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:37:46+00:00",
   "years_at_club": null,
   "years_by_source": {}
  },
@@ -59505,6 +67292,79 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "trevor-nyakane": {
+  "age": 37,
+  "caps": 66,
+  "caps_by_source": {
+   "allrugby": 65,
+   "wikipedia_en": 66
+  },
+  "captain": true,
+  "captain_matches": 0,
+  "captain_text": true,
+  "club_since": 2021,
+  "clubs": [
+   {
+    "club": "Central Cheetahs",
+    "end": 2014,
+    "source": "allrugby",
+    "start": 2013
+   },
+   {
+    "club": "Bulls",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2014
+   },
+   {
+    "club": "Racing 92",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Sharks Rugby Club",
+    "end": null,
+    "source": "allrugby",
+    "start": 2024
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 9,
+  "honours_by_source": {
+   "wikipedia_en": 9,
+   "wikipedia_fr": 4
+  },
+  "name": "Trevor Nyakane",
+  "national_team": "",
+  "nationality": "Afrique du sud",
+  "overridden": [],
+  "position": "pilier",
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/trevor-nyakane-3766.html",
+   "rugbypass": "https://www.rugbypass.com/players/trevor-nyakane/",
+   "wikidata": "https://www.wikidata.org/wiki/Q7839352",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Trevor_Nyakane",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Trevor_Nyakane"
+  },
+  "team": "Racing 92",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:34:16+00:00",
+  "years_at_club": 3.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2021,
+    "years": 3.0
+   },
+   "wikipedia_en": {
+    "since": 2011,
+    "years": 1.0
+   }
+  }
+ },
  "treyvon-pritchard": {
   "caps": null,
   "caps_by_source": {},
@@ -60126,6 +67986,74 @@
   "updated_at": "2026-12-06T10:30:20+00:00",
   "years_at_club": null,
   "years_by_source": {}
+ },
+ "ugo-vignolles": {
+  "age": null,
+  "caps": 0,
+  "caps_by_source": {
+   "allrugby": 0
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2015,
+  "clubs": [
+   {
+    "club": "Ecole de Rugby du Pic Saint-Loup",
+    "end": 2015,
+    "source": "allrugby",
+    "start": 2012
+   },
+   {
+    "club": "Lyon Olympique Universitaire Rugby",
+    "end": 2018,
+    "source": "allrugby",
+    "start": 2015
+   },
+   {
+    "club": "Montpellier Hérault Rugby",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2018
+   },
+   {
+    "club": "Lyon Olympique Universitaire Rugby",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "USON Nevers Rugby",
+    "end": null,
+    "source": "allrugby",
+    "start": 2024
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Ugo Vignolles",
+  "national_team": null,
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/ugo-vignolles-9834.html",
+   "rugbypass": "https://www.rugbypass.com/players/ugo-vignolles/"
+  },
+  "team": "Lyon OU",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:34:26+00:00",
+  "years_at_club": 7.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2015,
+    "years": 7.0
+   }
+  }
  },
  "uini-atonio": {
   "caps": null,
@@ -61046,6 +68974,78 @@
    }
   }
  },
+ "victor-lebas": {
+  "age": null,
+  "caps": 0,
+  "caps_by_source": {
+   "allrugby": 0
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2022,
+  "clubs": [
+   {
+    "club": "CA Brive Corrèze Limousin",
+    "end": 2016,
+    "source": "allrugby",
+    "start": 2011
+   },
+   {
+    "club": "Soyaux-Angoulême XV Charente",
+    "end": 2018,
+    "source": "allrugby",
+    "start": 2016
+   },
+   {
+    "club": "CA Brive Corrèze Limousin",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2018
+   },
+   {
+    "club": "Oyonnax Rugby",
+    "end": null,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "CA Périgueux Dordogne",
+    "end": null,
+    "source": "allrugby",
+    "start": 2026
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 4,
+  "honours_by_source": {
+   "wikipedia_fr": 4
+  },
+  "name": "Victor Lebas",
+  "national_team": null,
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/victor-lebas-1304.html",
+   "rugbypass": "https://www.rugbypass.com/players/victor-lebas/",
+   "wikidata": "https://www.wikidata.org/wiki/Q15992453",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Victor_Lebas"
+  },
+  "team": "Oyonnax Rugby",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:31:25+00:00",
+  "years_at_club": 5.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2022,
+    "years": 5.0
+   }
+  }
+ },
  "victor-sekekete": {
   "age": null,
   "caps": 0,
@@ -61291,6 +69291,90 @@
    "wikipedia_en": {
     "since": 2023,
     "years": 4.0
+   }
+  }
+ },
+ "vivien-devisme": {
+  "age": null,
+  "caps": 0,
+  "caps_by_source": {
+   "allrugby": 0
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2019,
+  "clubs": [
+   {
+    "club": "Amicale Rugby Calaisien",
+    "end": 2009,
+    "source": "allrugby",
+    "start": 2007
+   },
+   {
+    "club": "US Colomiers",
+    "end": 2012,
+    "source": "allrugby",
+    "start": 2009
+   },
+   {
+    "club": "Union Sportive Arlequins Perpignanais",
+    "end": 2014,
+    "source": "allrugby",
+    "start": 2013
+   },
+   {
+    "club": "Soyaux-Angoulême XV Charente",
+    "end": 2016,
+    "source": "allrugby",
+    "start": 2014
+   },
+   {
+    "club": "CA Brive Corrèze Limousin",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2016
+   },
+   {
+    "club": "Lyon Olympique Universitaire Rugby",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Soyaux-Angoulême XV Charente",
+    "end": null,
+    "source": "allrugby",
+    "start": 2024
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 1,
+  "honours_by_source": {
+   "wikipedia_fr": 1
+  },
+  "name": "Vivien Devisme",
+  "national_team": null,
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/vivien-devisme-4523.html",
+   "rugbypass": "https://www.rugbypass.com/players/vivien-devisme/",
+   "wikidata": "https://www.wikidata.org/wiki/Q104640934",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Vivien_Devisme"
+  },
+  "team": "Lyon OU",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:34:33+00:00",
+  "years_at_club": 5.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2019,
+    "years": 5.0
    }
   }
  },
@@ -61797,6 +69881,92 @@
   "updated_at": "2026-12-05T19:37:32+00:00",
   "years_at_club": null,
   "years_by_source": {}
+ },
+ "walker": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Walker",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {
+   "wikidata": "https://www.wikidata.org/wiki/Q223941",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Walker"
+  },
+  "team": "Harlequins",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:38:30+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
+ "wame-naituvi": {
+  "age": null,
+  "caps": 0,
+  "caps_by_source": {
+   "allrugby": 0
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2023,
+  "clubs": [
+   {
+    "club": "ASM Clermont Auvergne",
+    "end": 2017,
+    "source": "allrugby",
+    "start": 2016
+   },
+   {
+    "club": "Stade Montois Rugby Pro",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2017
+   },
+   {
+    "club": "Racing 92",
+    "end": null,
+    "source": "allrugby",
+    "start": 2023
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 2,
+  "honours_by_source": {
+   "wikipedia_fr": 2
+  },
+  "name": "Wame Naituvi",
+  "national_team": null,
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/wame-naituvi-5192.html",
+   "rugbypass": "https://www.rugbypass.com/players/wame-naituvi/",
+   "wikidata": "https://www.wikidata.org/wiki/Q130309032",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Wame_Naituvi"
+  },
+  "team": "Racing 92",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:34:42+00:00",
+  "years_at_club": 4.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2023,
+    "years": 4.0
+   }
+  }
  },
  "wandrille-picault": {
   "age": null,
@@ -62873,6 +71043,72 @@
   "years_at_club": null,
   "years_by_source": {}
  },
+ "william-skelton": {
+  "caps": 37,
+  "caps_by_source": {
+   "wikipedia_en": 37
+  },
+  "captain": true,
+  "captain_matches": 0,
+  "captain_text": true,
+  "club_since": 2020,
+  "clubs": [
+   {
+    "apps": 5,
+    "club": "Sydney Stars",
+    "end": 2015,
+    "source": "wikipedia-en",
+    "start": 2014
+   },
+   {
+    "apps": 5,
+    "club": "Western Sydney Rams",
+    "end": 2016,
+    "source": "wikipedia-en",
+    "start": 2016
+   },
+   {
+    "apps": 77,
+    "club": "Saracens",
+    "end": 2020,
+    "source": "wikipedia-en",
+    "start": 2017
+   },
+   {
+    "apps": 120,
+    "club": "La Rochelle",
+    "end": null,
+    "source": "wikipedia-en",
+    "start": 2020
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": 10,
+  "honours_by_source": {
+   "wikipedia_en": 10,
+   "wikipedia_fr": 9
+  },
+  "name": "William Skelton",
+  "national_team": "Australia",
+  "overridden": [],
+  "schema": 3,
+  "sources": {
+   "wikidata": "https://www.wikidata.org/wiki/Q16235024",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Will_Skelton",
+   "wikipedia_fr": "https://fr.wikipedia.org/wiki/Will_Skelton"
+  },
+  "team": "Stade Rochelais",
+  "trained_at_club": false,
+  "updated_at": "2026-12-08T22:34:50+00:00",
+  "years_at_club": 7.0,
+  "years_by_source": {
+   "wikipedia_en": {
+    "since": 2020,
+    "years": 7.0
+   }
+  }
+ },
  "william-wavrin": {
   "age": null,
   "caps": 0,
@@ -62959,6 +71195,29 @@
    }
   }
  },
+ "williams-harry": {
+  "caps": null,
+  "caps_by_source": {},
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": null,
+  "clubs": [],
+  "failed_sources": [],
+  "found": false,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Williams Harry",
+  "national_team": null,
+  "overridden": [],
+  "schema": 3,
+  "sources": {},
+  "team": "Montpellier Hérault Rugby",
+  "trained_at_club": null,
+  "updated_at": "2026-12-08T22:34:54+00:00",
+  "years_at_club": null,
+  "years_by_source": {}
+ },
  "xavier-mignot": {
   "age": null,
   "caps": 1,
@@ -63041,6 +71300,201 @@
   "years_by_source": {
    "allrugby": {
     "since": 2017,
+    "years": 8.0
+   }
+  }
+ },
+ "xavier-numia": {
+  "age": null,
+  "caps": 8,
+  "caps_by_source": {
+   "allrugby": 8,
+   "wikipedia_en": 1
+  },
+  "captain": false,
+  "captain_matches": 0,
+  "captain_text": false,
+  "club_since": 2018,
+  "clubs": [
+   {
+    "club": "Hurricanes",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2018
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2019,
+    "source": "allrugby",
+    "start": 2019
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2020,
+    "source": "allrugby",
+    "start": 2020
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2021,
+    "source": "allrugby",
+    "start": 2021
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2022,
+    "source": "allrugby",
+    "start": 2022
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2023,
+    "source": "allrugby",
+    "start": 2023
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2024,
+    "source": "allrugby",
+    "start": 2024
+   },
+   {
+    "club": "Hurricanes",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Wellington Lions",
+    "end": 2025,
+    "source": "allrugby",
+    "start": 2025
+   },
+   {
+    "club": "Hurricanes",
+    "end": null,
+    "source": "allrugby",
+    "start": 2025
+   }
+  ],
+  "failed_sources": [],
+  "found": true,
+  "honours": null,
+  "honours_by_source": {},
+  "name": "Xavier Numia",
+  "national_team": "New Zealand",
+  "nationality": null,
+  "overridden": [],
+  "position": null,
+  "rugbypass_confirms_club": true,
+  "schema": 3,
+  "sources": {
+   "allrugby": "https://www.allrugby.com/joueurs/xavier-numia-7611.html",
+   "rugbypass": "https://www.rugbypass.com/players/xavier-numia/",
+   "wikidata": "https://www.wikidata.org/wiki/Q61723496",
+   "wikipedia_en": "https://en.wikipedia.org/wiki/Xavier_Numia"
+  },
+  "team": "Hurricanes",
+  "trained_at_club": true,
+  "updated_at": "2026-12-08T22:40:25+00:00",
+  "years_at_club": 14.0,
+  "years_by_source": {
+   "allrugby": {
+    "since": 2018,
+    "years": 14.0
+   },
+   "wikipedia_en": {
+    "since": 2019,
     "years": 8.0
    }
   }
