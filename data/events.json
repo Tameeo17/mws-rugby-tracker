@@ -436,7 +436,7 @@
  },
  "01-11-2022-dragons-ospreys": {
   "ended_at": "2022-11-17T15:14:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2022-11-01",
   "owner_team": "Dragons",
   "scraped_at": "2026-12-08T08:48:58+00:00",
@@ -450,10 +450,10 @@
   "url": "https://mws.com/fr/event/01-11-2022-dragons-ospreys"
  },
  "01-12-2026-asm-clermont-auvergne-gifting-season": {
-  "end_estimate": "2026-12-08T17:26:00+00:00",
+  "end_estimate": "2026-12-08T17:53:00+00:00",
   "match_date": "2026-12-01",
   "owner_team": "ASM Clermont Auvergne",
-  "scraped_at": "2026-12-08T10:26:58+00:00",
+  "scraped_at": "2026-12-08T10:53:50+00:00",
   "slug": "01-12-2026-asm-clermont-auvergne-gifting-season",
   "status": "live",
   "teams": [
@@ -3422,11 +3422,11 @@
   "url": "https://mws.com/fr/event/03-12-2022-asm-clermont-auvergne-montpellier-herault-rugby"
  },
  "03-12-2026-france-rugby-twickenham-final-winners-2026": {
-  "end_estimate": "2026-12-10T18:27:00+00:00",
-  "game_tries": 19,
+  "end_estimate": "2026-12-10T18:53:00+00:00",
+  "game_tries": 20,
   "match_date": "2026-12-03",
   "owner_team": "France Rugby",
-  "scraped_at": "2026-12-08T10:27:05+00:00",
+  "scraped_at": "2026-12-08T10:53:58+00:00",
   "slug": "03-12-2026-france-rugby-twickenham-final-winners-2026",
   "status": "live",
   "teams": [
@@ -5965,7 +5965,7 @@
   "url": "https://mws.com/fr/event/05-10-2023-rugby-world-cup-special-event"
  },
  "05-12-2026-gloucester-rugby-newcastle-red-bulls": {
-  "end_estimate": "2026-12-15T19:27:00+00:00",
+  "end_estimate": "2026-12-15T19:54:00+00:00",
   "game": {
    "competitors": [
     {
@@ -6360,7 +6360,7 @@
   "game_tries": 2,
   "match_date": "2026-12-05",
   "owner_team": "Gloucester Rugby",
-  "scraped_at": "2026-12-08T10:27:08+00:00",
+  "scraped_at": "2026-12-08T10:54:01+00:00",
   "slug": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "status": "live",
   "teams": [
@@ -15258,7 +15258,7 @@
  },
  "11-02-2023-ospreys-special-event": {
   "ended_at": "2023-02-19T15:31:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "match_date": "2023-02-11",
   "scraped_at": "2026-12-08T08:47:20+00:00",
   "slug": "11-02-2023-ospreys-special-event",
@@ -38707,7 +38707,7 @@
  },
  "2022-30-09-usa-perpignan-special-event": {
   "ended_at": "2022-10-12T20:57:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "scraped_at": "2026-12-08T08:49:06+00:00",
   "slug": "2022-30-09-usa-perpignan-special-event",
   "status": "ended",
@@ -62131,7 +62131,7 @@
   "url": "https://mws.com/fr/event/28-11-2025-asm-clermont-auvergne-stade-francais"
  },
  "28-11-2026-asm-clermont-auvergne-rc-toulonnais": {
-  "end_estimate": "2026-12-09T17:27:00+00:00",
+  "end_estimate": "2026-12-09T17:53:00+00:00",
   "game": {
    "competitors": [
     {
@@ -62526,7 +62526,7 @@
   "game_tries": 1,
   "match_date": "2026-11-28",
   "owner_team": "ASM Clermont Auvergne",
-  "scraped_at": "2026-12-08T10:27:02+00:00",
+  "scraped_at": "2026-12-08T10:53:53+00:00",
   "slug": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "status": "live",
   "teams": [
@@ -81849,7 +81849,7 @@
  },
  "asm-clermont-auvergne-biarritz-olympique-AuoDOprrrkWTmW1OWaJ_DQ": {
   "ended_at": "2022-06-04T16:15:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "owner_team": "ASM Clermont Auvergne",
   "scraped_at": "2026-12-08T08:49:10+00:00",
   "slug": "asm-clermont-auvergne-biarritz-olympique-AuoDOprrrkWTmW1OWaJ_DQ",
@@ -81863,7 +81863,7 @@
  },
  "asm-clermont-auvergne-biarritz-olympique-qVEDOkW6BcvALiZfT-4Ehw": {
   "ended_at": "2021-12-12T16:34:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "owner_team": "ASM Clermont Auvergne",
   "scraped_at": "2026-12-08T08:50:04+00:00",
   "slug": "asm-clermont-auvergne-biarritz-olympique-qVEDOkW6BcvALiZfT-4Ehw",
@@ -81877,7 +81877,7 @@
  },
  "asm-clermont-auvergne-usa-perpignan-qVEDOjy6AMCdjX-VEfUqeA": {
   "ended_at": "2022-03-05T16:19:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "owner_team": "ASM Clermont Auvergne",
   "scraped_at": "2026-12-08T08:49:32+00:00",
   "slug": "asm-clermont-auvergne-usa-perpignan-qVEDOjy6AMCdjX-VEfUqeA",
@@ -81915,7 +81915,7 @@
  },
  "canada-rugby-hsbc-canada-sevens-qVEDOka67Vt6ciCR0R6kew": {
   "ended_at": "2022-04-19T06:13:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "owner_team": "Canada Rugby",
   "scraped_at": "2026-12-08T08:49:28+00:00",
   "slug": "canada-rugby-hsbc-canada-sevens-qVEDOka67Vt6ciCR0R6kew",
@@ -81929,7 +81929,7 @@
  },
  "canada-womens-rugby-womens-rugby-sevens-1HEDOjiy7R896JJkfqE5jQ": {
   "ended_at": "2022-05-07T21:22:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "owner_team": "Canada Women's Rugby",
   "scraped_at": "2026-12-08T08:49:23+00:00",
   "slug": "canada-womens-rugby-womens-rugby-sevens-1HEDOjiy7R896JJkfqE5jQ",
@@ -81943,7 +81943,7 @@
  },
  "castres-olympique-lyon-ou-qVEDOj26WOC15afYbVE_jw": {
   "ended_at": "2022-02-27T15:24:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "owner_team": "Castres Olympique",
   "scraped_at": "2026-12-08T08:49:42+00:00",
   "slug": "castres-olympique-lyon-ou-qVEDOj26WOC15afYbVE_jw",
@@ -81957,7 +81957,7 @@
  },
  "castres-olympique-lyon-ou-qVEDOkC6SCCwkQkXnBXeLA": {
   "ended_at": "2022-02-27T15:36:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "owner_team": "Lyon OU",
   "scraped_at": "2026-12-08T08:49:37+00:00",
   "slug": "castres-olympique-lyon-ou-qVEDOkC6SCCwkQkXnBXeLA",
@@ -81971,7 +81971,7 @@
  },
  "dragons-edinburgh-qVEDOj26y8d0ICF7-VQeOA": {
   "ended_at": "2021-12-11T15:36:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "owner_team": "Dragons",
   "scraped_at": "2026-12-08T08:50:09+00:00",
   "slug": "dragons-edinburgh-qVEDOj26y8d0ICF7-VQeOA",
@@ -81998,7 +81998,7 @@
  },
  "england-womens-rugby-canada-womens-rugby-qVEDOkG69gZ96woQS4lBEw": {
   "ended_at": "2021-11-28T21:10:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "owner_team": "Canada Women's Rugby",
   "scraped_at": "2026-12-08T08:50:17+00:00",
   "slug": "england-womens-rugby-canada-womens-rugby-qVEDOkG69gZ96woQS4lBEw",
@@ -82012,7 +82012,7 @@
  },
  "fc-grenoble-rugby-rouen-normandie-rugby-qVEDOkO6hZBN83UBPCJd_Q": {
   "ended_at": "2022-02-05T17:03:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "owner_team": "FC Grenoble Rugby",
   "scraped_at": "2026-12-08T08:49:56+00:00",
   "slug": "fc-grenoble-rugby-rouen-normandie-rugby-qVEDOkO6hZBN83UBPCJd_Q",
@@ -82026,7 +82026,7 @@
  },
  "hurricanes-melbourne-rebels-bOMDOojA7sTGpOH73RQTGQ": {
   "ended_at": "2022-06-04T12:41:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "owner_team": "Hurricanes",
   "scraped_at": "2026-12-08T08:49:14+00:00",
   "slug": "hurricanes-melbourne-rebels-bOMDOojA7sTGpOH73RQTGQ",
@@ -82053,7 +82053,7 @@
  },
  "irish-rugby-football-union-fundacion-union-argentina-de-rugby-qVEDOkW6tKtkjlI2YDbzcA": {
   "ended_at": "2021-12-03T15:29:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "owner_team": "FUNDACIÓN UNIÓN ARGENTINA DE RUGBY",
   "scraped_at": "2026-12-08T08:50:13+00:00",
   "slug": "irish-rugby-football-union-fundacion-union-argentina-de-rugby-qVEDOkW6tKtkjlI2YDbzcA",
@@ -82067,7 +82067,7 @@
  },
  "montpellier-herault-rugby-stade-rochelais-qVEDOkC693aRgWeOS1y-Rw": {
   "ended_at": "2021-10-09T21:30:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "owner_team": "Montpellier Hérault Rugby",
   "scraped_at": "2026-12-08T08:50:33+00:00",
   "slug": "montpellier-herault-rugby-stade-rochelais-qVEDOkC693aRgWeOS1y-Rw",
@@ -82095,7 +82095,7 @@
  },
  "rc-toulonnais-en-soutien-aux-iles-tonga-qVEDOjy6iy-yG6U9g8QJOg": {
   "ended_at": "2022-02-12T16:13:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "owner_team": "RC Toulonnais",
   "scraped_at": "2026-12-08T08:49:50+00:00",
   "slug": "rc-toulonnais-en-soutien-aux-iles-tonga-qVEDOjy6iy-yG6U9g8QJOg",
@@ -82109,7 +82109,7 @@
  },
  "rc-vannes-su-agen-qVEDOkG6YJTKDGFEWxQzRA": {
   "ended_at": "2021-10-23T17:16:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "owner_team": "RC Vannes",
   "scraped_at": "2026-12-08T08:50:28+00:00",
   "slug": "rc-vannes-su-agen-qVEDOkG6YJTKDGFEWxQzRA",
@@ -82123,7 +82123,7 @@
  },
  "stade-montois-rugby-fc-grenoble-rugby-iocDOmgM69dWlTLH4ti-Cg": {
   "ended_at": "2022-05-14T15:17:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "owner_team": "Stade Montois Rugby",
   "scraped_at": "2026-12-08T08:49:19+00:00",
   "slug": "stade-montois-rugby-fc-grenoble-rugby-iocDOmgM69dWlTLH4ti-Cg",
@@ -82137,7 +82137,7 @@
  },
  "usa-perpignan-stade-francais-qVEDOju6ZMwE5DY4ePISFQ": {
   "ended_at": "2021-10-30T21:11:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "owner_team": "USA Perpignan",
   "scraped_at": "2026-12-08T08:50:21+00:00",
   "slug": "usa-perpignan-stade-francais-qVEDOju6ZMwE5DY4ePISFQ",
@@ -82151,7 +82151,7 @@
  },
  "usbpa-rugby-su-agen-qVEDOj26Taci8xKL02bO7g": {
   "ended_at": "2022-02-26T16:58:00+01:00",
-  "game_tries": 3,
+  "game_tries": 4,
   "owner_team": "USBPA Rugby",
   "scraped_at": "2026-12-08T08:49:46+00:00",
   "slug": "usbpa-rugby-su-agen-qVEDOj26Taci8xKL02bO7g",
