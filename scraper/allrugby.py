@@ -80,13 +80,14 @@ def parse(html: str, today: date | None = None) -> dict:
     if tbl:
         season, club = None, None
         for tr in tbl.find_all("tr")[1:]:
-            cells = [re.sub(r"\s+", " ", c.get_text(" ")).strip() for c in tr.find_all(["td", "th"])]
+            cells = [re.sub(r"\s+", " ", c.get_text(" ") or " ".join(i.get("alt", "") or i.get("title", "") for i in c.find_all("img"))).strip()
+                     for c in tr.find_all(["td", "th"])]
             if len(cells) < 11:
                 continue
             if len(cells) >= 14 and cells[-14]:
                 season = cells[-14]
-            if len(cells) >= 12 and cells[-12]:
-                club = cells[-12]
+            if len(cells) >= 12:  # nouvelle ligne de club : un club illisible ne doit pas hériter du précédent
+                club = cells[-12] or None
             try:
                 n = int(cells[-10])
             except ValueError:
@@ -94,7 +95,7 @@ def parse(html: str, today: date | None = None) -> dict:
             c = (club or "").strip()
             is_nat = bool(c) and not NOT_SENIOR.search(c) and (
                 (nat and (c.lower() in nat or nat in c.lower())) or c.lower() in NATIONAL_TEAMS)
-            if is_nat:
+            if is_nat and n <= 15:  # plus de 15 tests dans une saison : ligne mal lue, ignorée
                 caps += n
                 seasons_with_nat.add(season)
     out["caps"] = caps if tbl else None
