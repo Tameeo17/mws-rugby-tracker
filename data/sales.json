@@ -14140,7 +14140,7 @@
  },
  "alivereti-loaloa-2WIMyFKyV0uL53yQMMtx8w": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:03:00+00:00",
+  "end_estimate": "2026-12-09T17:27:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "alivereti-loaloa-2WIMyFKyV0uL53yQMMtx8w",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a23b112-0c5a-9dbc-25bd-850aa487390e/mockups/3a23b112-0e31-d1d7-efda-8fa84a412601/88544fb4-65d6-4f17-80de-b9e614518a18/13-back-player-8efc3118-b7c7-4dbb-8df0-a72a8a82da92.png",
@@ -15857,7 +15857,7 @@
  },
  "anthime-hemery-VsWOxkg300GmpJWYAA6IGQ": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:03:00+00:00",
+  "end_estimate": "2026-12-09T17:27:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "anthime-hemery-VsWOxkg300GmpJWYAA6IGQ",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a23b112-0c5a-9dbc-25bd-850aa487390e/mockups/3a23b112-0e31-429b-28f1-894f57a648e8/18b49d73-6a15-4a25-b195-86ebfbb8ce7c/7-back-player-2b79f08d-7a1a-42ba-9ee1-9726604c5b3b.png",
@@ -17340,7 +17340,7 @@
  },
  "arthur-clark--1sH2VKoD0ONeiPqmtkEew": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:03:00+00:00",
+  "end_estimate": "2026-12-15T19:27:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "arthur-clark--1sH2VKoD0ONeiPqmtkEew",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a249515-0710-8480-ab54-e897f3b4b715/mockups/3a249515-079c-e64b-9bee-3dd723ddaa96/fd2bb27b-cf99-4ba0-a821-7eb552ecead6/5-back-clark-f8b2180c-a2a7-4714-9cd8-76c05673bf36.png",
@@ -18315,6 +18315,7 @@
   "url": "https://mws.com/fr/product/axel-guillaud-Q4_yrs6s30OWzJSD5PseQw"
  },
  "axel-muller-6INZrsBBrEe-8yIZQa5hgg": {
+  "details_checked": true,
   "ended_at": "2023-01-08T16:28:00+01:00",
   "event": "23-12-2022-ca-brive-asm-clermont-auvergne",
   "id": "axel-muller-6INZrsBBrEe-8yIZQa5hgg",
@@ -18340,6 +18341,7 @@
   "url": "https://mws.com/fr/product/axel-muller-6INZrsBBrEe-8yIZQa5hgg"
  },
  "aymeric-luc--_GYjp6zw0aQaekNtlD7VQ": {
+  "details_checked": true,
   "ended_at": "2023-01-08T16:06:00+01:00",
   "event": "23-12-2022-rc-toulonnais-lyon-ou",
   "id": "aymeric-luc--_GYjp6zw0aQaekNtlD7VQ",
@@ -18365,10 +18367,12 @@
   "url": "https://mws.com/fr/product/aymeric-luc--_GYjp6zw0aQaekNtlD7VQ"
  },
  "aymeric-luc-iRkd9h3iN0yqdhwtOGKCfw": {
+  "details_checked": true,
   "ended_at": "2025-01-12T15:22:00+01:00",
   "event": "28-12-2024-section-paloise-rc-vannes",
   "id": "aymeric-luc-iRkd9h3iN0yqdhwtOGKCfw",
   "image": "https://mwsprod.imgix.net/imgix/products/3a171b4a-9224-b554-c5e4-8dadbfddf0dd/media-content/44728cd5-c7b1-47a9-b755-a0a1d7dab49a-5022aee7-b981-452e-b101-06a2ddd8d4a8.png",
+  "jersey_number": 14,
   "match": {
    "captain": false,
    "jersey_espn": "14",
@@ -18384,6 +18388,7 @@
   "player_id": "aymeric-luc",
   "prepared": false,
   "price": 245.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "Section Paloise",
@@ -18418,6 +18423,7 @@
   "url": "https://mws.com/fr/product/aymeric-luc-nb1WTqxWZ0u05F2ocIi6mg"
  },
  "aymeric-tronc-UDTD8K4Qc0ung67KLpW9Og": {
+  "details_checked": true,
   "ended_at": "2023-01-08T16:28:00+01:00",
   "event": "23-12-2022-ca-brive-asm-clermont-auvergne",
   "id": "aymeric-tronc-UDTD8K4Qc0ung67KLpW9Og",
@@ -18443,6 +18449,7 @@
   "url": "https://mws.com/fr/product/aymeric-tronc-UDTD8K4Qc0ung67KLpW9Og"
  },
  "babalwa-latsha-0eMsoCn9bEWL60vnn1MBbg": {
+  "details_checked": true,
   "ended_at": "2024-06-01T17:34:00+01:00",
   "event": "25-05-2024-harlequins-w-bristol-bears",
   "id": "babalwa-latsha-0eMsoCn9bEWL60vnn1MBbg",
@@ -18452,12 +18459,14 @@
   "player_id": "babalwa-latsha",
   "prepared": false,
   "price": 76.0,
+  "size": "18",
   "snapshots": [],
   "status": "ended",
   "team": "Harlequins W",
   "url": "https://mws.com/fr/product/babalwa-latsha-0eMsoCn9bEWL60vnn1MBbg"
  },
  "baille-ddtwtZ0DmkqcAkbMUtPhfg": {
+  "details_checked": true,
   "ended_at": "2023-01-08T17:59:00+01:00",
   "event": "23-12-2022-stade-toulousain-castres-olympique",
   "id": "baille-ddtwtZ0DmkqcAkbMUtPhfg",
@@ -18483,6 +18492,7 @@
   "url": "https://mws.com/fr/product/baille-ddtwtZ0DmkqcAkbMUtPhfg"
  },
  "bailyn-sullivan-koTEKPGWqkGQkSEfM7uuCA": {
+  "details_checked": true,
   "ended_at": "2024-05-18T09:37:00+01:00",
   "event": "03-05-2024-hurricanes-waratahs",
   "id": "bailyn-sullivan-koTEKPGWqkGQkSEfM7uuCA",
@@ -18502,6 +18512,7 @@
   "player_id": "bailyn-sullivan",
   "prepared": false,
   "price": 141.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "Hurricanes",
@@ -18536,6 +18547,7 @@
   "url": "https://mws.com/fr/product/baptiste-cope-SwvWN_9_lUaRvxadWL-CIQ"
  },
  "baptiste-couilloud-8xZVYcQ-wUuHsvfMkOPc7w": {
+  "details_checked": true,
   "ended_at": "2023-01-08T15:56:00+01:00",
   "event": "24-12-2022-rc-toulonnais-lyon-ou",
   "id": "baptiste-couilloud-8xZVYcQ-wUuHsvfMkOPc7w",
@@ -18561,6 +18573,7 @@
   "url": "https://mws.com/fr/product/baptiste-couilloud-8xZVYcQ-wUuHsvfMkOPc7w"
  },
  "baptiste-couilloud-itz0yhXMbUKzKAPDTBzc2w": {
+  "details_checked": true,
   "ended_at": "2024-01-14T15:50:00+01:00",
   "event": "30-12-2023-lyon-ou-montpellier-herault-rugby",
   "id": "baptiste-couilloud-itz0yhXMbUKzKAPDTBzc2w",
@@ -18586,6 +18599,7 @@
   "url": "https://mws.com/fr/product/baptiste-couilloud-itz0yhXMbUKzKAPDTBzc2w"
  },
  "baptiste-delaporte-JcOKN5_9xUSvN4asmWX67g": {
+  "details_checked": true,
   "ended_at": "2022-10-25T21:14:00+01:00",
   "event": "15-10-2022-castres-olympique-aviron-bayonnais",
   "id": "baptiste-delaporte-JcOKN5_9xUSvN4asmWX67g",
@@ -18605,12 +18619,14 @@
   "player_id": "baptiste-delaporte",
   "prepared": false,
   "price": 420.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "Castres Olympique",
   "url": "https://mws.com/fr/product/baptiste-delaporte-JcOKN5_9xUSvN4asmWX67g"
  },
  "baptiste-delaporte-WNVv1NdA70-3Z_-kOeCO-Q": {
+  "details_checked": true,
   "ended_at": "2024-01-14T16:06:00+01:00",
   "event": "30-12-2023-castres-olympique-usa-perpignan",
   "id": "baptiste-delaporte-WNVv1NdA70-3Z_-kOeCO-Q",
@@ -18630,6 +18646,7 @@
   "player_id": "baptiste-delaporte",
   "prepared": false,
   "price": 289.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "Castres Olympique",
@@ -18691,6 +18708,7 @@
   "url": "https://mws.com/fr/product/baptiste-erdocio-JrVxIpKXRUOQB5lWpCXaQw"
  },
  "baptiste-erdocio-hgaSgHjz80am55_d6fOflQ": {
+  "details_checked": true,
   "ended_at": "2024-01-14T16:15:00+01:00",
   "event": "30-12-2023-montpellier-herault-rugby-lyon-olympique-universitaire",
   "id": "baptiste-erdocio-hgaSgHjz80am55_d6fOflQ",
@@ -18710,12 +18728,14 @@
   "player_id": "baptiste-erdocio",
   "prepared": false,
   "price": 239.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Montpellier Hérault Rugby",
   "url": "https://mws.com/fr/product/baptiste-erdocio-hgaSgHjz80am55_d6fOflQ"
  },
  "baptiste-erdocio-srv1D-N4J0-knNP9mmugpw": {
+  "details_checked": true,
   "ended_at": "2024-01-06T15:35:00+01:00",
   "event": "23-12-2023-montpellier-herault-rugby-castres-olympique",
   "id": "baptiste-erdocio-srv1D-N4J0-knNP9mmugpw",
@@ -18741,10 +18761,12 @@
   "url": "https://mws.com/fr/product/baptiste-erdocio-srv1D-N4J0-knNP9mmugpw"
  },
  "baptiste-erdocio-tsuiU6cTmkWAsshxD5ufRg": {
+  "details_checked": true,
   "ended_at": "2024-12-28T14:11:00+01:00",
   "event": "21-12-2024-montpellier-herault-rugby-racing-92",
   "id": "baptiste-erdocio-tsuiU6cTmkWAsshxD5ufRg",
   "image": "https://mwsprod.imgix.net/imgix/products/3a16f75c-a8a6-2f4b-0914-aed6c4216a69/media-content/64bcf9b3-8754-41bc-a308-9c185a3a788c-6c63b94a-b959-4c23-ac7b-107b6b22580b.png",
+  "jersey_number": 1,
   "match": {
    "captain": false,
    "jersey_espn": "1",
@@ -18760,6 +18782,7 @@
   "player_id": "baptiste-erdocio",
   "prepared": false,
   "price": 179.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Montpellier Hérault Rugby",
@@ -18795,7 +18818,7 @@
  },
  "baptiste-germain-Pk3OJ3LX00SeEOxOOS5L8w": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:03:00+00:00",
+  "end_estimate": "2026-12-09T17:27:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "baptiste-germain-Pk3OJ3LX00SeEOxOOS5L8w",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a23b112-0c5a-9dbc-25bd-850aa487390e/mockups/3a23b112-0e31-da1a-ab63-d346d5bcdef1/7cc3190b-4cdb-455f-9298-1641067c5b3a/20-back-player-8c50df77-d492-4292-98d4-69f4ae839b1e.png",
@@ -18882,6 +18905,7 @@
   "url": "https://mws.com/fr/product/baptiste-germain-j-dOo_BZ6UeuGbsVw_g7Bw"
  },
  "baptiste-germain-k8XtospAL0SKrqiErFwQ8A": {
+  "details_checked": true,
   "ended_at": "2024-01-14T16:08:00+01:00",
   "event": "30-12-2023-stade-toulousain-stade-rochelais",
   "id": "baptiste-germain-k8XtospAL0SKrqiErFwQ8A",
@@ -18901,12 +18925,14 @@
   "player_id": "baptiste-germain",
   "prepared": false,
   "price": 714.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "Stade Toulousain",
   "url": "https://mws.com/fr/product/baptiste-germain-k8XtospAL0SKrqiErFwQ8A"
  },
  "baptiste-heguy-EANq8bVMI0Sgmt2tpGcQgw": {
+  "details_checked": true,
   "ended_at": "2023-01-08T16:31:00+01:00",
   "event": "23-12-2022-section-paloise-aviron-bayonnais-2",
   "id": "baptiste-heguy-EANq8bVMI0Sgmt2tpGcQgw",
@@ -18960,21 +18986,25 @@
   "url": "https://mws.com/fr/product/baptiste-heguy-HudnkJPJ_02g8m5p_nxAfQ"
  },
  "baptiste-heguy-P5y97rsnO0SElfJnNdePXA": {
+  "details_checked": true,
   "ended_at": "2024-05-26T13:24:00+01:00",
   "event": "18-05-2024-aviron-bayonnais-usa-perpignan",
   "id": "baptiste-heguy-P5y97rsnO0SElfJnNdePXA",
   "image": "https://match-worn-shirt.imgix.net/imgix/products/3a1299b0-8b15-d377-5a5a-b9f8f6699a65/media-content/4fd42c31-f8de-486e-a69c-0f7214119866-1385b31f-1e7d-4e6e-953e-ba4b69f6f767.png",
+  "jersey_number": 7,
   "match_date": "2024-05-18",
   "player": "Baptiste Heguy",
   "player_id": "baptiste-heguy",
   "prepared": false,
   "price": 850.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "18-05-2024-aviron-bayonnais-usa-perpignan",
   "url": "https://mws.com/fr/product/baptiste-heguy-P5y97rsnO0SElfJnNdePXA"
  },
  "baptiste-heguy-Tq_871uhm063zIcD8nK7gg": {
+  "details_checked": true,
   "ended_at": "2024-01-14T16:12:00+01:00",
   "event": "30-12-2023-aviron-bayonnais-racing-92",
   "id": "baptiste-heguy-Tq_871uhm063zIcD8nK7gg",
@@ -18994,12 +19024,14 @@
   "player_id": "baptiste-heguy",
   "prepared": false,
   "price": 464.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "Aviron Bayonnais",
   "url": "https://mws.com/fr/product/baptiste-heguy-Tq_871uhm063zIcD8nK7gg"
  },
  "baptiste-jauneau-24t5kv7RmEe7gyEzMCnRtQ": {
+  "details_checked": true,
   "ended_at": "2023-01-08T15:56:00+01:00",
   "event": "22-12-2022-ca-brive-asm-clermont-auvergne",
   "id": "baptiste-jauneau-24t5kv7RmEe7gyEzMCnRtQ",
@@ -19043,6 +19075,7 @@
   "url": "https://mws.com/fr/product/baptiste-jauneau-2jRMW0zwVk-B3dueNtOgrw"
  },
  "baptiste-jauneau-786440": {
+  "details_checked": true,
   "ended_at": "2021-12-12T16:34:00+01:00",
   "event": "asm-clermont-auvergne-biarritz-olympique-qVEDOkW6BcvALiZfT-4Ehw",
   "id": "baptiste-jauneau-786440",
@@ -19058,10 +19091,12 @@
   "url": "https://mws.com/fr/product/baptiste-jauneau-786440"
  },
  "baptiste-jauneau-9NYNoPXCykmuRjMZfr9SVA": {
+  "details_checked": true,
   "ended_at": "2025-01-25T12:12:00+01:00",
   "event": "18-01-2025-asm-clermont-auvergne-bristol-bears",
   "id": "baptiste-jauneau-9NYNoPXCykmuRjMZfr9SVA",
   "image": "https://mwsprod.imgix.net/imgix/products/3a17883d-4639-5d54-2129-e94c2a3fb27e/media-content/d48e2e0b-0aeb-4fd5-92c7-3f5418671e17-022dcf39-c199-4d42-90b0-91ef29779fc9.png",
+  "jersey_number": 9,
   "match": {
    "captain": false,
    "jersey_espn": "9",
@@ -19077,6 +19112,7 @@
   "player_id": "baptiste-jauneau",
   "prepared": false,
   "price": 490.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -19110,10 +19146,12 @@
   "url": "https://mws.com/fr/product/baptiste-jauneau-ABzuN7SdTUCxxdaQxHkKMw"
  },
  "baptiste-jauneau-Fp1TZHEORkCoQFxO6lBXFQ": {
+  "details_checked": true,
   "ended_at": "2025-07-02T20:13:00+01:00",
   "event": "23-06-2025-aviron-bayonnais-asm-clermont-auvergne",
   "id": "baptiste-jauneau-Fp1TZHEORkCoQFxO6lBXFQ",
   "image": "https://mwsprod.imgix.net/imgix/products/3a1a9a21-f6b7-24fa-648c-e84af72230c3/media-content/9-back-8ebc27bd-d31f-4674-af8a-ed87d7e24408.png",
+  "jersey_number": 9,
   "match_date": "2025-06-23",
   "player": "Baptiste Jauneau",
   "player_id": "baptiste-jauneau",
@@ -19152,6 +19190,7 @@
   "url": "https://mws.com/fr/product/baptiste-jauneau-JtHbXClHd0SPQrOqWW40ww"
  },
  "baptiste-jauneau-LQQ46r3ah0-JN_h0SG9NZA": {
+  "details_checked": true,
   "ended_at": "2024-01-14T16:18:00+01:00",
   "event": "29-12-2023-asm-clermont-auvergne-union-bordeaux-begles",
   "id": "baptiste-jauneau-LQQ46r3ah0-JN_h0SG9NZA",
@@ -19232,6 +19271,7 @@
   "url": "https://mws.com/fr/product/baptiste-jauneau-NMCccfopNECW9DCJH-JcKw"
  },
  "baptiste-jauneau-ONmxs8VhXEyEtUFOJqlHFg": {
+  "details_checked": true,
   "ended_at": "2022-12-11T16:42:00+01:00",
   "event": "03-12-2022-asm-clermont-auvergne-montpellier-herault-rugby",
   "id": "baptiste-jauneau-ONmxs8VhXEyEtUFOJqlHFg",
@@ -19251,6 +19291,7 @@
   "player_id": "baptiste-jauneau",
   "prepared": false,
   "price": 725.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -19312,10 +19353,12 @@
   "url": "https://mws.com/fr/product/baptiste-jauneau-UAb1dvWqMEK5uLSU5vgcNQ"
  },
  "baptiste-jauneau-Zn0rp7Udo0-0ePZhrvCgrQ": {
+  "details_checked": true,
   "ended_at": "2025-09-13T14:10:00+01:00",
   "event": "07-09-2025-asm-clermont-auvergne-stade-toulousain",
   "id": "baptiste-jauneau-Zn0rp7Udo0-0ePZhrvCgrQ",
   "image": "https://mwsprod.imgix.net/imgix/products/3a1c35b4-650c-fc3b-2008-5f384dabbee8/media-content/9b-3db86753-759a-4cdb-aa5e-018b257e5981.png",
+  "jersey_number": 9,
   "match": {
    "captain": false,
    "jersey_espn": "9",
@@ -19331,6 +19374,7 @@
   "player_id": "baptiste-jauneau",
   "prepared": false,
   "price": 421.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -19364,15 +19408,18 @@
   "url": "https://mws.com/fr/product/baptiste-jauneau-ZzzxAJIvkUK1b23YSu_-Pw"
  },
  "baptiste-jauneau-_332fCtsk0OHuGDc3vD0Vw": {
+  "details_checked": true,
   "ended_at": "2025-03-15T14:11:00+01:00",
   "event": "27-02-2025-asm-clermont-auvergne-leinster-rugby",
   "id": "baptiste-jauneau-_332fCtsk0OHuGDc3vD0Vw",
   "image": "https://mwsprod.imgix.net/imgix/products/3a18778c-6eba-40a2-c0b1-9e2982aa7e13/media-content/9-back-279a6672-ea87-40e4-9040-ca5bdace3111.png",
+  "jersey_number": 9,
   "match_date": "2025-02-27",
   "player": "Baptiste Jauneau",
   "player_id": "baptiste-jauneau",
   "prepared": false,
   "price": 420.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -19435,7 +19482,7 @@
  },
  "baptiste-jauneau-j00BBA_ZgUWzlzzqaxDAGQ": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:03:00+00:00",
+  "end_estimate": "2026-12-09T17:27:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "baptiste-jauneau-j00BBA_ZgUWzlzzqaxDAGQ",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a23b112-0c5a-9dbc-25bd-850aa487390e/mockups/3a23b112-0e31-8b9f-d54d-ca5efa544ec5/be374152-0807-450e-b6b3-cb4081d52a56/9-back-player-5f23b86c-cfdf-4010-b08a-6322d71bae02.png",
@@ -19571,6 +19618,7 @@
   "url": "https://mws.com/fr/product/baptiste-jauneau-uQMY702v-UWbaW2zrVsgSQ"
  },
  "baptiste-jauneau-w5j2nPBUkEODkPkhiSQy8g": {
+  "details_checked": true,
   "ended_at": "2023-12-23T14:38:00+01:00",
   "event": "12-12-2023-asm-clermont-auvergne-montpellier-herault-rugby",
   "id": "baptiste-jauneau-w5j2nPBUkEODkPkhiSQy8g",
@@ -19586,15 +19634,18 @@
   "url": "https://mws.com/fr/product/baptiste-jauneau-w5j2nPBUkEODkPkhiSQy8g"
  },
  "baptiste-jauneau-wqyUf0vgc0Wle9yxcNOPJA": {
+  "details_checked": true,
   "ended_at": "2025-06-22T14:10:00+01:00",
   "event": "17-06-2025-montpellier-herault-rugby-asm-clermont-auvergne",
   "id": "baptiste-jauneau-wqyUf0vgc0Wle9yxcNOPJA",
   "image": "https://mwsprod.imgix.net/imgix/products/3a1a8b8b-1b94-6b43-1582-56498fefc020/media-content/9-back-ff823e22-f78f-431f-8562-13d9eb8a27cd.png",
+  "jersey_number": 9,
   "match_date": "2025-06-17",
   "player": "Baptiste Jauneau",
   "player_id": "baptiste-jauneau",
   "prepared": false,
   "price": 260.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -19629,6 +19680,7 @@
   "url": "https://mws.com/fr/product/baptiste-jauneau-zjtOgO6wF0CjSTux2PGe-A"
  },
  "baptiste-pesenti-3Zq9DmPmQE2pajPu0NZyMQ": {
+  "details_checked": true,
   "ended_at": "2023-01-08T16:23:00+01:00",
   "event": "24-12-2022-racing-92-stade-francais",
   "id": "baptiste-pesenti-3Zq9DmPmQE2pajPu0NZyMQ",
@@ -19654,6 +19706,7 @@
   "url": "https://mws.com/fr/product/baptiste-pesenti-3Zq9DmPmQE2pajPu0NZyMQ"
  },
  "baptiste-pesenti-tmodphXfUEqldM2r_9IucQ": {
+  "details_checked": true,
   "ended_at": "2024-01-14T16:40:00+01:00",
   "event": "30-12-2023-stade-francais-rc-toulonnais",
   "id": "baptiste-pesenti-tmodphXfUEqldM2r_9IucQ",
@@ -19679,6 +19732,7 @@
   "url": "https://mws.com/fr/product/baptiste-pesenti-tmodphXfUEqldM2r_9IucQ"
  },
  "baptiste-serin-4mqvdHCTzUyuHMkr7OtNlg": {
+  "details_checked": true,
   "ended_at": "2023-01-08T16:06:00+01:00",
   "event": "23-12-2022-rc-toulonnais-lyon-ou",
   "id": "baptiste-serin-4mqvdHCTzUyuHMkr7OtNlg",
@@ -19732,6 +19786,7 @@
   "url": "https://mws.com/fr/product/baptiste-serin-r_p18dlxdUG9FR-JUWraWw"
  },
  "barassi-X9dT4SrzkkSoOzNfuqK4TQ": {
+  "details_checked": true,
   "ended_at": "2023-01-08T17:59:00+01:00",
   "event": "23-12-2022-stade-toulousain-castres-olympique",
   "id": "barassi-X9dT4SrzkkSoOzNfuqK4TQ",
@@ -19888,7 +19943,7 @@
  },
  "barnabe-massa-Fl-p2aU6s0StpbnzSVCgXw": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:03:00+00:00",
+  "end_estimate": "2026-12-09T17:27:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "barnabe-massa-Fl-p2aU6s0StpbnzSVCgXw",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a23b112-0c5a-9dbc-25bd-850aa487390e/mockups/3a23b112-0e31-4e70-2b0f-d0246ffd7657/84875f42-f63c-46aa-8e2f-ad9c06cddd35/2-back-player-564bda0a-99e5-4569-8972-6f593c205e63.png",
@@ -19927,10 +19982,12 @@
   "url": "https://mws.com/fr/product/barnabe-massa-Fl-p2aU6s0StpbnzSVCgXw"
  },
  "barnabe-massa-TK8W_F8m4ESO3yiAptRXBw": {
+  "details_checked": true,
   "ended_at": "2025-09-27T13:11:00+01:00",
   "event": "20-09-2025-asm-clermont-auvergne-section-paloise",
   "id": "barnabe-massa-TK8W_F8m4ESO3yiAptRXBw",
   "image": "https://mwsprod.imgix.net/imgix/products/3a1c78f4-ab24-ccff-a806-2a2d5025ed4a/media-content/2b-9ca23e6a-8d55-4365-8868-2411c048c9b6.png",
+  "jersey_number": 2,
   "match": {
    "captain": false,
    "jersey_espn": "2",
@@ -19946,6 +20003,7 @@
   "player_id": "barnabe-massa",
   "prepared": false,
   "price": 560.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -19980,10 +20038,12 @@
   "url": "https://mws.com/fr/product/barnabe-massa-_JKOhjqm4kWviH5ONDzBUQ"
  },
  "barnabe-massa-f-e_iwMl_UWk_zgD2d1VLw": {
+  "details_checked": true,
   "ended_at": "2025-01-25T12:12:00+01:00",
   "event": "18-01-2025-asm-clermont-auvergne-bristol-bears",
   "id": "barnabe-massa-f-e_iwMl_UWk_zgD2d1VLw",
   "image": "https://mwsprod.imgix.net/imgix/products/3a17883e-3ede-03c6-9390-f84f6959b502/media-content/dcebdd2e-4090-4522-b81a-4cc1209bb951-cb71077b-fcd4-4870-9d56-9103d9052d75.png",
+  "jersey_number": 16,
   "match": {
    "captain": false,
    "jersey_espn": "16",
@@ -19999,21 +20059,25 @@
   "player_id": "barnabe-massa",
   "prepared": false,
   "price": 365.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/barnabe-massa-f-e_iwMl_UWk_zgD2d1VLw"
  },
  "barnabe-massa-fD5L-vNGZkqbhEipEgYIAw": {
+  "details_checked": true,
   "ended_at": "2025-05-07T19:42:00+01:00",
   "event": "29-04-2025-northampton-saints-asm-clermont-auvergne",
   "id": "barnabe-massa-fD5L-vNGZkqbhEipEgYIAw",
   "image": "https://mwsprod.imgix.net/imgix/products/3a198da8-f746-b532-1f6c-534681bce3bb/media-content/2-back-35e28cf7-159e-4de3-bc3b-e341ccb92da4.png",
+  "jersey_number": 2,
   "match_date": "2025-04-29",
   "player": "Barnabé Massa",
   "player_id": "barnabe-massa",
   "prepared": false,
   "price": 190.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -20066,10 +20130,12 @@
   "url": "https://mws.com/fr/product/barnabe-massa-j_XwcYAjRkC1QUWqMIKsNw"
  },
  "barnabe-massa-p5_-G63yuE-m21nUYzqtiw": {
+  "details_checked": true,
   "ended_at": "2025-09-13T14:10:00+01:00",
   "event": "07-09-2025-asm-clermont-auvergne-stade-toulousain",
   "id": "barnabe-massa-p5_-G63yuE-m21nUYzqtiw",
   "image": "https://mwsprod.imgix.net/imgix/products/3a1c35b4-4507-821a-6c4a-08e665de90ce/media-content/2b-9af1c4de-2b1f-4a08-bfc5-78740f636ba6.png",
+  "jersey_number": 2,
   "match": {
    "captain": false,
    "jersey_espn": "2",
@@ -20085,6 +20151,7 @@
   "player_id": "barnabe-massa",
   "prepared": false,
   "price": 200.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -20147,15 +20214,18 @@
   "url": "https://mws.com/fr/product/barnabe-massa-xQ2hRIEqX0Gy4PfMvSQNXA"
  },
  "barnabe-massa-yIXBbygTLEGfY1WQ9CcDzA": {
+  "details_checked": true,
   "ended_at": "2025-03-15T14:11:00+01:00",
   "event": "27-02-2025-asm-clermont-auvergne-leinster-rugby",
   "id": "barnabe-massa-yIXBbygTLEGfY1WQ9CcDzA",
   "image": "https://mwsprod.imgix.net/imgix/products/3a18778f-af38-925a-baba-b6ff8de4d785/media-content/16-back-e7ef40af-7861-4c1e-80a0-bcb3c2b3ccdd.png",
+  "jersey_number": 16,
   "match_date": "2025-02-27",
   "player": "Barnabé Massa",
   "player_id": "barnabe-massa",
   "prepared": false,
   "price": 221.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -20208,10 +20278,12 @@
   "url": "https://mws.com/fr/product/barnabe-massa-ycIq4ZTSwUC7OMhxdyU7WQ"
  },
  "barny-langton-cryer-KPehr0BQLESKMdqJw4xSuA": {
+  "details_checked": true,
   "ended_at": "2025-01-25T18:12:00+01:00",
   "event": "18-01-2025-lions-dragons",
   "id": "barny-langton-cryer-KPehr0BQLESKMdqJw4xSuA",
   "image": "https://mwsprod.imgix.net/imgix/products/3a179548-52bc-d743-cdae-cebf706439b6/media-content/19-back-a1159af6-4fb5-44bd-8a29-102ce149b3ae.png",
+  "jersey_number": 19,
   "match": {
    "captain": false,
    "jersey_espn": "19",
@@ -20227,16 +20299,19 @@
   "player_id": "barny-langton-cryer",
   "prepared": false,
   "price": 59.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Dragons",
   "url": "https://mws.com/fr/product/barny-langton-cryer-KPehr0BQLESKMdqJw4xSuA"
  },
  "barny-langton-cryer-VLbVei2JXEee5HFIZ6dJ5g": {
+  "details_checked": true,
   "ended_at": "2025-06-27T20:02:00+01:00",
   "event": "17-05-2025-bulls-dragons",
   "id": "barny-langton-cryer-VLbVei2JXEee5HFIZ6dJ5g",
   "image": "https://mwsprod.imgix.net/imgix/products/3a1a4235-f16d-d686-e402-fb6a7ae5bb58/media-content/19-back-e23fc51c-1082-4ce0-b529-a6e2ec74770e.png",
+  "jersey_number": 19,
   "match": {
    "captain": false,
    "jersey_espn": "19",
@@ -20252,27 +20327,32 @@
   "player_id": "barny-langton-cryer",
   "prepared": false,
   "price": 48.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Dragons",
   "url": "https://mws.com/fr/product/barny-langton-cryer-VLbVei2JXEee5HFIZ6dJ5g"
  },
  "barny-langton-cryer-tSg3SXboY0-QmR9UGQp-6Q": {
+  "details_checked": true,
   "ended_at": "2025-06-18T21:03:00+01:00",
   "event": "21-05-2025-ospreys-dragons",
   "id": "barny-langton-cryer-tSg3SXboY0-QmR9UGQp-6Q",
   "image": "https://mwsprod.imgix.net/imgix/products/3a1a4242-1895-c488-5e2e-231d03a90726/media-content/19-back-a27f8d4a-7dcf-400d-b284-e38893c27a8c.png",
+  "jersey_number": 19,
   "match_date": "2025-05-21",
   "player": "Barny Langton-Cryer",
   "player_id": "barny-langton-cryer",
   "prepared": false,
   "price": 59.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Dragons",
   "url": "https://mws.com/fr/product/barny-langton-cryer-tSg3SXboY0-QmR9UGQp-6Q"
  },
  "bastien-chalureau-288491": {
+  "details_checked": true,
   "ended_at": "2021-10-09T21:30:00+01:00",
   "event": "montpellier-herault-rugby-stade-rochelais-qVEDOkC693aRgWeOS1y-Rw",
   "id": "bastien-chalureau-288491",
@@ -20288,6 +20368,7 @@
   "url": "https://mws.com/fr/product/bastien-chalureau-288491"
  },
  "bastien-chalureau-6e6McAM8DkWp9Hrjne8pgQ": {
+  "details_checked": true,
   "ended_at": "2023-01-08T16:24:00+01:00",
   "event": "23-12-2022-montpellier-herault-rugby-usa-perpignan",
   "id": "bastien-chalureau-6e6McAM8DkWp9Hrjne8pgQ",
@@ -20340,6 +20421,7 @@
   "url": "https://mws.com/fr/product/bastien-chalureau-gefd0E1dmUqLDTNM3xP-9g"
  },
  "bastien-chalureau-kKy25j9RTkGRKTwyDDP-8A": {
+  "details_checked": true,
   "ended_at": "2022-12-04T16:01:00+01:00",
   "event": "26-11-2022-montpellier-herault-rugby-aviron-bayonnais",
   "id": "bastien-chalureau-kKy25j9RTkGRKTwyDDP-8A",
@@ -20359,16 +20441,19 @@
   "player_id": "bastien-chalureau",
   "prepared": false,
   "price": 925.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Montpellier Hérault Rugby",
   "url": "https://mws.com/fr/product/bastien-chalureau-kKy25j9RTkGRKTwyDDP-8A"
  },
  "bastien-chalureau-qdisY0iCYEK4peMbNgmESQ": {
+  "details_checked": true,
   "ended_at": "2024-12-28T14:11:00+01:00",
   "event": "21-12-2024-montpellier-herault-rugby-racing-92",
   "id": "bastien-chalureau-qdisY0iCYEK4peMbNgmESQ",
   "image": "https://mwsprod.imgix.net/imgix/products/3a16f761-ccc5-eab6-d386-a64b5e83fcdc/media-content/36d3eceb-50c5-44eb-acc8-d6741d1a0af0-1a7170e0-99b4-41a0-985e-dace87b9f1c3.png",
+  "jersey_number": 18,
   "match": {
    "captain": false,
    "jersey_espn": "18",
@@ -20384,6 +20469,7 @@
   "player_id": "bastien-chalureau",
   "prepared": false,
   "price": 360.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Montpellier Hérault Rugby",
@@ -20418,6 +20504,7 @@
   "url": "https://mws.com/fr/product/bastien-chinarro-Bfen7uZUA0Cgvkuilf9ZVg"
  },
  "bastien-pourailly-662714": {
+  "details_checked": true,
   "ended_at": "2022-06-04T16:15:00+01:00",
   "event": "asm-clermont-auvergne-biarritz-olympique-AuoDOprrrkWTmW1OWaJ_DQ",
   "id": "bastien-pourailly-662714",
@@ -20461,6 +20548,7 @@
   "url": "https://mws.com/fr/product/bastien-taillefer-sgpDVsMZSk2M3JLK66FyGA"
  },
  "bastien-vergnes-taillefer-x__-2AVGQkSaNcvnQEmNpw": {
+  "details_checked": true,
   "ended_at": "2024-01-14T15:28:00+01:00",
   "event": "29-12-2023-union-bordeaux-begles-asm-clermont-auvergne",
   "id": "bastien-vergnes-taillefer-x__-2AVGQkSaNcvnQEmNpw",
@@ -20486,15 +20574,18 @@
   "url": "https://mws.com/fr/product/bastien-vergnes-taillefer-x__-2AVGQkSaNcvnQEmNpw"
  },
  "bautista-delguy-1i9q-Eg9qkez_ecSfU9K9A": {
+  "details_checked": true,
   "ended_at": "2025-06-22T14:10:00+01:00",
   "event": "17-06-2025-montpellier-herault-rugby-asm-clermont-auvergne",
   "id": "bautista-delguy-1i9q-Eg9qkez_ecSfU9K9A",
   "image": "https://mwsprod.imgix.net/imgix/products/3a1a8b8d-e713-082c-1783-f29a6dda8292/media-content/14-back-a5da9116-b16d-4fd9-8edd-634c2198b6a1.png",
+  "jersey_number": 14,
   "match_date": "2025-06-17",
   "player": "Bautista Delguy",
   "player_id": "bautista-delguy",
   "prepared": false,
   "price": 260.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -20753,10 +20844,12 @@
   "url": "https://mws.com/fr/product/bautista-delguy-UtuA2o1awkyT4jYFQ6x67w"
  },
  "bautista-delguy-aLPlfjJ1QE6BQkfI75wz0Q": {
+  "details_checked": true,
   "ended_at": "2025-01-25T12:12:00+01:00",
   "event": "18-01-2025-asm-clermont-auvergne-bristol-bears",
   "id": "bautista-delguy-aLPlfjJ1QE6BQkfI75wz0Q",
   "image": "https://mwsprod.imgix.net/imgix/products/3a17883d-f4f9-5516-205f-b986603a7b01/media-content/31e2e140-189f-4a5f-8291-a800b204cc68-b72a0102-065a-4065-ae6f-1ea16fe4c1cb.png",
+  "jersey_number": 14,
   "match": {
    "captain": false,
    "jersey_espn": "14",
@@ -20772,6 +20865,7 @@
   "player_id": "bautista-delguy",
   "prepared": false,
   "price": 400.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -20834,6 +20928,7 @@
   "url": "https://mws.com/fr/product/bautista-delguy-lH0XEAxOtUOCHCmpo1QW3Q"
  },
  "bautista-delguy-njt3AMqPUEW2absMBDCqyQ": {
+  "details_checked": true,
   "ended_at": "2024-01-14T16:18:00+01:00",
   "event": "29-12-2023-asm-clermont-auvergne-union-bordeaux-begles",
   "id": "bautista-delguy-njt3AMqPUEW2absMBDCqyQ",
@@ -20859,10 +20954,12 @@
   "url": "https://mws.com/fr/product/bautista-delguy-njt3AMqPUEW2absMBDCqyQ"
  },
  "bautista-delguy-oXJS9NKBbU6IKRd_k0wcVg": {
+  "details_checked": true,
   "ended_at": "2025-07-02T20:13:00+01:00",
   "event": "23-06-2025-aviron-bayonnais-asm-clermont-auvergne",
   "id": "bautista-delguy-oXJS9NKBbU6IKRd_k0wcVg",
   "image": "https://mwsprod.imgix.net/imgix/products/3a1a9a22-985f-17a9-37a8-566050086563/media-content/14-back-b3fa1c11-0fa3-42a3-8a8f-3668a5cdd897.png",
+  "jersey_number": 14,
   "match_date": "2025-06-23",
   "player": "Bautista Delguy",
   "player_id": "bautista-delguy",
@@ -20874,15 +20971,18 @@
   "url": "https://mws.com/fr/product/bautista-delguy-oXJS9NKBbU6IKRd_k0wcVg"
  },
  "bautista-delguy-owxnxMKqFkW79IQew4y-yw": {
+  "details_checked": true,
   "ended_at": "2025-05-07T19:42:00+01:00",
   "event": "29-04-2025-northampton-saints-asm-clermont-auvergne",
   "id": "bautista-delguy-owxnxMKqFkW79IQew4y-yw",
   "image": "https://mwsprod.imgix.net/imgix/products/3a198dad-103f-0552-fee9-6dbd58bc87dc/media-content/14-back-4948c473-9358-42d2-899e-dc91bc79d4e6.png",
+  "jersey_number": 14,
   "match_date": "2025-04-29",
   "player": "Bautista Delguy",
   "player_id": "bautista-delguy",
   "prepared": false,
   "price": 170.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
@@ -20907,10 +21007,12 @@
   "url": "https://mws.com/fr/product/bautista-delguy-rmUBRyKZbUO35xu-DNgh4g"
  },
  "bautista-pedemonte-UTTaoAKFR0uBj_zMQOV6TQ": {
+  "details_checked": true,
   "ended_at": "2024-11-06T19:27:00+01:00",
   "event": "26-10-2024-rc-vannes-castres-olympique",
   "id": "bautista-pedemonte-UTTaoAKFR0uBj_zMQOV6TQ",
   "image": "https://mwsprod.imgix.net/imgix/products/3a15d69e-d7fd-de10-eda8-8fcbceb92373/media-content/d448eadd-6bd6-4e2e-acf1-764c42d215f5-fe5ac3dc-e5ad-45ef-892b-dbfb1e13b514.png",
+  "jersey_number": 6,
   "match": {
    "captain": null,
    "jersey_espn": null,
@@ -20926,6 +21028,7 @@
   "player_id": "bautista-pedemonte",
   "prepared": false,
   "price": 414.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "RC Vannes",
@@ -20960,6 +21063,7 @@
   "url": "https://mws.com/fr/product/bayley-kuenzle-wnLWBO3OkU2Mqkx9oSu5yg"
  },
  "beard-A8Pe1wnoIUybFFPqUPOPdg": {
+  "details_checked": true,
   "ended_at": "2024-04-06T15:14:00+01:00",
   "event": "21-03-2024-harlequins-saracens",
   "id": "beard-A8Pe1wnoIUybFFPqUPOPdg",
@@ -20979,12 +21083,14 @@
   "player_id": "beard",
   "prepared": false,
   "price": 166.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "Harlequins",
   "url": "https://mws.com/fr/product/beard-A8Pe1wnoIUybFFPqUPOPdg"
  },
  "beka-gigashvili-VlOC6d2vAEiFG0VhXiup0Q": {
+  "details_checked": true,
   "ended_at": "2024-01-14T15:50:00+01:00",
   "event": "30-12-2023-rc-toulonnais-stade-francais",
   "id": "beka-gigashvili-VlOC6d2vAEiFG0VhXiup0Q",
@@ -21004,12 +21110,14 @@
   "player_id": "beka-gigashvili",
   "prepared": false,
   "price": 364.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "RC Toulonnais",
   "url": "https://mws.com/fr/product/beka-gigashvili-VlOC6d2vAEiFG0VhXiup0Q"
  },
  "beka-gigashvili-vhm-fnW_pE-4akt8_D2m_w": {
+  "details_checked": true,
   "ended_at": "2023-01-08T16:06:00+01:00",
   "event": "23-12-2022-rc-toulonnais-lyon-ou",
   "id": "beka-gigashvili-vhm-fnW_pE-4akt8_D2m_w",
@@ -21063,10 +21171,12 @@
   "url": "https://mws.com/fr/product/beka-gorgadze-9laGWuxNkkqkv0wahmoBsw"
  },
  "beka-gorgadze-TpcIMxdaqUKW9awSGJfauQ": {
+  "details_checked": true,
   "ended_at": "2025-01-12T15:22:00+01:00",
   "event": "28-12-2024-section-paloise-rc-vannes",
   "id": "beka-gorgadze-TpcIMxdaqUKW9awSGJfauQ",
   "image": "https://mwsprod.imgix.net/imgix/products/3a171b48-f7c7-d8f9-b8fc-631c985ead90/media-content/3d507c88-3638-4d2d-a53d-95b7b6ff5752-60912d4d-a64a-4f56-a912-9076d2a289d0.png",
+  "jersey_number": 8,
   "match": {
    "captain": false,
    "jersey_espn": "8",
@@ -21082,12 +21192,14 @@
   "player_id": "beka-gorgadze",
   "prepared": false,
   "price": 519.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Section Paloise",
   "url": "https://mws.com/fr/product/beka-gorgadze-TpcIMxdaqUKW9awSGJfauQ"
  },
  "beka-saginadze-9XjnaJrb1k-kTaOkmPN5IA": {
+  "details_checked": true,
   "ended_at": "2023-01-08T15:56:00+01:00",
   "event": "24-12-2022-rc-toulonnais-lyon-ou",
   "id": "beka-saginadze-9XjnaJrb1k-kTaOkmPN5IA",
@@ -21141,6 +21253,7 @@
   "url": "https://mws.com/fr/product/beka-shvangiradze-T5rcGhY6oke91Y3tUsm6zQ"
  },
  "ben-carter-529716": {
+  "details_checked": true,
   "ended_at": "2021-12-11T15:36:00+01:00",
   "event": "dragons-edinburgh-qVEDOj26y8d0ICF7-VQeOA",
   "id": "ben-carter-529716",
@@ -21156,6 +21269,7 @@
   "url": "https://mws.com/fr/product/ben-carter-529716"
  },
  "ben-carter-DsH85cbZJ0WyjKTYMlbPwg": {
+  "details_checked": true,
   "ended_at": "2022-11-17T15:14:00+01:00",
   "event": "01-11-2022-dragons-ospreys",
   "id": "ben-carter-DsH85cbZJ0WyjKTYMlbPwg",
@@ -21171,6 +21285,7 @@
   "url": "https://mws.com/fr/product/ben-carter-DsH85cbZJ0WyjKTYMlbPwg"
  },
  "ben-carter-SZHMpd-idUWTllRHRsMMoQ": {
+  "details_checked": true,
   "ended_at": "2024-05-30T14:11:00+01:00",
   "event": "18-05-2024-ospreys-dragons",
   "id": "ben-carter-SZHMpd-idUWTllRHRsMMoQ",
@@ -21190,16 +21305,19 @@
   "player_id": "ben-carter",
   "prepared": false,
   "price": 115.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Dragons",
   "url": "https://mws.com/fr/product/ben-carter-SZHMpd-idUWTllRHRsMMoQ"
  },
  "ben-carter-cbg_no1XeUWGjBoYm-4qDA": {
+  "details_checked": true,
   "ended_at": "2025-06-27T20:02:00+01:00",
   "event": "17-05-2025-bulls-dragons",
   "id": "ben-carter-cbg_no1XeUWGjBoYm-4qDA",
   "image": "https://mwsprod.imgix.net/imgix/products/3a1a3544-1dff-e32e-cdc0-d1ed8edaa1c2/media-content/5-back--e76660eb-e5fa-4b7b-b10c-cd44db98f733.png",
+  "jersey_number": 5,
   "match": {
    "captain": false,
    "jersey_espn": "5",
@@ -21215,12 +21333,14 @@
   "player_id": "ben-carter",
   "prepared": false,
   "price": 40.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Dragons",
   "url": "https://mws.com/fr/product/ben-carter-cbg_no1XeUWGjBoYm-4qDA"
  },
  "ben-carter-dragons-91HTlQj5YEyUwez6Pstz4A": {
+  "details_checked": true,
   "ended_at": "2025-03-09T15:06:00+01:00",
   "event": "03-03-2025-rugby-special-1",
   "id": "ben-carter-dragons-91HTlQj5YEyUwez6Pstz4A",
@@ -21230,6 +21350,7 @@
   "player_id": "vs-bath-rugby",
   "prepared": false,
   "price": 85.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Harlequins",
@@ -21264,6 +21385,7 @@
   "url": "https://mws.com/fr/product/ben-donaldson-X6t_Ls_QkEWpTgGrrrRySw"
  },
  "ben-donnell-zdBgWjksEEiJWLjducF1Dg": {
+  "details_checked": true,
   "ended_at": "2023-10-21T15:28:00+01:00",
   "event": "14-10-2023-gloucester-harlequins",
   "id": "ben-donnell-zdBgWjksEEiJWLjducF1Dg",
@@ -21289,6 +21411,7 @@
   "url": "https://mws.com/fr/product/ben-donnell-zdBgWjksEEiJWLjducF1Dg"
  },
  "ben-grant-OZ1puwGT8EWu18anQ6fJ0A": {
+  "details_checked": true,
   "ended_at": "2024-05-18T09:37:00+01:00",
   "event": "03-05-2024-hurricanes-waratahs",
   "id": "ben-grant-OZ1puwGT8EWu18anQ6fJ0A",
@@ -21314,6 +21437,7 @@
   "url": "https://mws.com/fr/product/ben-grant-OZ1puwGT8EWu18anQ6fJ0A"
  },
  "ben-lam-qWnqWM3bYE2BrLe9xzToXw": {
+  "details_checked": true,
   "ended_at": "2022-12-04T16:01:00+01:00",
   "event": "26-11-2022-montpellier-herault-rugby-aviron-bayonnais",
   "id": "ben-lam-qWnqWM3bYE2BrLe9xzToXw",
@@ -21333,12 +21457,14 @@
   "player_id": "ben-lam",
   "prepared": false,
   "price": 450.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "Montpellier Hérault Rugby",
   "url": "https://mws.com/fr/product/ben-lam-qWnqWM3bYE2BrLe9xzToXw"
  },
  "ben-lam-xdkRpd_rGEy5ROzgbI3gEg": {
+  "details_checked": true,
   "ended_at": "2024-01-06T15:35:00+01:00",
   "event": "23-12-2023-montpellier-herault-rugby-castres-olympique",
   "id": "ben-lam-xdkRpd_rGEy5ROzgbI3gEg",
@@ -21421,7 +21547,7 @@
  },
  "ben-loader-zr5FLg1NbE2MeVbO02qcdQ": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:03:00+00:00",
+  "end_estimate": "2026-12-15T19:27:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "ben-loader-zr5FLg1NbE2MeVbO02qcdQ",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a249515-0710-8480-ab54-e897f3b4b715/mockups/3a249515-079c-6dfd-faaa-36d0e738e7fb/8f1a5d40-8a22-4f17-9dac-1121ac363c8e/11-back-loader-a6ca8075-9464-4cbc-834e-3cc8c777e6f9.png",
@@ -21468,6 +21594,7 @@
   "url": "https://mws.com/fr/product/ben-loader-zr5FLg1NbE2MeVbO02qcdQ"
  },
  "ben-morgan-k2AzBp1FvUCpMipwvqLkLw": {
+  "details_checked": true,
   "ended_at": "2023-04-29T16:14:00+01:00",
   "event": "22-04-2023-gloucester-sale-sharks",
   "id": "ben-morgan-k2AzBp1FvUCpMipwvqLkLw",
@@ -21487,12 +21614,14 @@
   "player_id": "ben-morgan",
   "prepared": false,
   "price": 752.0,
+  "size": "5XL",
   "snapshots": [],
   "status": "ended",
   "team": "Gloucester Rugby",
   "url": "https://mws.com/fr/product/ben-morgan-k2AzBp1FvUCpMipwvqLkLw"
  },
  "ben-obano-cEXEV414UU-I-rq31YbqJw": {
+  "details_checked": true,
   "ended_at": "2023-12-03T16:08:00+01:00",
   "event": "17-11-2023-bath-rugby-bristol-bears",
   "id": "ben-obano-cEXEV414UU-I-rq31YbqJw",
@@ -21512,6 +21641,7 @@
   "player_id": "beno-obano",
   "prepared": false,
   "price": 392.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Bath Rugby",
@@ -21676,6 +21806,7 @@
   "url": "https://mws.com/fr/product/ben-spencer-6UtzgcMEvE6KuSJKDTXD5A"
  },
  "ben-spencer-JC-Fd9BZyk6JLPAxJkAESQ": {
+  "details_checked": true,
   "ended_at": "2023-12-03T16:08:00+01:00",
   "event": "17-11-2023-bath-rugby-bristol-bears",
   "id": "ben-spencer-JC-Fd9BZyk6JLPAxJkAESQ",
@@ -21695,12 +21826,14 @@
   "player_id": "ben-spencer",
   "prepared": false,
   "price": 1347.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "Bath Rugby",
   "url": "https://mws.com/fr/product/ben-spencer-JC-Fd9BZyk6JLPAxJkAESQ"
  },
  "ben-spencer-nLrlnEOsbkiQ-xWhMczA2Q": {
+  "details_checked": true,
   "ended_at": "2022-11-27T17:27:00+01:00",
   "event": "11-11-2022-bath-rugby-leicester-tigers",
   "id": "ben-spencer-nLrlnEOsbkiQ-xWhMczA2Q",
@@ -21720,6 +21853,7 @@
   "player_id": "ben-spencer",
   "prepared": false,
   "price": 600.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "Bath Rugby",
@@ -21788,10 +21922,12 @@
   "url": "https://mws.com/fr/product/ben-waghorn-ip5eD-XlUkKbSPpaYFy1TQ"
  },
  "ben-waghorn-wBLNV65VAUuuRoCA4TTudQ": {
+  "details_checked": true,
   "ended_at": "2025-05-17T14:11:00+01:00",
   "event": "10-05-2025-harlequins-gloucester-rugby",
   "id": "ben-waghorn-wBLNV65VAUuuRoCA4TTudQ",
   "image": "https://mwsprod.imgix.net/imgix/products/3a19c839-961e-8d18-08e6-e05a3c470c6e/media-content/12-back-09b6ff66-1f4b-4387-a2ae-bdc373e305ce.png",
+  "jersey_number": 12,
   "match": {
    "captain": false,
    "jersey_espn": "12",
@@ -21807,16 +21943,19 @@
   "player_id": "ben-waghorn",
   "prepared": false,
   "price": 313.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "Harlequins",
   "url": "https://mws.com/fr/product/ben-waghorn-wBLNV65VAUuuRoCA4TTudQ"
  },
  "ben-warren--nmdaX8ufkKHULn9DsimZw": {
+  "details_checked": true,
   "ended_at": "2024-10-27T15:00:00+01:00",
   "event": "18-10-2024-ulster-ospreys",
   "id": "ben-warren--nmdaX8ufkKHULn9DsimZw",
   "image": "https://mwsprod.imgix.net/imgix/products/3a15b16d-2d92-4119-1fdb-15cb9159660d/media-content/ddf9c0e0-4856-4117-8aef-f38c8ed8fae8-0b82bf1f-3416-407e-a585-260fa2b4759e.png",
+  "jersey_number": 3,
   "match": {
    "captain": false,
    "jersey_espn": "3",
@@ -21832,12 +21971,14 @@
   "player_id": "ben-warren",
   "prepared": false,
   "price": 89.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Ospreys",
   "url": "https://mws.com/fr/product/ben-warren--nmdaX8ufkKHULn9DsimZw"
  },
  "ben-warren-DoIZ8FYm7ky3KpqdeTy3bw": {
+  "details_checked": true,
   "ended_at": "2023-11-25T15:14:00+01:00",
   "event": "18-11-2023-ospreys-dragons",
   "id": "ben-warren-DoIZ8FYm7ky3KpqdeTy3bw",
@@ -21863,6 +22004,7 @@
   "url": "https://mws.com/fr/product/ben-warren-DoIZ8FYm7ky3KpqdeTy3bw"
  },
  "ben-warren-MA6aw3vKPE-97uFP5rgNaA": {
+  "details_checked": true,
   "ended_at": "2023-11-11T15:14:00+01:00",
   "event": "03-11-2023-ospreys-sharks",
   "id": "ben-warren-MA6aw3vKPE-97uFP5rgNaA",
@@ -21888,25 +22030,30 @@
   "url": "https://mws.com/fr/product/ben-warren-MA6aw3vKPE-97uFP5rgNaA"
  },
  "ben-warren-Uz7vVhkCMUKTTxLpVrU3Lg": {
+  "details_checked": true,
   "ended_at": "2024-12-21T13:01:00+01:00",
   "event": "08-12-2024-ospreys-lions",
   "id": "ben-warren-Uz7vVhkCMUKTTxLpVrU3Lg",
   "image": "https://mwsprod.imgix.net/imgix/products/3a16af04-4b51-a8e2-2a5c-4b34d61d4b5b/media-content/4a1f4f4f-f0dd-44a2-b363-f56f4c620986-794e873a-b35e-4f0e-9dda-228800ad678c.png",
+  "jersey_number": 3,
   "match_date": "2024-12-08",
   "player": "Ben Warren",
   "player_id": "ben-warren",
   "prepared": false,
   "price": 97.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Ospreys",
   "url": "https://mws.com/fr/product/ben-warren-Uz7vVhkCMUKTTxLpVrU3Lg"
  },
  "ben-warren-bDt7V33twEuE-8c9isDnow": {
+  "details_checked": true,
   "ended_at": "2025-04-13T13:04:00+01:00",
   "event": "06-04-2025-ospreys-scarlets",
   "id": "ben-warren-bDt7V33twEuE-8c9isDnow",
   "image": "https://mwsprod.imgix.net/imgix/products/3a19137e-c25d-032e-0450-31c9028fa670/media-content/18-back-864a53f3-e651-4737-bbeb-25b166a7c535.png",
+  "jersey_number": 18,
   "match": {
    "captain": false,
    "jersey_espn": "18",
@@ -21922,6 +22069,7 @@
   "player_id": "ben-warren",
   "prepared": false,
   "price": 85.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Ospreys",
@@ -21956,6 +22104,7 @@
   "url": "https://mws.com/fr/product/ben-warren-fTXrqXTuHUOi2cQHaNYCMw"
  },
  "ben-warren-gT0kk_GWPUydTAEm7Pu3-g": {
+  "details_checked": true,
   "ended_at": "2023-12-16T15:29:00+01:00",
   "event": "02-12-2023-ospreys-benetton",
   "id": "ben-warren-gT0kk_GWPUydTAEm7Pu3-g",
@@ -21981,10 +22130,12 @@
   "url": "https://mws.com/fr/product/ben-warren-gT0kk_GWPUydTAEm7Pu3-g"
  },
  "ben-warren-ghOEMHuwzEiw10Nv2a52Gw": {
+  "details_checked": true,
   "ended_at": "2025-05-03T13:08:00+01:00",
   "event": "12-04-2025-ospreys-lyon-ou",
   "id": "ben-warren-ghOEMHuwzEiw10Nv2a52Gw",
   "image": "https://mwsprod.imgix.net/imgix/products/3a19372c-ca02-6ec1-94dc-1201fff9fd11/media-content/18-back-815c7ead-84a6-4737-b022-8714ff7daf30.png",
+  "jersey_number": 18,
   "match": {
    "captain": false,
    "jersey_espn": "18",
@@ -22000,6 +22151,7 @@
   "player_id": "ben-warren",
   "prepared": false,
   "price": 71.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Ospreys",
@@ -22024,6 +22176,7 @@
   "url": "https://mws.com/fr/product/ben-warren-oSacyEaqg0Gh-Yu6ZxRgwg"
  },
  "ben-warren-ospreys-WnJVvPczw0iALnnPhDskCQ": {
+  "details_checked": true,
   "ended_at": "2025-03-09T15:06:00+01:00",
   "event": "03-03-2025-rugby-special-1",
   "id": "ben-warren-ospreys-WnJVvPczw0iALnnPhDskCQ",
@@ -22039,6 +22192,7 @@
   "url": "https://mws.com/fr/product/ben-warren-ospreys-WnJVvPczw0iALnnPhDskCQ"
  },
  "ben-warren-ospreys-oovw11OWjUup33pj4tB0ag": {
+  "details_checked": true,
   "ended_at": "2024-02-24T14:11:00+01:00",
   "event": "20-02-2024-uk-premiership-championship",
   "id": "ben-warren-ospreys-oovw11OWjUup33pj4tB0ag",
@@ -22054,6 +22208,7 @@
   "url": "https://mws.com/fr/product/ben-warren-ospreys-oovw11OWjUup33pj4tB0ag"
  },
  "ben-youngs-Q9YXUJqYxEuilSbxeFAwHQ": {
+  "details_checked": true,
   "ended_at": "2024-03-30T15:47:00+01:00",
   "event": "14-03-2024-leicester-tigers-gloucester",
   "id": "ben-youngs-Q9YXUJqYxEuilSbxeFAwHQ",
@@ -22063,12 +22218,14 @@
   "player_id": "ben-youngs",
   "prepared": false,
   "price": 1021.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "Leicester Tigers",
   "url": "https://mws.com/fr/product/ben-youngs-Q9YXUJqYxEuilSbxeFAwHQ"
  },
  "ben-youngs-fvHYbekgUEaL30jNKnRQCA": {
+  "details_checked": true,
   "ended_at": "2023-12-17T16:01:00+01:00",
   "event": "10-12-2023-leicester-tigers-stormers",
   "id": "ben-youngs-fvHYbekgUEaL30jNKnRQCA",
@@ -22094,6 +22251,7 @@
   "url": "https://mws.com/fr/product/ben-youngs-fvHYbekgUEaL30jNKnRQCA"
  },
  "ben-youngs-j9OmvnzVI02kb_sWAQL_Ww": {
+  "details_checked": true,
   "ended_at": "2023-12-02T15:50:00+01:00",
   "event": "11-11-2023-leicester-tigers-harlequins",
   "id": "ben-youngs-j9OmvnzVI02kb_sWAQL_Ww",
@@ -22113,12 +22271,14 @@
   "player_id": "ben-youngs",
   "prepared": false,
   "price": 550.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Leicester Tigers",
   "url": "https://mws.com/fr/product/ben-youngs-j9OmvnzVI02kb_sWAQL_Ww"
  },
  "ben-youngs-qRrhzu0YV0aenkgq69GVvw": {
+  "details_checked": true,
   "ended_at": "2023-03-19T15:29:00+01:00",
   "event": "12-03-2023-leicester-tigers-gloucester",
   "id": "ben-youngs-qRrhzu0YV0aenkgq69GVvw",
@@ -22138,16 +22298,19 @@
   "player_id": "ben-youngs",
   "prepared": false,
   "price": 396.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "Leicester Tigers",
   "url": "https://mws.com/fr/product/ben-youngs-qRrhzu0YV0aenkgq69GVvw"
  },
  "ben-youngs-uCgtMQFzSkujMr9n63wy5Q": {
+  "details_checked": true,
   "ended_at": "2025-02-02T15:05:00+01:00",
   "event": "25-01-2025-gloucester-leicester-tigers",
   "id": "ben-youngs-uCgtMQFzSkujMr9n63wy5Q",
   "image": "https://mwsprod.imgix.net/imgix/products/3a17ab3a-94f0-03d9-344a-98f40c1e63b3/media-content/9-back-eb10c5a4-7fd8-4357-9d14-c56d7e0ec57b.png",
+  "jersey_number": 9,
   "match": {
    "captain": false,
    "jersey_espn": "9",
@@ -22163,21 +22326,25 @@
   "player_id": "ben-youngs",
   "prepared": false,
   "price": 933.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "Leicester Tigers",
   "url": "https://mws.com/fr/product/ben-youngs-uCgtMQFzSkujMr9n63wy5Q"
  },
  "benhard-janse-van-rensburg-ZFNGydp8s0O2q5k6JTtBrQ": {
+  "details_checked": true,
   "ended_at": "2025-06-22T16:11:00+01:00",
   "event": "17-06-2025-bristol-bears-bath-rugby-big-day-out",
   "id": "benhard-janse-van-rensburg-ZFNGydp8s0O2q5k6JTtBrQ",
   "image": "https://mwsprod.imgix.net/imgix/products/3a1a7b72-2ade-266b-a804-b01c1c3b5c40/media-content/13-back-5fef1b00-d572-4241-8dc1-2aaa6e30facb.png",
+  "jersey_number": 13,
   "match_date": "2025-06-17",
   "player": "Benhard Janse van Rensburg",
   "player_id": "benhard-janse-van-rensburg",
   "prepared": false,
   "price": 287.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "Bristol Bears",
@@ -22202,6 +22369,7 @@
   "url": "https://mws.com/fr/product/benhard-janse-van-rensburg-wnEiELXPx0ylgTKI4aWW5Q"
  },
  "benito-masilevu-603454": {
+  "details_checked": true,
   "ended_at": "2022-02-05T17:03:00+01:00",
   "event": "fc-grenoble-rugby-rouen-normandie-rugby-qVEDOkO6hZBN83UBPCJd_Q",
   "id": "benito-masilevu-603454",
@@ -22217,6 +22385,7 @@
   "url": "https://mws.com/fr/product/benito-masilevu-603454"
  },
  "benjamin-boudou-080457": {
+  "details_checked": true,
   "ended_at": "2022-03-05T16:19:00+01:00",
   "event": "asm-clermont-auvergne-usa-perpignan-qVEDOjy6AMCdjX-VEfUqeA",
   "id": "benjamin-boudou-080457",
@@ -22232,6 +22401,7 @@
   "url": "https://mws.com/fr/product/benjamin-boudou-080457"
  },
  "benjamin-boudou-225645": {
+  "details_checked": true,
   "ended_at": "2021-12-12T16:34:00+01:00",
   "event": "asm-clermont-auvergne-biarritz-olympique-qVEDOkW6BcvALiZfT-4Ehw",
   "id": "benjamin-boudou-225645",
@@ -22247,6 +22417,7 @@
   "url": "https://mws.com/fr/product/benjamin-boudou-225645"
  },
  "benjamin-boudou-wfyl3F6mJ0Gk_1Jl1p6apQ": {
+  "details_checked": true,
   "ended_at": "2022-12-11T16:42:00+01:00",
   "event": "03-12-2022-asm-clermont-auvergne-montpellier-herault-rugby",
   "id": "benjamin-boudou-wfyl3F6mJ0Gk_1Jl1p6apQ",
@@ -22266,12 +22437,14 @@
   "player_id": "benjamin-boudou",
   "prepared": false,
   "price": 489.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/benjamin-boudou-wfyl3F6mJ0Gk_1Jl1p6apQ"
  },
  "benjamin-doy-368210": {
+  "details_checked": true,
   "ended_at": "2022-02-26T16:58:00+01:00",
   "event": "usbpa-rugby-su-agen-qVEDOj26Taci8xKL02bO7g",
   "id": "benjamin-doy-368210",
@@ -22287,6 +22460,7 @@
   "url": "https://mws.com/fr/product/benjamin-doy-368210"
  },
  "benjamin-geledan-AHYrn86BgUuDT67BjMSNdA": {
+  "details_checked": true,
   "ended_at": "2023-06-04T15:22:00+01:00",
   "event": "27-05-2023-oyonnax-rugby-fc-grenoble-rugby",
   "id": "benjamin-geledan-AHYrn86BgUuDT67BjMSNdA",
@@ -22302,6 +22476,7 @@
   "url": "https://mws.com/fr/product/benjamin-geledan-AHYrn86BgUuDT67BjMSNdA"
  },
  "benjamin-geledan-ZcAtdw2XuECq2bFkLriM4w": {
+  "details_checked": true,
   "ended_at": "2024-01-14T15:39:00+01:00",
   "event": "29-12-2023-oyonnax-rugby-section-paloise",
   "id": "benjamin-geledan-ZcAtdw2XuECq2bFkLriM4w",
@@ -22354,6 +22529,7 @@
   "url": "https://mws.com/fr/product/benjamin-hernandez-section-paloise-montpellier-herault-rugby-Wiz8kgmDZU-yBETtL8o1bQ"
  },
  "benjamin-nouata-lupe-tapuai-0dPNdnBvEkqFBjDnKBhvcA": {
+  "details_checked": true,
   "ended_at": "2024-01-14T15:28:00+01:00",
   "event": "29-12-2023-union-bordeaux-begles-asm-clermont-auvergne",
   "id": "benjamin-nouata-lupe-tapuai-0dPNdnBvEkqFBjDnKBhvcA",
@@ -22379,6 +22555,7 @@
   "url": "https://mws.com/fr/product/benjamin-nouata-lupe-tapuai-0dPNdnBvEkqFBjDnKBhvcA"
  },
  "benjamin-tameifuna-psOx28UK6EKb7All90NYAw": {
+  "details_checked": true,
   "ended_at": "2024-01-14T15:28:00+01:00",
   "event": "29-12-2023-union-bordeaux-begles-asm-clermont-auvergne",
   "id": "benjamin-tameifuna-psOx28UK6EKb7All90NYAw",
@@ -22404,10 +22581,12 @@
   "url": "https://mws.com/fr/product/benjamin-tameifuna-psOx28UK6EKb7All90NYAw"
  },
  "benjamin-urdapilleta-0iW79KTotEqPdhtSrxNp9g": {
+  "details_checked": true,
   "ended_at": "2025-01-25T12:12:00+01:00",
   "event": "18-01-2025-asm-clermont-auvergne-bristol-bears",
   "id": "benjamin-urdapilleta-0iW79KTotEqPdhtSrxNp9g",
   "image": "https://mwsprod.imgix.net/imgix/products/3a17883f-22b4-8f04-f661-133c6801411a/media-content/20d1538e-bcc9-4e46-ad4e-3302c06aecd0-a35399dc-3900-4246-ba36-2266180b2741.png",
+  "jersey_number": 22,
   "match": {
    "captain": false,
    "jersey_espn": "22",
@@ -22423,27 +22602,32 @@
   "player_id": "benjamin-urdapilleta",
   "prepared": false,
   "price": 341.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/benjamin-urdapilleta-0iW79KTotEqPdhtSrxNp9g"
  },
  "benjamin-urdapilleta-1nvX8wvMnUyMKTh39ZRUlg": {
+  "details_checked": true,
   "ended_at": "2025-05-07T19:42:00+01:00",
   "event": "29-04-2025-northampton-saints-asm-clermont-auvergne",
   "id": "benjamin-urdapilleta-1nvX8wvMnUyMKTh39ZRUlg",
   "image": "https://mwsprod.imgix.net/imgix/products/3a198daf-583f-5d78-410f-bf366ead6a9f/media-content/22-back-3f35d539-7521-4fd2-b9be-d429193fc524.png",
+  "jersey_number": 22,
   "match_date": "2025-04-29",
   "player": "Benjamin Urdapilleta",
   "player_id": "benjamin-urdapilleta",
   "prepared": false,
   "price": 190.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/benjamin-urdapilleta-1nvX8wvMnUyMKTh39ZRUlg"
  },
  "benjamin-urdapilleta-20kCe09lj0y9n74cCmG3iA": {
+  "details_checked": true,
   "ended_at": "2023-12-23T14:38:00+01:00",
   "event": "12-12-2023-asm-clermont-auvergne-montpellier-herault-rugby",
   "id": "benjamin-urdapilleta-20kCe09lj0y9n74cCmG3iA",
@@ -22459,10 +22643,12 @@
   "url": "https://mws.com/fr/product/benjamin-urdapilleta-20kCe09lj0y9n74cCmG3iA"
  },
  "benjamin-urdapilleta-2sJHpkPy_kGc3oD5lLtwQQ": {
+  "details_checked": true,
   "ended_at": "2025-01-25T12:12:00+01:00",
   "event": "18-01-2025-asm-clermont-auvergne-bristol-bears",
   "id": "benjamin-urdapilleta-2sJHpkPy_kGc3oD5lLtwQQ",
   "image": "https://mwsprod.imgix.net/imgix/products/3a17a63d-32d8-7c92-7194-7c192acd6e70/media-content/f35107a9-6868-41cf-85a7-2d50737a6a6c-864c35b9-aa42-4ace-8774-50f1fb522dbf.png",
+  "jersey_number": 22,
   "match": {
    "captain": false,
    "jersey_espn": "22",
@@ -22478,16 +22664,19 @@
   "player_id": "benjamin-urdapilleta",
   "prepared": false,
   "price": 81.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/benjamin-urdapilleta-2sJHpkPy_kGc3oD5lLtwQQ"
  },
  "benjamin-urdapilleta-2y3yjjWJ80Wy3qfDgsmrCg": {
+  "details_checked": true,
   "ended_at": "2025-07-02T20:13:00+01:00",
   "event": "23-06-2025-aviron-bayonnais-asm-clermont-auvergne",
   "id": "benjamin-urdapilleta-2y3yjjWJ80Wy3qfDgsmrCg",
   "image": "https://mwsprod.imgix.net/imgix/products/3a1a9a22-1ba1-8054-4713-0dfb790ec526/media-content/10-back-581209f5-ee45-4267-a1e9-58e4e257b1ff.png",
+  "jersey_number": 10,
   "match_date": "2025-06-23",
   "player": "Benjamin Urdapilleta",
   "player_id": "benjamin-urdapilleta",
@@ -22499,36 +22688,43 @@
   "url": "https://mws.com/fr/product/benjamin-urdapilleta-2y3yjjWJ80Wy3qfDgsmrCg"
  },
  "benjamin-urdapilleta-EtXUHa1MV0us5jUBSI-08Q": {
+  "details_checked": true,
   "ended_at": "2025-06-22T14:10:00+01:00",
   "event": "17-06-2025-montpellier-herault-rugby-asm-clermont-auvergne",
   "id": "benjamin-urdapilleta-EtXUHa1MV0us5jUBSI-08Q",
   "image": "https://mwsprod.imgix.net/imgix/products/3a1a8b8b-5f1d-1ff3-99bb-4c16d1b54b9c/media-content/10-back-90b73f98-b3aa-4a5f-8989-98c534c3b6e5.png",
+  "jersey_number": 10,
   "match_date": "2025-06-17",
   "player": "Benjamin Urdapilleta",
   "player_id": "benjamin-urdapilleta",
   "prepared": false,
   "price": 390.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/benjamin-urdapilleta-EtXUHa1MV0us5jUBSI-08Q"
  },
  "benjamin-urdapilleta-azK9X9LrA0meG7X-zKtQ3Q": {
+  "details_checked": true,
   "ended_at": "2025-03-15T14:11:00+01:00",
   "event": "27-02-2025-asm-clermont-auvergne-leinster-rugby",
   "id": "benjamin-urdapilleta-azK9X9LrA0meG7X-zKtQ3Q",
   "image": "https://mwsprod.imgix.net/imgix/products/3a187792-9264-6de5-1d4f-9bd23da9156c/media-content/22-back-c954911f-9f9b-45e1-83c9-567882b49c8d.png",
+  "jersey_number": 22,
   "match_date": "2025-02-27",
   "player": "Benjamin Urdapilleta",
   "player_id": "benjamin-urdapilleta",
   "prepared": false,
   "price": 220.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "ASM Clermont Auvergne",
   "url": "https://mws.com/fr/product/benjamin-urdapilleta-azK9X9LrA0meG7X-zKtQ3Q"
  },
  "benjamin-urdapilleta-hNNsqOZOIEi8UN6SeaRV7g": {
+  "details_checked": true,
   "ended_at": "2022-10-25T21:14:00+01:00",
   "event": "15-10-2022-castres-olympique-aviron-bayonnais",
   "id": "benjamin-urdapilleta-hNNsqOZOIEi8UN6SeaRV7g",
@@ -22548,6 +22744,7 @@
   "player_id": "benjamin-urdapilleta",
   "prepared": false,
   "price": 475.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "Castres Olympique",
@@ -22582,6 +22779,7 @@
   "url": "https://mws.com/fr/product/benjamin-white-5BnyLck3TE-bkR_JJnSg4A"
  },
  "benjamin-white-6EeVKKQDSkCtrzyAaSQgDQ": {
+  "details_checked": true,
   "ended_at": "2024-01-14T15:50:00+01:00",
   "event": "30-12-2023-rc-toulonnais-stade-francais",
   "id": "benjamin-white-6EeVKKQDSkCtrzyAaSQgDQ",
@@ -22601,6 +22799,7 @@
   "player_id": "benjamin-white",
   "prepared": false,
   "price": 375.0,
+  "size": "L",
   "snapshots": [],
   "status": "ended",
   "team": "RC Toulonnais",
@@ -22635,6 +22834,7 @@
   "url": "https://mws.com/fr/product/beno-obano-pkn0Bb1ANE-3WnaSQzGjdw"
  },
  "berd-ck4EjYEZJ0mralQ1coLFog": {
+  "details_checked": true,
   "ended_at": "2023-12-31T16:03:00+01:00",
   "event": "16-12-2023-lyon-ou-bulls",
   "id": "berd-ck4EjYEZJ0mralQ1coLFog",
@@ -22654,16 +22854,19 @@
   "player_id": "felix-lambey",
   "prepared": false,
   "price": 314.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Lyon OU",
   "url": "https://mws.com/fr/product/berd-ck4EjYEZJ0mralQ1coLFog"
  },
  "beth-wilcock-9c83WvNpF0uliQ2-xpou8A": {
+  "details_checked": true,
   "ended_at": "2025-01-05T15:04:00+01:00",
   "event": "28-12-2024-harlequins-w-leicester-tigers-w",
   "id": "beth-wilcock-9c83WvNpF0uliQ2-xpou8A",
   "image": "https://mwsprod.imgix.net/imgix/products/3a171a0f-7080-e28b-e100-5657a2820c39/media-content/f407478e-2c59-42de-885a-faa436055898-0ffa9361-1949-4d3a-95d1-47a2d494794c.png",
+  "jersey_number": 14,
   "match": {
    "captain": null,
    "jersey_espn": null,
@@ -22685,6 +22888,7 @@
   "url": "https://mws.com/fr/product/beth-wilcock-9c83WvNpF0uliQ2-xpou8A"
  },
  "bianca-farella-434368": {
+  "details_checked": true,
   "ended_at": "2022-05-07T21:22:00+01:00",
   "event": "canada-womens-rugby-womens-rugby-sevens-1HEDOjiy7R896JJkfqE5jQ",
   "id": "bianca-farella-434368",
@@ -22700,6 +22904,7 @@
   "url": "https://mws.com/fr/product/bianca-farella-434368"
  },
  "billy-harmon-fdAYuDq6x0WRkaTcNx04sw": {
+  "details_checked": true,
   "ended_at": "2023-06-10T10:43:00+01:00",
   "event": "26-05-2023-highlanders-queensland-reds",
   "id": "billy-harmon-fdAYuDq6x0WRkaTcNx04sw",
@@ -22719,12 +22924,14 @@
   "player_id": "billy-harmon",
   "prepared": false,
   "price": 393.0,
+  "size": "5XL",
   "snapshots": [],
   "status": "ended",
   "team": "Highlanders",
   "url": "https://mws.com/fr/product/billy-harmon-fdAYuDq6x0WRkaTcNx04sw"
  },
  "billy-proctor-3NnMe3xgdECzMmK8evtMQg": {
+  "details_checked": true,
   "ended_at": "2024-05-18T09:37:00+01:00",
   "event": "03-05-2024-hurricanes-waratahs",
   "id": "billy-proctor-3NnMe3xgdECzMmK8evtMQg",
@@ -22744,12 +22951,14 @@
   "player_id": "billy-proctor",
   "prepared": false,
   "price": 191.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "Hurricanes",
   "url": "https://mws.com/fr/product/billy-proctor-3NnMe3xgdECzMmK8evtMQg"
  },
  "billy-proctor-3us9dQiV1k-7Au8xX99Jsw": {
+  "details_checked": true,
   "ended_at": "2023-06-02T10:33:00+01:00",
   "event": "hurricanes-moana-pasifika",
   "id": "billy-proctor-3us9dQiV1k-7Au8xX99Jsw",
@@ -22759,6 +22968,7 @@
   "player_id": "billy-proctor",
   "prepared": false,
   "price": 216.0,
+  "size": "10",
   "snapshots": [],
   "status": "ended",
   "team": "Hurricanes",
@@ -22793,6 +23003,7 @@
   "url": "https://mws.com/fr/product/billy-searle-9cy1_8QEgEqO1FZ9xI8_TA"
  },
  "billy-twelvetrees-GGoXOcb870OFj8uqrRJY0Q": {
+  "details_checked": true,
   "ended_at": "2023-04-29T16:14:00+01:00",
   "event": "22-04-2023-gloucester-sale-sharks",
   "id": "billy-twelvetrees-GGoXOcb870OFj8uqrRJY0Q",
@@ -22812,16 +23023,19 @@
   "player_id": "billy-twelvetrees",
   "prepared": false,
   "price": 568.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "Gloucester Rugby",
   "url": "https://mws.com/fr/product/billy-twelvetrees-GGoXOcb870OFj8uqrRJY0Q"
  },
  "billy-vunipola-D8j502EOiEK25tMv1dRU0g": {
+  "details_checked": true,
   "ended_at": "2024-12-28T14:11:00+01:00",
   "event": "21-12-2024-montpellier-herault-rugby-racing-92",
   "id": "billy-vunipola-D8j502EOiEK25tMv1dRU0g",
   "image": "https://mwsprod.imgix.net/imgix/products/3a16f75e-8cd2-5f18-5a3c-fcbacb261d4a/media-content/2816cf64-9f27-4953-8e76-22f2440b63f8-715b07e8-1bac-4ac1-a9ed-5e4a92ac9d50.png",
+  "jersey_number": 8,
   "match": {
    "captain": false,
    "jersey_espn": "8",
@@ -22837,27 +23051,32 @@
   "player_id": "billy-vunipola",
   "prepared": false,
   "price": 229.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Montpellier Hérault Rugby",
   "url": "https://mws.com/fr/product/billy-vunipola-D8j502EOiEK25tMv1dRU0g"
  },
  "bitila-tawake-nN3p4EbAMEyNNR89EPxaxA": {
+  "details_checked": true,
   "ended_at": "2025-05-03T10:02:00+01:00",
   "event": "24-04-2025-queensland-reds-women-fijian-drua-women",
   "id": "bitila-tawake-nN3p4EbAMEyNNR89EPxaxA",
   "image": "https://mwsprod.imgix.net/imgix/products/3a197880-6956-1a15-80f4-c0edfab5d6c1/media-content/1-back-6aba4a8d-c059-4542-a14c-f97d899211cd.png",
+  "jersey_number": 1,
   "match_date": "2025-04-24",
   "player": "Bitila Tawake",
   "player_id": "bitila-tawake",
   "prepared": false,
   "price": 12.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Fijian Drua Women",
   "url": "https://mws.com/fr/product/bitila-tawake-nN3p4EbAMEyNNR89EPxaxA"
  },
  "biyi-alo-3lI2uV01K0-Onql4WpYQlA": {
+  "details_checked": true,
   "ended_at": "2023-01-08T16:20:00+01:00",
   "event": "22-12-2022-racing-92-stade-francais",
   "id": "biyi-alo-3lI2uV01K0-Onql4WpYQlA",
@@ -22883,6 +23102,7 @@
   "url": "https://mws.com/fr/product/biyi-alo-3lI2uV01K0-Onql4WpYQlA"
  },
  "blair-kinghorn-g6JkhniD7UWzvWMZX_6DXg": {
+  "details_checked": true,
   "ended_at": "2025-08-16T14:05:00+01:00",
   "event": "11-08-2025-the-british-irish-lions-2025-series-winners",
   "id": "blair-kinghorn-g6JkhniD7UWzvWMZX_6DXg",
@@ -22892,6 +23112,7 @@
   "player_id": "blair-kinghorn-second-test-match-shorts",
   "prepared": false,
   "price": 701.0,
+  "size": "36",
   "snapshots": [],
   "status": "ended",
   "team": "The British & Irish Lions",
@@ -22954,6 +23175,7 @@
   "url": "https://mws.com/fr/product/boris-palu-QVdLdbXClUKzea6BQMryLA"
  },
  "boris-palu-fbEm71OlkEmRqK22I29HDg": {
+  "details_checked": true,
   "ended_at": "2024-01-14T16:33:00+01:00",
   "event": "30-12-2023-racing-92-aviron-bayonnais",
   "id": "boris-palu-fbEm71OlkEmRqK22I29HDg",
@@ -22973,12 +23195,14 @@
   "player_id": "boris-palu",
   "prepared": false,
   "price": 264.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Racing 92",
   "url": "https://mws.com/fr/product/boris-palu-fbEm71OlkEmRqK22I29HDg"
  },
  "boris-palu-racing-92-QzjA7tJLiUW8JSxC10NM5w": {
+  "details_checked": true,
   "ended_at": "2024-02-24T14:48:00+01:00",
   "event": "20-02-2024-french-top-14",
   "id": "boris-palu-racing-92-QzjA7tJLiUW8JSxC10NM5w",
@@ -22994,6 +23218,7 @@
   "url": "https://mws.com/fr/product/boris-palu-racing-92-QzjA7tJLiUW8JSxC10NM5w"
  },
  "brad-shields-2rZ9m0wjrEKUs_UzJgmatw": {
+  "details_checked": true,
   "ended_at": "2023-01-08T15:28:00+01:00",
   "event": "22-12-2022-montpellier-herault-rugby-usa-perpignan",
   "id": "brad-shields-2rZ9m0wjrEKUs_UzJgmatw",
@@ -23019,6 +23244,7 @@
   "url": "https://mws.com/fr/product/brad-shields-2rZ9m0wjrEKUs_UzJgmatw"
  },
  "brad-weber-Hg8QlmslD0uNTzWyaGka7w": {
+  "details_checked": true,
   "ended_at": "2024-10-05T15:35:00+01:00",
   "event": "28-09-2024-stade-francais-rc-toulonnais",
   "id": "brad-weber-Hg8QlmslD0uNTzWyaGka7w",
@@ -23028,12 +23254,14 @@
   "player_id": "brad-weber",
   "prepared": false,
   "price": 290.0,
+  "size": "S",
   "snapshots": [],
   "status": "ended",
   "team": "Stade Français",
   "url": "https://mws.com/fr/product/brad-weber-Hg8QlmslD0uNTzWyaGka7w"
  },
  "brad-weber-ghBYlRFBk0e2GKuAa8gqUw": {
+  "details_checked": true,
   "ended_at": "2024-01-14T16:40:00+01:00",
   "event": "30-12-2023-stade-francais-rc-toulonnais",
   "id": "brad-weber-ghBYlRFBk0e2GKuAa8gqUw",
@@ -23059,6 +23287,7 @@
   "url": "https://mws.com/fr/product/brad-weber-ghBYlRFBk0e2GKuAa8gqUw"
  },
  "bradley-roberts-zKqoe5IcP0qVjFH8ZJn8OQ": {
+  "details_checked": true,
   "ended_at": "2022-11-17T15:14:00+01:00",
   "event": "01-11-2022-dragons-ospreys",
   "id": "bradley-roberts-zKqoe5IcP0qVjFH8ZJn8OQ",
@@ -23074,6 +23303,7 @@
   "url": "https://mws.com/fr/product/bradley-roberts-zKqoe5IcP0qVjFH8ZJn8OQ"
  },
  "brandon-paenga-amosa-JP4Ow1bEQE2NH9AidYHuzQ": {
+  "details_checked": true,
   "ended_at": "2024-01-14T16:15:00+01:00",
   "event": "30-12-2023-montpellier-herault-rugby-lyon-olympique-universitaire",
   "id": "brandon-paenga-amosa-JP4Ow1bEQE2NH9AidYHuzQ",
@@ -23093,12 +23323,14 @@
   "player_id": "brandon-paenga-amosa",
   "prepared": false,
   "price": 264.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Montpellier Hérault Rugby",
   "url": "https://mws.com/fr/product/brandon-paenga-amosa-JP4Ow1bEQE2NH9AidYHuzQ"
  },
  "brandon-paenga-amosa-OU89LiRP10m8sRwz7kkLPA": {
+  "details_checked": true,
   "ended_at": "2023-01-08T16:24:00+01:00",
   "event": "23-12-2022-montpellier-herault-rugby-usa-perpignan",
   "id": "brandon-paenga-amosa-OU89LiRP10m8sRwz7kkLPA",
@@ -23124,6 +23356,7 @@
   "url": "https://mws.com/fr/product/brandon-paenga-amosa-OU89LiRP10m8sRwz7kkLPA"
  },
  "brandon-paenga-amosa-jhyI6810xkWaplXVXBuV6A": {
+  "details_checked": true,
   "ended_at": "2022-12-04T16:01:00+01:00",
   "event": "26-11-2022-montpellier-herault-rugby-aviron-bayonnais",
   "id": "brandon-paenga-amosa-jhyI6810xkWaplXVXBuV6A",
@@ -23143,12 +23376,14 @@
   "player_id": "brandon-paenga-amosa",
   "prepared": false,
   "price": 400.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Montpellier Hérault Rugby",
   "url": "https://mws.com/fr/product/brandon-paenga-amosa-jhyI6810xkWaplXVXBuV6A"
  },
  "brandon-paenga-amosa-mCReVHxNmEClDXMLX3CFGQ": {
+  "details_checked": true,
   "ended_at": "2024-01-06T15:35:00+01:00",
   "event": "23-12-2023-montpellier-herault-rugby-castres-olympique",
   "id": "brandon-paenga-amosa-mCReVHxNmEClDXMLX3CFGQ",
@@ -23168,6 +23403,7 @@
   "player_id": "brandon-paenga-amosa",
   "prepared": false,
   "price": 464.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Montpellier Hérault Rugby",
@@ -23230,6 +23466,7 @@
   "url": "https://mws.com/fr/product/brandon-paenga-amosa-xYhhYTNBwEm_1zfcO1qgig"
  },
  "brayden-iose-RJD-aIJw8UO9bnVJiWk_Vw": {
+  "details_checked": true,
   "ended_at": "2023-06-02T10:33:00+01:00",
   "event": "hurricanes-moana-pasifika",
   "id": "brayden-iose-RJD-aIJw8UO9bnVJiWk_Vw",
@@ -23239,12 +23476,14 @@
   "player_id": "brayden-iose",
   "prepared": false,
   "price": 190.0,
+  "size": "10",
   "snapshots": [],
   "status": "ended",
   "team": "Hurricanes",
   "url": "https://mws.com/fr/product/brayden-iose-RJD-aIJw8UO9bnVJiWk_Vw"
  },
  "brayden-iose-b402i83za0WaAZ6Am-vlVw": {
+  "details_checked": true,
   "ended_at": "2024-05-18T09:37:00+01:00",
   "event": "03-05-2024-hurricanes-waratahs",
   "id": "brayden-iose-b402i83za0WaAZ6Am-vlVw",
@@ -23264,12 +23503,14 @@
   "player_id": "brayden-iose",
   "prepared": false,
   "price": 167.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Hurricanes",
   "url": "https://mws.com/fr/product/brayden-iose-b402i83za0WaAZ6Am-vlVw"
  },
  "breanne-nicholas-038756": {
+  "details_checked": true,
   "ended_at": "2022-05-07T21:22:00+01:00",
   "event": "canada-womens-rugby-womens-rugby-sevens-1HEDOjiy7R896JJkfqE5jQ",
   "id": "breanne-nicholas-038756",
@@ -23285,6 +23526,7 @@
   "url": "https://mws.com/fr/product/breanne-nicholas-038756"
  },
  "brennan-_kIn7jhbY0-zmCX4ZiB7KA": {
+  "details_checked": true,
   "ended_at": "2023-01-08T17:59:00+01:00",
   "event": "23-12-2022-stade-toulousain-castres-olympique",
   "id": "brennan-_kIn7jhbY0-zmCX4ZiB7KA",
@@ -23310,6 +23552,7 @@
   "url": "https://mws.com/fr/product/brennan-_kIn7jhbY0-zmCX4ZiB7KA"
  },
  "brennig-prevost-020270": {
+  "details_checked": true,
   "ended_at": "2022-04-19T06:13:00+01:00",
   "event": "canada-rugby-hsbc-canada-sevens-qVEDOka67Vt6ciCR0R6kew",
   "id": "brennig-prevost-020270",
@@ -23325,6 +23568,7 @@
   "url": "https://mws.com/fr/product/brennig-prevost-020270"
  },
  "brett-cameron-LkewfoagWEq6mn833kifPw": {
+  "details_checked": true,
   "ended_at": "2024-05-18T09:37:00+01:00",
   "event": "03-05-2024-hurricanes-waratahs",
   "id": "brett-cameron-LkewfoagWEq6mn833kifPw",
@@ -23344,27 +23588,32 @@
   "player_id": "brett-cameron",
   "prepared": false,
   "price": 300.0,
+  "size": "M",
   "snapshots": [],
   "status": "ended",
   "team": "Hurricanes",
   "url": "https://mws.com/fr/product/brett-cameron-LkewfoagWEq6mn833kifPw"
  },
  "brett-connon--nhFe1Be7U6qBedGXRmEnw": {
+  "details_checked": true,
   "ended_at": "2024-11-24T14:23:00+01:00",
   "event": "10-11-2024-newcastle-falcons-doncaster-knights",
   "id": "brett-connon--nhFe1Be7U6qBedGXRmEnw",
   "image": "https://mwsprod.imgix.net/imgix/products/3a161ec2-0fab-fcd4-99fd-6adbef971285/media-content/1e7f8376-a10f-4edf-9148-1e8f1a9782c8-b8e0ab87-e63a-4758-b8d8-368dbeb18c02.png",
+  "jersey_number": 10,
   "match_date": "2024-11-10",
   "player": "Brett Connon",
   "player_id": "brett-connon",
   "prepared": false,
   "price": 214.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "Newcastle Falcons",
   "url": "https://mws.com/fr/product/brett-connon--nhFe1Be7U6qBedGXRmEnw"
  },
  "brian-alainuuese-LRs8L-Jz8EuJTN73PZHkFg": {
+  "details_checked": true,
   "ended_at": "2023-01-08T16:06:00+01:00",
   "event": "23-12-2022-rc-toulonnais-lyon-ou",
   "id": "brian-alainuuese-LRs8L-Jz8EuJTN73PZHkFg",
@@ -23418,6 +23667,7 @@
   "url": "https://mws.com/fr/product/brian-alainuuese-S8YU56nvQESz3DoOCrUW-Q"
  },
  "brianna-miller-858576": {
+  "details_checked": true,
   "ended_at": "2021-11-28T21:10:00+01:00",
   "event": "england-womens-rugby-canada-womens-rugby-qVEDOkG69gZ96woQS4lBEw",
   "id": "brianna-miller-858576",
@@ -23433,6 +23683,7 @@
   "url": "https://mws.com/fr/product/brianna-miller-858576"
  },
  "brice-dulin-Q1j9phtJr0q8zG2P1arItg": {
+  "details_checked": true,
   "ended_at": "2023-01-08T16:59:00+01:00",
   "event": "22-12-2022-stade-rochelais-union-bordeaux-begles",
   "id": "brice-dulin-Q1j9phtJr0q8zG2P1arItg",
@@ -23458,6 +23709,7 @@
   "url": "https://mws.com/fr/product/brice-dulin-Q1j9phtJr0q8zG2P1arItg"
  },
  "brice-dulin-V3Xq1gGhE0OIOoiUET8BbA": {
+  "details_checked": true,
   "ended_at": "2024-01-14T16:23:00+01:00",
   "event": "30-12-2023-stade-rochelais-stade-toulousain",
   "id": "brice-dulin-V3Xq1gGhE0OIOoiUET8BbA",
@@ -23477,12 +23729,14 @@
   "player_id": "brice-dulin",
   "prepared": false,
   "price": 964.0,
+  "size": "9",
   "snapshots": [],
   "status": "ended",
   "team": "Stade Rochelais",
   "url": "https://mws.com/fr/product/brice-dulin-V3Xq1gGhE0OIOoiUET8BbA"
  },
  "brice-dulin-eNKiOatLP06sP-3hqslFXg": {
+  "details_checked": true,
   "ended_at": "2023-01-08T17:04:00+01:00",
   "event": "23-12-2022-stade-rochelais-union-bordeaux-begles",
   "id": "brice-dulin-eNKiOatLP06sP-3hqslFXg",
@@ -23508,6 +23762,7 @@
   "url": "https://mws.com/fr/product/brice-dulin-eNKiOatLP06sP-3hqslFXg"
  },
  "brock-webster-864720": {
+  "details_checked": true,
   "ended_at": "2022-04-19T06:13:00+01:00",
   "event": "canada-rugby-hsbc-canada-sevens-qVEDOka67Vt6ciCR0R6kew",
   "id": "brock-webster-864720",
@@ -23523,6 +23778,7 @@
   "url": "https://mws.com/fr/product/brock-webster-864720"
  },
  "brodie-coghlan-6YWEFUZwc0mf8CvEoUHAZA": {
+  "details_checked": true,
   "ended_at": "2024-04-04T18:14:00+01:00",
   "event": "22-03-2024-dragons-bulls",
   "id": "brodie-coghlan-6YWEFUZwc0mf8CvEoUHAZA",
@@ -23542,16 +23798,19 @@
   "player_id": "brodie-coghlan",
   "prepared": false,
   "price": 120.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Dragons",
   "url": "https://mws.com/fr/product/brodie-coghlan-6YWEFUZwc0mf8CvEoUHAZA"
  },
  "brodie-coghlan-EuqXsfY0ZkSqpL7JX7B9OA": {
+  "details_checked": true,
   "ended_at": "2025-06-27T20:02:00+01:00",
   "event": "17-05-2025-bulls-dragons",
   "id": "brodie-coghlan-EuqXsfY0ZkSqpL7JX7B9OA",
   "image": "https://mwsprod.imgix.net/imgix/products/3a1a3542-7bc3-3cde-e816-4d7166c203ad/media-content/2-back--26aaa7a3-30ff-4fed-ba5a-79a52e05aec1.png",
+  "jersey_number": 2,
   "match": {
    "captain": false,
    "jersey_espn": "2",
@@ -23567,16 +23826,19 @@
   "player_id": "brodie-coghlan",
   "prepared": false,
   "price": 42.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Dragons",
   "url": "https://mws.com/fr/product/brodie-coghlan-EuqXsfY0ZkSqpL7JX7B9OA"
  },
  "brodie-coghlan-UerxenFN_UyTHZp8JlkSBg": {
+  "details_checked": true,
   "ended_at": "2025-01-25T18:12:00+01:00",
   "event": "18-01-2025-lions-dragons",
   "id": "brodie-coghlan-UerxenFN_UyTHZp8JlkSBg",
   "image": "https://mwsprod.imgix.net/imgix/products/3a179546-e034-1113-7afc-2e1f46d23afc/media-content/16-back-c5ed2972-921a-400f-8f57-0a4e975e14f2.png",
+  "jersey_number": 16,
   "match": {
    "captain": false,
    "jersey_espn": "16",
@@ -23592,31 +23854,37 @@
   "player_id": "brodie-coghlan",
   "prepared": false,
   "price": 57.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Dragons",
   "url": "https://mws.com/fr/product/brodie-coghlan-UerxenFN_UyTHZp8JlkSBg"
  },
  "brodie-coghlan-afwvaExo2EONFQJEarHp_A": {
+  "details_checked": true,
   "ended_at": "2025-06-18T21:03:00+01:00",
   "event": "21-05-2025-ospreys-dragons",
   "id": "brodie-coghlan-afwvaExo2EONFQJEarHp_A",
   "image": "https://mwsprod.imgix.net/imgix/products/3a1a423d-19a3-83a8-cb01-f53a31f9d57d/media-content/2-back-6086190e-3c66-4b6a-91a1-3d956763a6b3.png",
+  "jersey_number": 2,
   "match_date": "2025-05-21",
   "player": "Brodie Coghlan",
   "player_id": "brodie-coghlan",
   "prepared": false,
   "price": 53.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Dragons",
   "url": "https://mws.com/fr/product/brodie-coghlan-afwvaExo2EONFQJEarHp_A"
  },
  "brodie-coghlan-dragons-c-84zYIDl0yGUcFtIQ3SNg": {
+  "details_checked": true,
   "ended_at": "2025-03-15T15:09:00+01:00",
   "event": "09-03-2025-rugby-special-2",
   "id": "brodie-coghlan-dragons-c-84zYIDl0yGUcFtIQ3SNg",
   "image": "https://mwsprod.imgix.net/imgix/products/3a175e00-79f4-5ae8-5349-dd7e4cb977ae/media-content/2f9f54ed-eb91-4607-8100-d0cc40f869c6-5558e0f7-d5df-4ebb-9ad6-7d93dbcca1a8.png",
+  "jersey_number": 16,
   "match_date": "2025-03-09",
   "player": "vs Scarlets",
   "player_id": "vs-scarlets",
@@ -23628,25 +23896,30 @@
   "url": "https://mws.com/fr/product/brodie-coghlan-dragons-c-84zYIDl0yGUcFtIQ3SNg"
  },
  "brodie-coghlan-nhfsAT7N8kWUqKWWXJEucw": {
+  "details_checked": true,
   "ended_at": "2024-09-22T16:32:00+01:00",
   "event": "13-09-2024-bath-rugby-dragons",
   "id": "brodie-coghlan-nhfsAT7N8kWUqKWWXJEucw",
   "image": "https://mwsprod.imgix.net/imgix/products/3a14f8e9-9297-38c0-c5df-db702475c3f5/media-content/0c89b518-0962-4499-8f45-4597a00100f9-a74a7d7f-2fc5-46f8-94ae-4eb6d54e4620.png",
+  "jersey_number": 2,
   "match_date": "2024-09-13",
   "player": "Brodie Coghlan",
   "player_id": "brodie-coghlan",
   "prepared": false,
   "price": 51.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Dragons",
   "url": "https://mws.com/fr/product/brodie-coghlan-nhfsAT7N8kWUqKWWXJEucw"
  },
  "brodie-coghlan-qh5B9sU_k0-6XdhQea8Y2g": {
+  "details_checked": true,
   "ended_at": "2025-06-27T20:02:00+01:00",
   "event": "17-05-2025-bulls-dragons",
   "id": "brodie-coghlan-qh5B9sU_k0-6XdhQea8Y2g",
   "image": "https://mwsprod.imgix.net/imgix/products/3a1a3542-f807-9486-eeb3-3feb10a2dda5/media-content/3-back--7ceae862-4e6f-4d5f-9ec9-0b3de7bdf202.png",
+  "jersey_number": 3,
   "match": {
    "captain": false,
    "jersey_espn": "3",
@@ -23662,12 +23935,14 @@
   "player_id": "chris-coleman",
   "prepared": false,
   "price": 45.0,
+  "size": "5XL",
   "snapshots": [],
   "status": "ended",
   "team": "Dragons",
   "url": "https://mws.com/fr/product/brodie-coghlan-qh5B9sU_k0-6XdhQea8Y2g"
  },
  "brodie-coghlan-vTW0AjW_3Eqt5yFplFfMPg": {
+  "details_checked": true,
   "ended_at": "2024-05-30T14:11:00+01:00",
   "event": "18-05-2024-ospreys-dragons",
   "id": "brodie-coghlan-vTW0AjW_3Eqt5yFplFfMPg",
@@ -23711,6 +23986,7 @@
   "url": "https://mws.com/fr/product/brooklyn-teki-joyce-ilg7dMp-WECZYJZL4vrLLQ"
  },
  "bruce-devaux-prmtsYp8YEq91lkexaUgbQ": {
+  "details_checked": true,
   "ended_at": "2023-01-08T16:06:00+01:00",
   "event": "23-12-2022-rc-toulonnais-lyon-ou",
   "id": "bruce-devaux-prmtsYp8YEq91lkexaUgbQ",
@@ -23736,6 +24012,7 @@
   "url": "https://mws.com/fr/product/bruce-devaux-prmtsYp8YEq91lkexaUgbQ"
  },
  "bruce-devaux-tGXacWm4_kOQxkbujksalA": {
+  "details_checked": true,
   "ended_at": "2024-01-14T15:50:00+01:00",
   "event": "30-12-2023-rc-toulonnais-stade-francais",
   "id": "bruce-devaux-tGXacWm4_kOQxkbujksalA",
@@ -23755,27 +24032,32 @@
   "player_id": "bruce-devaux",
   "prepared": false,
   "price": 414.0,
+  "size": "XL",
   "snapshots": [],
   "status": "ended",
   "team": "RC Toulonnais",
   "url": "https://mws.com/fr/product/bruce-devaux-tGXacWm4_kOQxkbujksalA"
  },
  "bryan-byrne-r9Llyt50rkuTug3NEU9EXg": {
+  "details_checked": true,
   "ended_at": "2024-11-24T14:23:00+01:00",
   "event": "10-11-2024-newcastle-falcons-doncaster-knights",
   "id": "bryan-byrne-r9Llyt50rkuTug3NEU9EXg",
   "image": "https://mwsprod.imgix.net/imgix/products/3a162cc7-2a3e-a1c3-5b5c-dd2b705f4105/media-content/8c6cd252-0761-403d-af6e-e08bf258b2b4-b15b8a7b-e030-4beb-a04e-7c9eef1048c9.png",
+  "jersey_number": 16,
   "match_date": "2024-11-10",
   "player": "Bryan Byrne",
   "player_id": "bryan-byrne",
   "prepared": false,
   "price": 166.0,
+  "size": "3XL",
   "snapshots": [],
   "status": "ended",
   "team": "Newcastle Falcons",
   "url": "https://mws.com/fr/product/bryan-byrne-r9Llyt50rkuTug3NEU9EXg"
  },
  "bryce-heem-RkaHnmC2vEW2J8KyFrsLAw": {
+  "details_checked": true,
   "ended_at": "2024-06-09T09:43:00+01:00",
   "event": "03-06-2024-blues-hurricanes",
   "id": "bryce-heem-RkaHnmC2vEW2J8KyFrsLAw",
@@ -23785,6 +24067,7 @@
   "player_id": "bryce-heem",
   "prepared": false,
   "price": 277.0,
+  "size": "XXL",
   "snapshots": [],
   "status": "ended",
   "team": "Blues",
@@ -26457,7 +26740,7 @@
  },
  "charlie-atkinson-Pr3DkWi30k-mwTo1hEIN1Q": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:03:00+00:00",
+  "end_estimate": "2026-12-15T19:27:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "charlie-atkinson-Pr3DkWi30k-mwTo1hEIN1Q",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a249515-0710-8480-ab54-e897f3b4b715/mockups/3a249515-079c-3825-92d9-86ca6bfec9ba/a6fb0d7a-3f52-4051-9985-8dfa6584d991/10-back-atkinson-d540ec51-32a2-49cb-9387-5e70e2f1258a.png",
@@ -28321,7 +28604,7 @@
  },
  "coalan-englefield-JxY-NZyDg0WxzsM7dORJcA": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:03:00+00:00",
+  "end_estimate": "2026-12-15T19:27:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "coalan-englefield-JxY-NZyDg0WxzsM7dORJcA",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a249515-0710-8480-ab54-e897f3b4b715/mockups/3a249515-079c-030f-e351-1866863d3998/75233c94-e2ae-40fc-ae3f-17e467ecd95f/9-back-englefield-be242187-0966-4ccd-95fb-92830814f091.png",
@@ -31665,7 +31948,7 @@
  },
  "deian-gwynne-AZ0y5sT5FE-YGdIl-otzTw": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:03:00+00:00",
+  "end_estimate": "2026-12-15T19:27:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "deian-gwynne-AZ0y5sT5FE-YGdIl-otzTw",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a249515-0710-8480-ab54-e897f3b4b715/mockups/3a249515-079c-aa1a-3af5-5b73ffaa7a47/3477bf5a-fb3a-4fde-b8ed-961a595bb681/6-back-gwynne-7420219f-a9fb-4efb-ae68-a45fb46536b6.png",
@@ -32289,7 +32572,7 @@
  },
  "dewi-lake-n-n0a1lO8EGlSHMlL2vCLw": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:03:00+00:00",
+  "end_estimate": "2026-12-15T19:27:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "dewi-lake-n-n0a1lO8EGlSHMlL2vCLw",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a249515-0710-8480-ab54-e897f3b4b715/mockups/3a249515-079c-5615-252a-deec496d9fe5/02af852a-25bb-409c-bda0-82b9400ca377/2-back-lake-fbba26a6-e7ac-4ee3-9e51-5036ee1b1713.png",
@@ -35004,7 +35287,7 @@
  },
  "etienne-fourcade-EiKGpQMkc0ShkQFJVvDnxA": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:03:00+00:00",
+  "end_estimate": "2026-12-09T17:27:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "etienne-fourcade-EiKGpQMkc0ShkQFJVvDnxA",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a23b112-0c5a-9dbc-25bd-850aa487390e/mockups/3a23b112-0e31-35cd-0ae5-a5970c1bc9de/ebf6bfbf-dc62-46cf-9afb-750431d6a741/16-back-player-2e3661f0-b28c-48c1-b4c5-181db78a4c46.png",
@@ -38867,7 +39150,7 @@
  },
  "freddie-thomas-JcrpKckgGE--cjPXWH5FZA": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:03:00+00:00",
+  "end_estimate": "2026-12-15T19:27:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "freddie-thomas-JcrpKckgGE--cjPXWH5FZA",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a249515-0710-8480-ab54-e897f3b4b715/mockups/3a249515-079c-dade-b1c2-9b7f0a4c4262/8ff8768d-185f-481b-857e-af7174dded2d/4-back-thomas-c32af1ea-6d54-4bf4-84ae-47750939b8ab.png",
@@ -41001,7 +41284,7 @@
  },
  "george-barton-v3YNORwZsU6KoPGGOlyCMw": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:03:00+00:00",
+  "end_estimate": "2026-12-15T19:27:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "george-barton-v3YNORwZsU6KoPGGOlyCMw",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a249515-0710-8480-ab54-e897f3b4b715/mockups/3a249515-079c-ea0c-0868-7a252eea5aa5/f11cd305-045b-431b-9a10-f819bc8e04ec/15-back-barton-64822eab-ff9f-4596-85b3-0b85f027e2d7.png",
@@ -42234,7 +42517,7 @@
  },
  "giorgi-akhaladze-0tPQ0HpS3kuAuBhHLpmPEQ": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:03:00+00:00",
+  "end_estimate": "2026-12-09T17:27:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "giorgi-akhaladze-0tPQ0HpS3kuAuBhHLpmPEQ",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a23b112-0c5a-9dbc-25bd-850aa487390e/mockups/3a23b112-0e31-f817-a639-b29d02c913e1/92eca9a3-8850-4be9-893c-b5e880683627/1-back-player-9600f645-cdde-43dd-a02e-1a3e7f87d689.png",
@@ -46229,7 +46512,7 @@
  },
  "harry-plummer-rsdlOcIvRkCtR2okc6Odyw": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:03:00+00:00",
+  "end_estimate": "2026-12-09T17:27:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "harry-plummer-rsdlOcIvRkCtR2okc6Odyw",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a23b112-0c5a-9dbc-25bd-850aa487390e/mockups/3a23b112-0e31-5a8e-7c8c-1b501a9f4137/a05d27fe-fa7f-479b-83ac-2b293355f6c7/10-back-player-48acbe5e-da21-48e3-8dca-8d2c43915960.png",
@@ -50315,7 +50598,7 @@
  },
  "jac-morgan-uuq3J6RmskeFMcH_MDZk7A": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:03:00+00:00",
+  "end_estimate": "2026-12-15T19:27:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "jac-morgan-uuq3J6RmskeFMcH_MDZk7A",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a249515-0710-8480-ab54-e897f3b4b715/mockups/3a249515-079c-ca35-d351-e8bebae868ef/d217682b-6d84-4b68-83ba-f7f538c0ead2/7-back-morgan-da320686-46e2-49dd-a621-5225bd30e63f.png",
@@ -50636,7 +50919,7 @@
  },
  "jack-clement-fLvNvdP9U0CpFoW7XwZ6iQ": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:03:00+00:00",
+  "end_estimate": "2026-12-15T19:27:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "jack-clement-fLvNvdP9U0CpFoW7XwZ6iQ",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a249515-0710-8480-ab54-e897f3b4b715/mockups/3a249515-079c-d2d4-a501-4386b061235e/016b8751-cf7e-49c6-87af-13a8a27b5cce/8-back-clement-c65b6d09-5731-4967-918e-e65f15950f56.png",
@@ -60936,7 +61219,7 @@
  },
  "justin-bouraux-kWKER02HxEWyy0ovW1SZqg": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:03:00+00:00",
+  "end_estimate": "2026-12-09T17:27:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "justin-bouraux-kWKER02HxEWyy0ovW1SZqg",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a23b112-0c5a-9dbc-25bd-850aa487390e/mockups/3a244138-6f27-ee16-eed5-d86e17319171/97d66d52-f2d2-441b-9dbc-145d14e33129/21-back-player-75a82e3e-6aff-4d2b-9e37-35d1573a1ea5.png",
@@ -63917,7 +64200,7 @@
  },
  "killian-tixeront-lgItiCUHqUiLwbS4DlEfMw": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:03:00+00:00",
+  "end_estimate": "2026-12-09T17:27:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "killian-tixeront-lgItiCUHqUiLwbS4DlEfMw",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a23b112-0c5a-9dbc-25bd-850aa487390e/mockups/3a23b112-0e31-42d7-63c1-5f2394a3f3cb/ce6611f2-33cc-4132-942d-94f7ee179916/6-back-player-d7185f73-8dda-4463-9bff-8312d2ccdf0f.png",
@@ -64893,7 +65176,7 @@
  },
  "kylan-hamdaoui-XbsMiPRPRkSwDe5SuwHnTQ": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:03:00+00:00",
+  "end_estimate": "2026-12-09T17:27:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "kylan-hamdaoui-XbsMiPRPRkSwDe5SuwHnTQ",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a23b112-0c5a-9dbc-25bd-850aa487390e/mockups/3a23b112-0e31-3b1a-3f1d-f7f425d11e8d/37fd16f7-7f04-435f-9076-66428c6c46fb/15-back-player-9372378d-88dc-4fb5-8aee-d33890a86d18.png",
@@ -66469,7 +66752,7 @@
  },
  "leo-michaux-GMPgR-bRU0iOGhasIxX3jg": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:03:00+00:00",
+  "end_estimate": "2026-12-09T17:27:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "leo-michaux-GMPgR-bRU0iOGhasIxX3jg",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a23b112-0c5a-9dbc-25bd-850aa487390e/mockups/3a23b112-0e31-98ac-13f4-e49d94d681a5/9a0c8f9f-c284-4871-96eb-396ddaca9131/18-back-player-8274f0ba-9e75-4ed3-afca-18bf460048ae.png",
@@ -66976,7 +67259,7 @@
  },
  "leon-darricarrere-iZZfI4oiTkWnNKSlUGnDOw": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:03:00+00:00",
+  "end_estimate": "2026-12-09T17:27:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "leon-darricarrere-iZZfI4oiTkWnNKSlUGnDOw",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a23b112-0c5a-9dbc-25bd-850aa487390e/mockups/3a23b112-0e31-2a98-060b-0f875b198100/bfbbd83a-5234-4a13-a32b-ddeaa1ad1bd6/22-back-player-2dc8ec7a-4d21-484f-9234-d8fc5d5e990f.png",
@@ -74448,7 +74731,7 @@
  },
  "matheo-frisach-n8frKKl2Z0KIjB5Eh2pzow": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:03:00+00:00",
+  "end_estimate": "2026-12-09T17:27:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "matheo-frisach-n8frKKl2Z0KIjB5Eh2pzow",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a23b112-0c5a-9dbc-25bd-850aa487390e/mockups/3a23b112-0e31-80c0-5324-e0c155a291bb/0b201696-5065-4cde-9cc2-64dbbed42def/17-back-player-fc77a1fc-36d5-4de7-8b45-c63efe0cf465.png",
@@ -74976,7 +75259,7 @@
  },
  "mathys-belaubre-cG9VLQiZYUecaq5qhGttQg": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:03:00+00:00",
+  "end_estimate": "2026-12-09T17:27:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "mathys-belaubre-cG9VLQiZYUecaq5qhGttQg",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a23b112-0c5a-9dbc-25bd-850aa487390e/mockups/3a23b112-0e31-59cb-507b-6abd15171335/552b6f5c-7558-4f5f-9eed-a2927047aa0f/12-back-player-d9b762d1-4b84-40d7-845b-7d840fa23dd8.png",
@@ -81923,7 +82206,7 @@
  },
  "ofa-tuungafasi-8TT9w61S_EWOjZFJb4XYwA": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:03:00+00:00",
+  "end_estimate": "2026-12-09T17:27:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "ofa-tuungafasi-8TT9w61S_EWOjZFJb4XYwA",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a23b112-0c5a-9dbc-25bd-850aa487390e/mockups/3a24d28e-8ea6-05a5-9f95-a12d28073b30/7a8ae50f-9c61-4b6e-b5f3-2d2faac0363c/23-back-player-996e9356-ca79-46a9-80c8-c5fecad78670.png",
@@ -82832,7 +83115,7 @@
  },
  "ollie-thorley-29VBXTzNtUyn-p3I3OKPww": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:03:00+00:00",
+  "end_estimate": "2026-12-15T19:27:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "ollie-thorley-29VBXTzNtUyn-p3I3OKPww",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a249515-0710-8480-ab54-e897f3b4b715/mockups/3a249515-079c-92fa-27f1-74851798b79c/ad065ff9-a6f5-4435-9a6f-d4a04c62e20d/14-back-thorley-01531282-bfe4-4581-b16d-41f87399dbcb.png",
@@ -87317,7 +87600,7 @@
  },
  "pio-muarua-QBqfN9xAh0C9YIbWhujMlA": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:03:00+00:00",
+  "end_estimate": "2026-12-09T17:27:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "pio-muarua-QBqfN9xAh0C9YIbWhujMlA",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a23b112-0c5a-9dbc-25bd-850aa487390e/mockups/3a23b112-0e31-1427-b57d-4b27211dfe58/addb9ced-62fe-4292-938c-317ba8e64fa8/19-back-player-0480d93f-cd54-4d42-bbc4-5d58f730ddc5.png",
@@ -87590,7 +87873,7 @@
  },
  "pita-gus-sowakula-r7rBjbW1iUivWSGQumR8Cw": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:03:00+00:00",
+  "end_estimate": "2026-12-09T17:27:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "pita-gus-sowakula-r7rBjbW1iUivWSGQumR8Cw",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a23b112-0c5a-9dbc-25bd-850aa487390e/mockups/3a23b112-0e31-0606-4f71-e61ac95ec5ec/9efbe3f9-d1c3-4404-bcc6-085372541987/8-back-player-165d38cb-8ba1-4546-b94d-a670dbe0fa26.png",
@@ -92729,7 +93012,7 @@
  },
  "ruskin-Sb7bpephGke0e2cDPDr25w": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:03:00+00:00",
+  "end_estimate": "2026-12-15T19:27:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "ruskin-Sb7bpephGke0e2cDPDr25w",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a249515-0710-8480-ab54-e897f3b4b715/mockups/3a249515-079c-2f4a-c362-c3080b1d847a/e66b27b1-d05b-41c1-b150-cf4b29e65985/1-back-ruskin-f39ae6ac-26d8-4ad0-b47b-77e2b837d59d.png",
@@ -95729,7 +96012,7 @@
  },
  "seb-atkinson-TGYIpaKdYESZUwxrShkTZg": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:03:00+00:00",
+  "end_estimate": "2026-12-15T19:27:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "seb-atkinson-TGYIpaKdYESZUwxrShkTZg",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a249515-0710-8480-ab54-e897f3b4b715/mockups/3a249515-079c-6444-84b2-8b2a5162edfa/8703c4e7-708d-4a3d-8d48-2528a77da524/12-back-atkinson-ad783d2e-b86c-4185-81d8-a16fa82ce5be.png",
@@ -101700,7 +101983,7 @@
  },
  "thibaud-lanen-9l92fIe0rEm13rRAz1_9mg": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:03:00+00:00",
+  "end_estimate": "2026-12-09T17:27:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "thibaud-lanen-9l92fIe0rEm13rRAz1_9mg",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a23b112-0c5a-9dbc-25bd-850aa487390e/mockups/3a23b112-0e31-1c27-5b57-1b6fd248ce59/f232f376-dc6a-4f25-ab63-5268f6076ecf/4-back-player-c540381f-6f2d-4f14-8ed0-931720c1fe9f.png",
@@ -102545,7 +102828,7 @@
  },
  "thomas-ceyte-5S2YQCc28Ui3CEbTMx_hyw": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:03:00+00:00",
+  "end_estimate": "2026-12-09T17:27:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "thomas-ceyte-5S2YQCc28Ui3CEbTMx_hyw",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a23b112-0c5a-9dbc-25bd-850aa487390e/mockups/3a23b112-0e31-93c5-c444-b94116319552/3d7b9147-5715-44aa-bfed-4a97006d2700/5-back-player-5e09deb4-0f30-4e1e-9b2a-8d440e4c8d33.png",
@@ -103630,7 +103913,7 @@
  },
  "timeo-frier-s3Tg7qcWVEGMrG_M3gTh1g": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:03:00+00:00",
+  "end_estimate": "2026-12-09T17:27:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "timeo-frier-s3Tg7qcWVEGMrG_M3gTh1g",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a23b112-0c5a-9dbc-25bd-850aa487390e/mockups/3a23b112-0e31-8050-f08e-a37c2e755b7c/b2f163d5-8854-4884-a2cf-cb63386e9d6d/11-back-player-7f2739f4-6ba0-4b77-a83e-7151b7149775.png",
@@ -109248,7 +109531,7 @@
  },
  "will-joseph-ZRYmWQQC1UKu2HiiXlQ9_A": {
   "details_checked": true,
-  "end_estimate": "2026-12-15T19:03:00+00:00",
+  "end_estimate": "2026-12-15T19:27:00+00:00",
   "event": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "id": "will-joseph-ZRYmWQQC1UKu2HiiXlQ9_A",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a249515-0710-8480-ab54-e897f3b4b715/mockups/3a249515-079c-9925-daeb-0ff9ecb37f97/806e7c45-bdbd-47e3-a7f1-e72eaec42127/13-back-joseph-f9f34af2-cccd-4f9c-a1d3-bc2c7cfb39c0.png",
@@ -110901,7 +111184,7 @@
  },
  "yerim-fall-SYRB5CIzVUC_zpp3QKJpkA": {
   "details_checked": true,
-  "end_estimate": "2026-12-09T17:03:00+00:00",
+  "end_estimate": "2026-12-09T17:27:00+00:00",
   "event": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "id": "yerim-fall-SYRB5CIzVUC_zpp3QKJpkA",
   "image": "https://mwsprod.imgix.net/imgix/kits/3a23b112-0c5a-9dbc-25bd-850aa487390e/mockups/3a23b112-0e31-fc02-88d7-93bb7266ce62/25cd07bd-49f4-4b82-8f57-99a5104cf6a3/14-back-player-6b2f67c8-58cf-4984-b72f-9453f9cc4dc3.png",
