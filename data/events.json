@@ -3423,11 +3423,11 @@
   "url": "https://mws.com/fr/event/03-12-2022-asm-clermont-auvergne-montpellier-herault-rugby"
  },
  "03-12-2026-france-rugby-twickenham-final-winners-2026": {
-  "end_estimate": "2026-12-10T18:23:00+00:00",
-  "game_tries": 22,
+  "end_estimate": "2026-12-10T18:41:00+00:00",
+  "game_tries": 23,
   "match_date": "2026-12-03",
   "owner_team": "France Rugby",
-  "scraped_at": "2026-12-08T22:23:23+00:00",
+  "scraped_at": "2026-12-09T07:41:12+00:00",
   "slug": "03-12-2026-france-rugby-twickenham-final-winners-2026",
   "status": "live",
   "teams": [
@@ -5966,7 +5966,7 @@
   "url": "https://mws.com/fr/event/05-10-2023-rugby-world-cup-special-event"
  },
  "05-12-2026-gloucester-rugby-newcastle-red-bulls": {
-  "end_estimate": "2026-12-15T19:23:00+00:00",
+  "end_estimate": "2026-12-15T19:41:00+00:00",
   "game": {
    "competitors": [
     {
@@ -6361,7 +6361,7 @@
   "game_tries": 2,
   "match_date": "2026-12-05",
   "owner_team": "Gloucester Rugby",
-  "scraped_at": "2026-12-08T22:23:27+00:00",
+  "scraped_at": "2026-12-09T07:41:16+00:00",
   "slug": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "status": "live",
   "teams": [
@@ -62132,7 +62132,7 @@
   "url": "https://mws.com/fr/event/28-11-2025-asm-clermont-auvergne-stade-francais"
  },
  "28-11-2026-asm-clermont-auvergne-rc-toulonnais": {
-  "end_estimate": "2026-12-09T17:23:00+00:00",
+  "end_estimate": "2026-12-09T17:41:00+00:00",
   "game": {
    "competitors": [
     {
@@ -62527,7 +62527,7 @@
   "game_tries": 1,
   "match_date": "2026-11-28",
   "owner_team": "ASM Clermont Auvergne",
-  "scraped_at": "2026-12-08T22:23:19+00:00",
+  "scraped_at": "2026-12-09T07:41:09+00:00",
   "slug": "28-11-2026-asm-clermont-auvergne-rc-toulonnais",
   "status": "live",
   "teams": [
