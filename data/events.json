@@ -3424,10 +3424,10 @@
  },
  "03-12-2026-france-rugby-twickenham-final-winners-2026": {
   "end_estimate": "2026-12-10T18:27:00+00:00",
-  "game_tries": 24,
+  "game_tries": 25,
   "match_date": "2026-12-03",
   "owner_team": "France Rugby",
-  "scraped_at": "2026-12-09T23:27:48+00:00",
+  "scraped_at": "2026-12-10T14:27:45+00:00",
   "slug": "03-12-2026-france-rugby-twickenham-final-winners-2026",
   "status": "live",
   "teams": [
@@ -6361,7 +6361,7 @@
   "game_tries": 2,
   "match_date": "2026-12-05",
   "owner_team": "Gloucester Rugby",
-  "scraped_at": "2026-12-09T23:27:56+00:00",
+  "scraped_at": "2026-12-10T14:27:52+00:00",
   "slug": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "status": "live",
   "teams": [
@@ -6370,6 +6370,412 @@
   ],
   "title": "Gloucester Rugby - Newcastle Red Bulls",
   "url": "https://mws.com/fr/event/05-12-2026-gloucester-rugby-newcastle-red-bulls"
+ },
+ "05-12-2026-usa-perpignan-asm-clermont-auvergne": {
+  "end_estimate": "2026-12-17T18:27:00+00:00",
+  "game": {
+   "competitors": [
+    {
+     "home": true,
+     "score": "16",
+     "team": "Perpignan",
+     "winner": false
+    },
+    {
+     "home": false,
+     "score": "17",
+     "team": "Clermont Auvergne",
+     "winner": true
+    }
+   ],
+   "date": "2026-12-05T15:35Z",
+   "espn_id": "604431",
+   "league": "French Top 14",
+   "notes": "",
+   "players": {
+    "alivereti loaloa": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Alivereti Loaloa",
+     "starter": false,
+     "team": "Clermont Auvergne",
+     "tries": 1
+    },
+    "anthime hemery": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Anthime Hemery",
+     "starter": false,
+     "team": "Clermont Auvergne",
+     "tries": 0
+    },
+    "antoine aucagne": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Antoine Aucagne",
+     "starter": false,
+     "team": "Perpignan",
+     "tries": 0
+    },
+    "baptiste germain": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Baptiste Germain",
+     "starter": false,
+     "team": "Clermont Auvergne",
+     "tries": 0
+    },
+    "baptiste jauneau": {
+     "captain": false,
+     "jersey": "9",
+     "name": "Baptiste Jauneau",
+     "starter": false,
+     "team": "Clermont Auvergne",
+     "tries": 0
+    },
+    "barnabe massa": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Barnabe Massa",
+     "starter": false,
+     "team": "Clermont Auvergne",
+     "tries": 0
+    },
+    "braydon ennor": {
+     "captain": false,
+     "jersey": "13",
+     "name": "Braydon Ennor",
+     "starter": false,
+     "team": "Perpignan",
+     "tries": 0
+    },
+    "cedate gomes sa": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Cedate Gomes Sa",
+     "starter": false,
+     "team": "Perpignan",
+     "tries": 0
+    },
+    "eneriko buliruarua": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Eneriko Buliruarua",
+     "starter": false,
+     "team": "Perpignan",
+     "tries": 0
+    },
+    "enzo forletta": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Enzo Forletta",
+     "starter": false,
+     "team": "Perpignan",
+     "tries": 0
+    },
+    "etienne fourcade": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Etienne Fourcade",
+     "starter": false,
+     "team": "Clermont Auvergne",
+     "tries": 0
+    },
+    "giorgi akhaladze": {
+     "captain": false,
+     "jersey": "1",
+     "name": "Giorgi Akhaladze",
+     "starter": false,
+     "team": "Clermont Auvergne",
+     "tries": 1
+    },
+    "harry plummer": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Harry Plummer",
+     "starter": false,
+     "team": "Clermont Auvergne",
+     "tries": 0
+    },
+    "james hall": {
+     "captain": false,
+     "jersey": "9",
+     "name": "James Hall",
+     "starter": false,
+     "team": "Perpignan",
+     "tries": 0
+    },
+    "jonny gray": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Jonny Gray",
+     "starter": false,
+     "team": "Perpignan",
+     "tries": 0
+    },
+    "jules coulon": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Jules Coulon",
+     "starter": false,
+     "team": "Perpignan",
+     "tries": 1
+    },
+    "justin bouraux": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Justin Bouraux",
+     "starter": false,
+     "team": "Clermont Auvergne",
+     "tries": 0
+    },
+    "killian tixeront": {
+     "captain": false,
+     "jersey": "6",
+     "name": "Killian Tixeront",
+     "starter": false,
+     "team": "Clermont Auvergne",
+     "tries": 0
+    },
+    "kylan hamdaoui": {
+     "captain": false,
+     "jersey": "15",
+     "name": "Kylan Hamdaoui",
+     "starter": false,
+     "team": "Clermont Auvergne",
+     "tries": 0
+    },
+    "lachlan swinton": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Lachlan Swinton",
+     "starter": false,
+     "team": "Perpignan",
+     "tries": 0
+    },
+    "leo michaux": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Leo Michaux",
+     "starter": false,
+     "team": "Clermont Auvergne",
+     "tries": 0
+    },
+    "leon darricarrere": {
+     "captain": false,
+     "jersey": "22",
+     "name": "Leon Darricarrere",
+     "starter": false,
+     "team": "Clermont Auvergne",
+     "tries": 0
+    },
+    "lorencio boyer gallardo": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Lorencio Boyer Gallardo",
+     "starter": false,
+     "team": "Perpignan",
+     "tries": 0
+    },
+    "lucas velarte": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Lucas Velarte",
+     "starter": false,
+     "team": "Perpignan",
+     "tries": 0
+    },
+    "maelan rabut": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Maelan Rabut",
+     "starter": false,
+     "team": "Perpignan",
+     "tries": 0
+    },
+    "matheo frisach": {
+     "captain": false,
+     "jersey": "17",
+     "name": "Matheo Frisach",
+     "starter": false,
+     "team": "Clermont Auvergne",
+     "tries": 0
+    },
+    "mathys belaubre": {
+     "captain": false,
+     "jersey": "12",
+     "name": "Mathys Belaubre",
+     "starter": false,
+     "team": "Clermont Auvergne",
+     "tries": 0
+    },
+    "mathys lotrian": {
+     "captain": false,
+     "jersey": "16",
+     "name": "Mathys Lotrian",
+     "starter": false,
+     "team": "Perpignan",
+     "tries": 0
+    },
+    "matteo le corvec": {
+     "captain": false,
+     "jersey": "7",
+     "name": "Matteo Le Corvec",
+     "starter": false,
+     "team": "Perpignan",
+     "tries": 0
+    },
+    "noe della schiava": {
+     "captain": false,
+     "jersey": "20",
+     "name": "Noe Della Schiava",
+     "starter": false,
+     "team": "Perpignan",
+     "tries": 0
+    },
+    "ofa tuungafasi": {
+     "captain": false,
+     "jersey": "23",
+     "name": "Ofa Tu'ungafasi",
+     "starter": false,
+     "team": "Clermont Auvergne",
+     "tries": 0
+    },
+    "paolo garbisi": {
+     "captain": false,
+     "jersey": "10",
+     "name": "Paolo Garbisi",
+     "starter": false,
+     "team": "Perpignan",
+     "tries": 0
+    },
+    "peceli yato": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Peceli Yato",
+     "starter": false,
+     "team": "Perpignan",
+     "tries": 0
+    },
+    "pietro ceccarelli": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Pietro Ceccarelli",
+     "starter": false,
+     "team": "Perpignan",
+     "tries": 0
+    },
+    "pio muarua": {
+     "captain": false,
+     "jersey": "19",
+     "name": "Pio Muarua",
+     "starter": false,
+     "team": "Clermont Auvergne",
+     "tries": 0
+    },
+    "pita gus sowakula": {
+     "captain": false,
+     "jersey": "8",
+     "name": "Pita-Gus Sowakula",
+     "starter": false,
+     "team": "Clermont Auvergne",
+     "tries": 0
+    },
+    "posolo tuilagi": {
+     "captain": false,
+     "jersey": "18",
+     "name": "Posolo Tuilagi",
+     "starter": false,
+     "team": "Perpignan",
+     "tries": 0
+    },
+    "regis montagne": {
+     "captain": false,
+     "jersey": "3",
+     "name": "Regis Montagne",
+     "starter": false,
+     "team": "Clermont Auvergne",
+     "tries": 0
+    },
+    "sevu reece": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Sevu Reece",
+     "starter": false,
+     "team": "Perpignan",
+     "tries": 0
+    },
+    "simon sol": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Simon Sol",
+     "starter": false,
+     "team": "Perpignan",
+     "tries": 0
+    },
+    "thibaud lanen": {
+     "captain": false,
+     "jersey": "4",
+     "name": "Thibaud Lanen",
+     "starter": false,
+     "team": "Clermont Auvergne",
+     "tries": 0
+    },
+    "thomas ceyte": {
+     "captain": false,
+     "jersey": "5",
+     "name": "Thomas Ceyte",
+     "starter": false,
+     "team": "Clermont Auvergne",
+     "tries": 0
+    },
+    "timeo frier": {
+     "captain": false,
+     "jersey": "11",
+     "name": "Timeo Frier",
+     "starter": false,
+     "team": "Clermont Auvergne",
+     "tries": 0
+    },
+    "tom ecochard": {
+     "captain": false,
+     "jersey": "21",
+     "name": "Tom Ecochard",
+     "starter": false,
+     "team": "Perpignan",
+     "tries": 0
+    },
+    "victor montgaillard": {
+     "captain": false,
+     "jersey": "2",
+     "name": "Victor Montgaillard",
+     "starter": false,
+     "team": "Perpignan",
+     "tries": 0
+    },
+    "yerim fall": {
+     "captain": false,
+     "jersey": "14",
+     "name": "Yerim Fall",
+     "starter": false,
+     "team": "Clermont Auvergne",
+     "tries": 0
+    }
+   },
+   "type": "Championnat"
+  },
+  "game_tries": 1,
+  "match_date": "2026-12-05",
+  "owner_team": "ASM Clermont Auvergne",
+  "scraped_at": "2026-12-10T14:27:57+00:00",
+  "slug": "05-12-2026-usa-perpignan-asm-clermont-auvergne",
+  "status": "live",
+  "teams": [
+   "USA Perpignan",
+   "ASM Clermont Auvergne"
+  ],
+  "title": "USA Perpignan - ASM Clermont Auvergne",
+  "url": "https://mws.com/fr/event/05-12-2026-usa-perpignan-asm-clermont-auvergne"
  },
  "06-04-2025-ospreys-scarlets": {
   "ended_at": "2025-04-13T13:04:00+01:00",
@@ -11171,7 +11577,7 @@
   "end_estimate": "2026-12-12T16:27:00+00:00",
   "match_date": "2026-12-09",
   "owner_team": "ASM Clermont Auvergne",
-  "scraped_at": "2026-12-09T23:27:52+00:00",
+  "scraped_at": "2026-12-10T14:27:49+00:00",
   "slug": "09-12-2026-asm-clermont-auvergne-manager-special-gifting-season",
   "status": "live",
   "teams": [
