@@ -5967,7 +5967,7 @@
   "url": "https://mws.com/fr/event/05-10-2023-rugby-world-cup-special-event"
  },
  "05-12-2026-gloucester-rugby-newcastle-red-bulls": {
-  "end_estimate": "2026-12-15T19:37:00+00:00",
+  "end_estimate": "2026-12-15T19:30:00+00:00",
   "game": {
    "competitors": [
     {
@@ -6362,7 +6362,7 @@
   "game_tries": 2,
   "match_date": "2026-12-05",
   "owner_team": "Gloucester Rugby",
-  "scraped_at": "2026-12-11T07:37:48+00:00",
+  "scraped_at": "2026-12-12T01:30:53+00:00",
   "slug": "05-12-2026-gloucester-rugby-newcastle-red-bulls",
   "status": "live",
   "teams": [
@@ -6373,7 +6373,7 @@
   "url": "https://mws.com/fr/event/05-12-2026-gloucester-rugby-newcastle-red-bulls"
  },
  "05-12-2026-usa-perpignan-asm-clermont-auvergne": {
-  "end_estimate": "2026-12-17T18:37:00+00:00",
+  "end_estimate": "2026-12-17T18:30:00+00:00",
   "game": {
    "competitors": [
     {
@@ -6768,7 +6768,7 @@
   "game_tries": 1,
   "match_date": "2026-12-05",
   "owner_team": "ASM Clermont Auvergne",
-  "scraped_at": "2026-12-11T07:37:51+00:00",
+  "scraped_at": "2026-12-12T01:30:57+00:00",
   "slug": "05-12-2026-usa-perpignan-asm-clermont-auvergne",
   "status": "live",
   "teams": [
@@ -11575,10 +11575,10 @@
   "url": "https://mws.com/fr/event/09-12-2024-england-rugby-poppy-special"
  },
  "09-12-2026-asm-clermont-auvergne-manager-special-gifting-season": {
-  "end_estimate": "2026-12-12T16:37:00+00:00",
+  "end_estimate": "2026-12-12T16:30:00+00:00",
   "match_date": "2026-12-09",
   "owner_team": "ASM Clermont Auvergne",
-  "scraped_at": "2026-12-11T07:37:44+00:00",
+  "scraped_at": "2026-12-12T01:30:49+00:00",
   "slug": "09-12-2026-asm-clermont-auvergne-manager-special-gifting-season",
   "status": "live",
   "teams": [
